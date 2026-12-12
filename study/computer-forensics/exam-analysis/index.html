@@ -1,0 +1,458 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" style="--brand-accent:#e11d2e;--brand-accent-text-dark:#ff6975;--brand-accent-text-light:#a7192a"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta name="author" content="Syihab Dhiaulhaq"><link rel="canonical" href="https://syihabdhiaulhaq.my/study/computer-forensics/exam-analysis/"><meta property="og:type" content="website"><meta property="og:site_name" content="hikki の blog"><meta property="og:title" content="Exam analysis · Computer Forensics · hikki の blog"><meta property="og:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta property="og:url" content="https://syihabdhiaulhaq.my/study/computer-forensics/exam-analysis/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Exam analysis · Computer Forensics · hikki の blog"><meta name="twitter:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><title>Exam analysis · Computer Forensics · hikki の blog</title><script>
+      try {
+        const theme = localStorage.getItem("kyvrtseu-theme");
+        if (theme === "light" || theme === "dark")
+          document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script><!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;04b77205afac403c9715d5351078d1d9&quot;}"></script><link rel="stylesheet" href="/_astro/_page_.CdYHZ0vZ.css">
+<link rel="stylesheet" href="/_astro/about.D4SoKciI.css">
+<style>.study-library,.study-subject{width:min(100% - 2rem,74rem);margin:1.5rem auto 4rem}.study-subject-meta,.study-badges{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}.study-subject-meta{justify-content:space-between;margin-bottom:1.25rem}.study-meta{color:var(--secondary);font-size:.85rem}.study-library .filter-bar{grid-template-columns:2fr 1fr}.study-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;padding:0;list-style:none}.study-cards article,.study-toc,.study-callout,.study-answer,.study-practice{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem}.study-cards h2{font-size:1.35rem;margin:0}.study-cards p{margin:.55rem 0}.study-reading{display:grid;grid-template-columns:minmax(12rem,16rem) minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);align-items:start}.study-toc{position:sticky;top:5rem}.study-toc nav{max-height:calc(100dvh - 10rem);overflow-y:auto;font-size:.85rem}.study-toc ul{list-style:none;padding:0}.study-toc li{margin:.45rem 0}.study-toc-subheading{padding-inline-start:.8rem;color:var(--secondary)}.study-prose{min-width:0;max-width:85ch}.study-prose :is(h2,h3,h4,[id]){scroll-margin-top:5rem}.study-prose h2{font-size:1.6rem;margin:1.8rem 0 .9rem}.study-section>h2{border-inline-start:2px solid var(--crimson);padding-inline-start:.7rem}.study-prose h3{font-size:1.2rem;margin:1.5rem 0 .65rem}.study-prose h4{font-size:1rem;font-weight:650}.study-prose :is(p,ul,ol,figure,pre,table,h4,details,aside){margin-block:.75rem}.study-prose ul{list-style:disc;padding-inline-start:1.5rem}.study-prose ol{list-style:decimal;padding-inline-start:1.5rem}.study-prose a,.study-subject-meta a{color:var(--accent-text);text-decoration:underline}.study-prose table{display:block;overflow-x:auto;border-collapse:collapse}.study-prose :is(th,td){border:1px solid var(--border);padding:.45rem .65rem;text-align:start;vertical-align:top}.study-prose th{background:var(--raised)}.study-prose pre{overflow-x:auto;background:var(--raised);padding:.8rem;white-space:pre}.study-prose img{max-width:100%;height:auto}.study-callout{border-inline-start:3px solid var(--crimson)}.study-callout[data-kind=definition],.study-callout[data-kind=recall]{border-inline-start-color:var(--secondary)}.study-callout>strong{color:var(--accent-text)}.study-subject summary{cursor:pointer;font-weight:650}.study-practice-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}.study-practice button,.study-practice select{color:var(--text);background:var(--raised);border:1px solid var(--border);border-radius:8px;padding:.35rem .65rem}.study-practice button:disabled{opacity:.65}@media(max-width:720px){.study-reading,.study-library .filter-bar{grid-template-columns:minmax(0,1fr)}.study-toc{position:static}.study-toc nav{max-height:40vh}}@media print{body:has(.study-subject){background:#fff;color:#000}body:has(.study-subject) :is(.hub-navbar,.hub-banner,footer,.study-toc,.study-subject-meta,.skip,.study-practice-controls){display:none!important}.study-reading{display:block}.study-subject{width:100%;margin:0}.study-prose{max-width:none}.study-prose :is(a,.study-callout>strong){color:#000}.study-prose :is(details,aside,pre,th){background:#fff;color:#000}.study-prose pre{overflow:visible;font-size:8pt}.study-prose table{display:table;width:100%}.study-prose :is(h2,h3,h4,summary){-moz-column-break-after:avoid;break-after:avoid}body.study-print-cheat .study-section:not(.study-group-cheat-sheet){display:none}}.study-subject-meta button{border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:.35rem .65rem}@media print{.study-prose details::details-content{content-visibility:visible}}.study-print-heading{display:none}@media print{.study-print-heading{display:block}}
+</style>
+<link rel="stylesheet" href="/_astro/assignments.ZbixXRfw.css">
+<link rel="stylesheet" href="/_astro/_slug_.BRn8IODJ.css"><script type="module" src="/_astro/page.8D0meccd.js"></script></head> <body class="prototype-shell"> <a class="skip" href="#content">Skip to content</a> <header class="hub-navbar"> <div class="hub-navbar-inner"> <a class="hub-brand" href="/"> hikki の blog </a> <nav class="hub-desktop-nav" aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> <div class="hub-nav-tools"> <details class="hub-mobile-nav"> <summary aria-label="Navigation menu"> <span>Menu</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m6 9 6 6 6-6"></path> </svg> </summary> <nav aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> </details> <button type="button" id="open-search" aria-label="Search site" title="Search site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle> </svg></button> <button type="button" id="theme" aria-label="Light mode" aria-pressed="false" title="Toggle light mode"><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path> </svg><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path> </svg></button> </div> </div> </header> <main id="content" class="wrap hub-full-width">  <div class="study-bundle" data-study-slug="computer-forensics" data-study-bundle="computer-forensics"> <div class="study-workspace"> <header class="study-subject-header"> <div class="study-header-top"> <nav class="study-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/study-notes/">Study Notes</a></li> <li aria-hidden="true">/</li> <li> <a href="/study/computer-forensics/">Computer Forensics</a> </li> <li aria-hidden="true">/</li> <li aria-current="page">Exam analysis</li> </ol> </nav> <button type="button" class="study-nav-toggle" data-study-nav-open aria-controls="study-subject-nav" aria-expanded="false"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path> </svg>
+Contents
+</button> </div> <div class="study-header-copy"> <h1>Exam analysis</h1> <p class="study-header-description">What the evidence supports, what is unavailable, and how to revise.</p> </div> <div class="study-header-meta">  <span class="study-meta">CCSB5223</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Session 1 of 3: six lecture sources (slides 01 to 03)</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Cybersecurity</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">
+Updated <time datetime="2026-12-05">2026-12-05</time> </span> </div> </header> <aside class="study-verification" data-status="unverified" aria-label="Verification status"> <strong>Unverified content</strong> <p>Generated from lecture slides only, with no past papers in this session. Not reviewed by a human. Check against your own slides and the flagged contradictions before revising.</p> </aside> <div class="study-workspace-grid"> <aside class="study-rail study-rail-left"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/computer-forensics/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Digital forensics foundations, law and landscape</span> </a> </li><li> <a href="/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> </a> </li><li> <a href="/study/computer-forensics/chapters/03-data-acquisition/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Data acquisition</span> </a> </li><li> <a href="/study/computer-forensics/chapters/04-os-and-multimedia-forensics/"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: OS and Multimedia Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/05-network-forensics/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Network forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/06-email-social-media-forensics/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Email &amp; Social Media Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/07-various-internet-forensics/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Various Internet Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/08-report-writing-expert-witness/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Report Writing &amp; Expert Witness</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/lab-01-web-investigation-sql-injection-and-reverse-shell/"> <span class="study-nav-number"> 01 </span> <span>Labs 1–2: Web investigation: SQL injection and reverse shell</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-03-malware-and-disk-evidence-fake-sysinternals/"> <span class="study-nav-number"> 03 </span> <span>Lab 3: Malware and disk evidence: fake SysInternals</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-04-psexec-and-smb-lateral-movement/"> <span class="study-nav-number"> 04 </span> <span>Lab 4: PsExec and SMB lateral movement</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-05-memory-forensics-with-volatility-2/"> <span class="study-nav-number"> 05 </span> <span>Lab 5: Memory forensics with Volatility 2</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-06-endpoint-and-disk-forensics-hireme/"> <span class="study-nav-number"> 06 </span> <span>Lab 6: Endpoint and disk forensics: HireMe</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-07-macos-forensics-and-steganography/"> <span class="study-nav-number"> 07 </span> <span>Lab 7: macOS forensics and steganography</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">2</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/extra-first-responder-assignment/"> <span class="study-nav-number"> 01 </span> <span>First responder assignment: digital evidence investigation</span> </a> </li><li> <a href="/study/computer-forensics/chapters/extra-exam-hints-and-answer-outlines/"> <span class="study-nav-number"> 02 </span> <span>Exam hints and answer outlines</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a class="is-active" href="/study/computer-forensics/exam-analysis/" aria-current="page"> <span>Exam analysis</span> </a> </li><li> <a href="/study/computer-forensics/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/computer-forensics/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/computer-forensics/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/computer-forensics/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="computer-forensics" data-quiz-total="237" data-card-total="195" data-quiz-answers="{&#34;s1-q-001&#34;:0,&#34;s1-q-002&#34;:1,&#34;s1-q-003&#34;:2,&#34;s1-q-004&#34;:1,&#34;s1-q-005&#34;:1,&#34;s1-q-006&#34;:1,&#34;s1-q-007&#34;:0,&#34;s1-q-008&#34;:1,&#34;s1-q-009&#34;:1,&#34;s1-q-010&#34;:2,&#34;s1-q-011&#34;:2,&#34;s1-q-012&#34;:1,&#34;s1-q-013&#34;:1,&#34;s1-q-014&#34;:2,&#34;s1-q-015&#34;:1,&#34;s1-q-016&#34;:1,&#34;s1-q-017&#34;:1,&#34;s1-q-018&#34;:1,&#34;s1-q-019&#34;:2,&#34;s1-q-020&#34;:1,&#34;s1-q-021&#34;:2,&#34;s1-q-022&#34;:1,&#34;s1-q-023&#34;:1,&#34;s1-q-024&#34;:1,&#34;s1-q-025&#34;:1,&#34;s1-q-026&#34;:1,&#34;s1-q-027&#34;:2,&#34;s1-q-028&#34;:1,&#34;s1-q-029&#34;:1,&#34;s1-q-030&#34;:3,&#34;s1-q-031&#34;:1,&#34;s1-q-032&#34;:1,&#34;s2-q-001&#34;:1,&#34;s2-q-002&#34;:0,&#34;s2-q-003&#34;:0,&#34;s2-q-004&#34;:0,&#34;s2-q-005&#34;:0,&#34;s2-q-006&#34;:1,&#34;s2-q-007&#34;:2,&#34;s2-q-008&#34;:0,&#34;s2-q-009&#34;:0,&#34;s2-q-010&#34;:3,&#34;s2-q-011&#34;:3,&#34;s2-q-012&#34;:2,&#34;s2-q-013&#34;:0,&#34;s2-q-014&#34;:0,&#34;s2-q-015&#34;:1,&#34;s2-q-016&#34;:2,&#34;s2-q-017&#34;:2,&#34;s2-q-018&#34;:3,&#34;s2-q-019&#34;:2,&#34;s2-q-020&#34;:2,&#34;s2-q-021&#34;:0,&#34;s2-q-022&#34;:1,&#34;s2-q-023&#34;:0,&#34;s2-q-024&#34;:1,&#34;s2-q-025&#34;:0,&#34;s2-q-026&#34;:0,&#34;s2-q-027&#34;:3,&#34;s2-q-028&#34;:1,&#34;s2-q-029&#34;:3,&#34;s2-q-030&#34;:2,&#34;s2-q-031&#34;:3,&#34;s2-q-032&#34;:0,&#34;s2-q-033&#34;:3,&#34;s2-q-034&#34;:0,&#34;s2-q-035&#34;:0,&#34;s2-q-036&#34;:1,&#34;s2-q-037&#34;:1,&#34;s2-q-038&#34;:3,&#34;s2-q-039&#34;:0,&#34;s2-q-040&#34;:2,&#34;s2-q-041&#34;:0,&#34;s2-q-042&#34;:1,&#34;s2-q-043&#34;:3,&#34;s2-q-044&#34;:3,&#34;s2-q-045&#34;:1,&#34;s2-q-046&#34;:2,&#34;s2-q-047&#34;:2,&#34;s2-q-048&#34;:3,&#34;s2-q-049&#34;:0,&#34;s2-q-050&#34;:3,&#34;s2-q-051&#34;:1,&#34;s2-q-052&#34;:3,&#34;s2-q-053&#34;:2,&#34;s2-q-054&#34;:1,&#34;s2-q-055&#34;:0,&#34;s2-q-056&#34;:0,&#34;s2-q-057&#34;:1,&#34;s2-q-058&#34;:2,&#34;s2-q-059&#34;:0,&#34;s2-q-060&#34;:2,&#34;s2-q-061&#34;:3,&#34;s2-q-062&#34;:1,&#34;s2-q-063&#34;:0,&#34;s2-q-064&#34;:2,&#34;s2-q-065&#34;:3,&#34;s2-q-066&#34;:2,&#34;s2-q-067&#34;:1,&#34;s2-q-068&#34;:1,&#34;s2-q-069&#34;:1,&#34;s2-q-070&#34;:1,&#34;s2-q-071&#34;:1,&#34;s2-q-072&#34;:2,&#34;s2-q-073&#34;:1,&#34;s2-q-074&#34;:1,&#34;s2-q-075&#34;:2,&#34;s2-q-076&#34;:0,&#34;s2-q-077&#34;:2,&#34;s2-q-078&#34;:2,&#34;s2-q-079&#34;:3,&#34;s2-q-080&#34;:2,&#34;s2-q-081&#34;:1,&#34;s2-q-082&#34;:0,&#34;s2-q-083&#34;:0,&#34;s2-q-084&#34;:1,&#34;s2-q-085&#34;:3,&#34;s2-q-086&#34;:1,&#34;s2-q-087&#34;:2,&#34;s2-q-088&#34;:3,&#34;s3-q-001&#34;:1,&#34;s3-q-002&#34;:2,&#34;s3-q-003&#34;:3,&#34;s3-q-004&#34;:0,&#34;s3-q-005&#34;:1,&#34;s3-q-006&#34;:2,&#34;s3-q-007&#34;:3,&#34;s3-q-008&#34;:0,&#34;s3-q-009&#34;:1,&#34;s3-q-010&#34;:2,&#34;s3-q-011&#34;:3,&#34;s3-q-012&#34;:0,&#34;s3-q-013&#34;:1,&#34;s3-q-014&#34;:2,&#34;s3-q-015&#34;:3,&#34;s3-q-016&#34;:0,&#34;s3-q-017&#34;:1,&#34;s3-q-018&#34;:2,&#34;s3-q-019&#34;:3,&#34;s3-q-020&#34;:0,&#34;s3-q-021&#34;:1,&#34;s3-q-022&#34;:2,&#34;s3-q-023&#34;:3,&#34;s3-q-024&#34;:0,&#34;s3-q-025&#34;:1,&#34;s3-q-026&#34;:2,&#34;s3-q-027&#34;:3,&#34;s3-q-028&#34;:0,&#34;s3-q-029&#34;:1,&#34;s3-q-030&#34;:2,&#34;s3-q-031&#34;:3,&#34;s3-q-032&#34;:0,&#34;s3-q-033&#34;:1,&#34;s3-q-034&#34;:2,&#34;s3-q-035&#34;:3,&#34;s3-q-036&#34;:0,&#34;s3-q-037&#34;:1,&#34;s3-q-038&#34;:2,&#34;s3-q-039&#34;:3,&#34;s3-q-040&#34;:0,&#34;s3-q-041&#34;:1,&#34;s3-q-042&#34;:2,&#34;pp-sem1-2324-q01&#34;:1,&#34;pp-sem1-2324-q02&#34;:1,&#34;pp-sem1-2324-q04&#34;:3,&#34;pp-sem1-2324-q05&#34;:2,&#34;pp-sem1-2324-q06&#34;:3,&#34;pp-sem1-2324-q07&#34;:1,&#34;pp-sem1-2324-q08&#34;:2,&#34;pp-sem1-2324-q09&#34;:3,&#34;pp-sem1-2324-q10&#34;:2,&#34;pp-sem1-2324-q11&#34;:0,&#34;pp-sem1-2324-q13&#34;:3,&#34;pp-sem1-2324-q14&#34;:0,&#34;pp-sem1-2324-q15&#34;:3,&#34;pp-sem1-2324-q16&#34;:1,&#34;pp-sem1-2324-q17&#34;:0,&#34;pp-sem1-2324-q18&#34;:2,&#34;pp-sem1-2324-q19&#34;:1,&#34;pp-sem1-2324-q20&#34;:2,&#34;pp-sem1-2425-q01&#34;:0,&#34;pp-sem1-2425-q02&#34;:0,&#34;pp-sem1-2425-q03&#34;:1,&#34;pp-sem1-2425-q04&#34;:2,&#34;pp-sem1-2425-q05&#34;:3,&#34;pp-sem1-2425-q06&#34;:3,&#34;pp-sem1-2425-q07&#34;:0,&#34;pp-sem1-2425-q08&#34;:1,&#34;pp-sem1-2425-q09&#34;:1,&#34;pp-sem1-2425-q10&#34;:2,&#34;pp-sem1-2425-q11&#34;:0,&#34;pp-sem1-2425-q12&#34;:1,&#34;pp-sem1-2425-q13&#34;:1,&#34;pp-sem1-2425-q15&#34;:3,&#34;pp-sem2-2324-q01&#34;:1,&#34;pp-sem2-2324-q02&#34;:2,&#34;pp-sem2-2324-q03&#34;:1,&#34;pp-sem2-2324-q04&#34;:2,&#34;pp-sem2-2324-q05&#34;:0,&#34;pp-sem2-2324-q06&#34;:3,&#34;pp-sem2-2324-q07&#34;:2,&#34;pp-sem2-2324-q08&#34;:2,&#34;pp-sem2-2324-q09&#34;:2,&#34;pp-sem2-2324-q10&#34;:0,&#34;pp-sem2-2324-q11&#34;:1,&#34;pp-sem2-2324-q14&#34;:2,&#34;pp-sem2-2324-q15&#34;:0,&#34;pp-sem1-2526-q01&#34;:0,&#34;pp-sem1-2526-q02&#34;:1,&#34;pp-sem1-2526-q03&#34;:1,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:2,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:0,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:2,&#34;pp-sem1-2526-q13&#34;:0,&#34;pp-sem1-2526-q14&#34;:1,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2526-q01&#34;:1,&#34;pp-sem2-2526-q02&#34;:1,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:1,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:1,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:1,&#34;pp-sem2-2526-q09&#34;:1,&#34;pp-sem2-2526-q10&#34;:1,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:1,&#34;pp-sem2-2526-q13&#34;:1,&#34;pp-sem2-2526-q14&#34;:1,&#34;pp-sem2-2526-q15&#34;:1}" data-card-ids="[&#34;s1-fc-001&#34;,&#34;s1-fc-002&#34;,&#34;s1-fc-003&#34;,&#34;s1-fc-004&#34;,&#34;s1-fc-005&#34;,&#34;s1-fc-006&#34;,&#34;s1-fc-007&#34;,&#34;s1-fc-008&#34;,&#34;s1-fc-009&#34;,&#34;s1-fc-010&#34;,&#34;s1-fc-011&#34;,&#34;s1-fc-012&#34;,&#34;s1-fc-013&#34;,&#34;s1-fc-014&#34;,&#34;s1-fc-015&#34;,&#34;s1-fc-016&#34;,&#34;s1-fc-017&#34;,&#34;s1-fc-018&#34;,&#34;s1-fc-019&#34;,&#34;s1-fc-020&#34;,&#34;s1-fc-021&#34;,&#34;s1-fc-022&#34;,&#34;s1-fc-023&#34;,&#34;s1-fc-024&#34;,&#34;s1-fc-025&#34;,&#34;s1-fc-026&#34;,&#34;s1-fc-027&#34;,&#34;s1-fc-028&#34;,&#34;s1-fc-029&#34;,&#34;s1-fc-030&#34;,&#34;s1-fc-031&#34;,&#34;s1-fc-032&#34;,&#34;s1-fc-033&#34;,&#34;s1-fc-034&#34;,&#34;s1-fc-035&#34;,&#34;s1-fc-036&#34;,&#34;s2-fc-001&#34;,&#34;s2-fc-002&#34;,&#34;s2-fc-003&#34;,&#34;s2-fc-004&#34;,&#34;s2-fc-005&#34;,&#34;s2-fc-006&#34;,&#34;s2-fc-007&#34;,&#34;s2-fc-008&#34;,&#34;s2-fc-009&#34;,&#34;s2-fc-010&#34;,&#34;s2-fc-011&#34;,&#34;s2-fc-012&#34;,&#34;s2-fc-013&#34;,&#34;s2-fc-014&#34;,&#34;s2-fc-015&#34;,&#34;s2-fc-016&#34;,&#34;s2-fc-017&#34;,&#34;s2-fc-018&#34;,&#34;s2-fc-019&#34;,&#34;s2-fc-020&#34;,&#34;s2-fc-021&#34;,&#34;s2-fc-022&#34;,&#34;s2-fc-023&#34;,&#34;s2-fc-024&#34;,&#34;s2-fc-025&#34;,&#34;s2-fc-026&#34;,&#34;s2-fc-027&#34;,&#34;s2-fc-028&#34;,&#34;s2-fc-029&#34;,&#34;s2-fc-030&#34;,&#34;s2-fc-031&#34;,&#34;s2-fc-032&#34;,&#34;s2-fc-033&#34;,&#34;s2-fc-034&#34;,&#34;s2-fc-035&#34;,&#34;s2-fc-036&#34;,&#34;s2-fc-037&#34;,&#34;s2-fc-038&#34;,&#34;s2-fc-039&#34;,&#34;s2-fc-040&#34;,&#34;s2-fc-041&#34;,&#34;s2-fc-042&#34;,&#34;s2-fc-043&#34;,&#34;s2-fc-044&#34;,&#34;s2-fc-045&#34;,&#34;s2-fc-046&#34;,&#34;s2-fc-047&#34;,&#34;s2-fc-048&#34;,&#34;s2-fc-049&#34;,&#34;s2-fc-050&#34;,&#34;s2-fc-051&#34;,&#34;s2-fc-052&#34;,&#34;s2-fc-053&#34;,&#34;s2-fc-054&#34;,&#34;s2-fc-055&#34;,&#34;s2-fc-056&#34;,&#34;s2-fc-057&#34;,&#34;s2-fc-058&#34;,&#34;s2-fc-059&#34;,&#34;s2-fc-060&#34;,&#34;s2-fc-061&#34;,&#34;s2-fc-062&#34;,&#34;s2-fc-063&#34;,&#34;s2-fc-064&#34;,&#34;s2-fc-065&#34;,&#34;s2-fc-066&#34;,&#34;s2-fc-067&#34;,&#34;s2-fc-068&#34;,&#34;s2-fc-069&#34;,&#34;s2-fc-070&#34;,&#34;s2-fc-071&#34;,&#34;s2-fc-072&#34;,&#34;s2-fc-073&#34;,&#34;s2-fc-074&#34;,&#34;s2-fc-075&#34;,&#34;s2-fc-076&#34;,&#34;s2-fc-077&#34;,&#34;s2-fc-078&#34;,&#34;s2-fc-079&#34;,&#34;s2-fc-080&#34;,&#34;s2-fc-081&#34;,&#34;s2-fc-082&#34;,&#34;s2-fc-083&#34;,&#34;s2-fc-084&#34;,&#34;s2-fc-085&#34;,&#34;s2-fc-086&#34;,&#34;s2-fc-087&#34;,&#34;s2-fc-088&#34;,&#34;s2-fc-089&#34;,&#34;s2-fc-090&#34;,&#34;s2-fc-091&#34;,&#34;s2-fc-092&#34;,&#34;s2-fc-093&#34;,&#34;s2-fc-094&#34;,&#34;s2-fc-095&#34;,&#34;s2-fc-096&#34;,&#34;s2-fc-097&#34;,&#34;s2-fc-098&#34;,&#34;s2-fc-099&#34;,&#34;s2-fc-100&#34;,&#34;s2-fc-101&#34;,&#34;s2-fc-102&#34;,&#34;s2-fc-103&#34;,&#34;s2-fc-104&#34;,&#34;s2-fc-105&#34;,&#34;s2-fc-106&#34;,&#34;s2-fc-107&#34;,&#34;s2-fc-108&#34;,&#34;s2-fc-109&#34;,&#34;s2-fc-110&#34;,&#34;s2-fc-111&#34;,&#34;s2-fc-112&#34;,&#34;s2-fc-113&#34;,&#34;s2-fc-114&#34;,&#34;s2-fc-115&#34;,&#34;s2-fc-116&#34;,&#34;s2-fc-117&#34;,&#34;s3-fc-001&#34;,&#34;s3-fc-002&#34;,&#34;s3-fc-003&#34;,&#34;s3-fc-004&#34;,&#34;s3-fc-005&#34;,&#34;s3-fc-006&#34;,&#34;s3-fc-007&#34;,&#34;s3-fc-008&#34;,&#34;s3-fc-009&#34;,&#34;s3-fc-010&#34;,&#34;s3-fc-011&#34;,&#34;s3-fc-012&#34;,&#34;s3-fc-013&#34;,&#34;s3-fc-014&#34;,&#34;s3-fc-015&#34;,&#34;s3-fc-016&#34;,&#34;s3-fc-017&#34;,&#34;s3-fc-018&#34;,&#34;s3-fc-019&#34;,&#34;s3-fc-020&#34;,&#34;s3-fc-021&#34;,&#34;s3-fc-022&#34;,&#34;s3-fc-023&#34;,&#34;s3-fc-024&#34;,&#34;s3-fc-025&#34;,&#34;s3-fc-026&#34;,&#34;s3-fc-027&#34;,&#34;s3-fc-028&#34;,&#34;s3-fc-029&#34;,&#34;s3-fc-030&#34;,&#34;s3-fc-031&#34;,&#34;s3-fc-032&#34;,&#34;s3-fc-033&#34;,&#34;s3-fc-034&#34;,&#34;s3-fc-035&#34;,&#34;s3-fc-036&#34;,&#34;s3-fc-037&#34;,&#34;s3-fc-038&#34;,&#34;s3-fc-039&#34;,&#34;s3-fc-040&#34;,&#34;s3-fc-041&#34;,&#34;s3-fc-042&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> </aside> <div class="study-workspace-main"> <div class="study-toc-inline-slot"> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#part-1" data-toc-link="part-1">Part 1</a></li><li><a href="#what-is-available" data-toc-link="what-is-available">What is available</a></li><li><a href="#what-is-not-available" data-toc-link="what-is-not-available">What is not available</a></li><li><a href="#questions-posed-inside-the-slides" data-toc-link="questions-posed-inside-the-slides">Questions posed inside the slides</a></li><li><a href="#inferred-priorities" data-toc-link="inferred-priorities">Inferred priorities</a></li><li><a href="#answer-writing-checklist" data-toc-link="answer-writing-checklist">Answer-writing checklist</a></li><li><a href="#part-2" data-toc-link="part-2">Part 2</a></li><li><a href="#what-is-available-1" data-toc-link="what-is-available-1">What is available</a></li><li><a href="#what-is-not-available-1" data-toc-link="what-is-not-available-1">What is not available</a></li><li><a href="#in-slide-practice-questions-observed-not-past-paper-evidence" data-toc-link="in-slide-practice-questions-observed-not-past-paper-evidence">In-slide practice questions (observed, not past-paper evidence)</a></li><li><a href="#inferred-priorities-1" data-toc-link="inferred-priorities-1">Inferred priorities</a></li><li><a href="#suggested-revision-sequence" data-toc-link="suggested-revision-sequence">Suggested revision sequence</a></li><li><a href="#answer-writing-checklist-1" data-toc-link="answer-writing-checklist-1">Answer-writing checklist</a></li><li><a href="#part-3" data-toc-link="part-3">Part 3</a></li><li><a href="#what-the-papers-show" data-toc-link="what-the-papers-show">What the papers show</a></li><li><a href="#topics-that-recur-in-the-supplied-papers" data-toc-link="topics-that-recur-in-the-supplied-papers">Topics that recur in the supplied papers</a></li><li><a href="#scenario-questions-in-the-sample" data-toc-link="scenario-questions-in-the-sample">Scenario questions in the sample</a></li><li><a href="#inferred-priorities-for-this-part" data-toc-link="inferred-priorities-for-this-part">Inferred priorities for this part</a></li><li><a href="#what-is-not-available-2" data-toc-link="what-is-not-available-2">What is not available</a></li><li><a href="#answer-writing-checklist-2" data-toc-link="answer-writing-checklist-2">Answer-writing checklist</a></li></ul></nav></details> </div> <div class="study-workspace-content" data-pagefind-body>  <article class="study-prose"> <span hidden data-pagefind-meta="title">Computer Forensics · Exam analysis</span> <h1 id="examination-analysis"><a aria-hidden="true" tabindex="-1" href="#examination-analysis"><span class="icon icon-link"></span></a>Examination analysis</h1>
+<h2 id="part-1"><a aria-hidden="true" tabindex="-1" href="#part-1"><span class="icon icon-link"></span></a>Part 1</h2>
+<aside class="study-callout" data-kind="warning"><strong>Historical examination analysis is unavailable</strong><p>No past-paper source was included in session 1, so this page claims no historical frequency, repeat rate or confirmed prediction. Priorities below are <strong>inferred</strong> from the slides.</p></aside>
+<h2 id="what-is-available"><a aria-hidden="true" tabindex="-1" href="#what-is-available"><span class="icon icon-link"></span></a>What is available</h2>
+<ul>
+<li>Topic map from six lecture sources.</li>
+<li>Discussion questions the slides themselves pose (not exam questions).</li>
+<li>Practice questions and flashcards.</li>
+</ul>
+<h2 id="what-is-not-available"><a aria-hidden="true" tabindex="-1" href="#what-is-not-available"><span class="icon icon-link"></span></a>What is not available</h2>
+<ul>
+<li>Past-paper questions, marks, or examiner comments.</li>
+<li>Lecturer-confirmed predictions.</li>
+</ul>
+<h2 id="questions-posed-inside-the-slides"><a aria-hidden="true" tabindex="-1" href="#questions-posed-inside-the-slides"><span class="icon icon-link"></span></a>Questions posed inside the slides</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Prompt</th><th>Where</th></tr></thead><tbody><tr><td>Give one cyber crime needing digital forensics (answer: email abuse, internet abuse)</td><td>01-understanding-computers-forensics, slide 2 notes</td></tr><tr><td>What security objective do hashes achieve? (Integrity)</td><td>02-1-digital-forensics-investigation-methodology, slide 24</td></tr><tr><td>Why is an OS shutdown not advisable?</td><td>02-1-digital-forensics-investigation-methodology, slide 49</td></tr><tr><td>What basic tools belong in a forensics toolkit?</td><td>02-1-digital-forensics-investigation-methodology, slide 17</td></tr><tr><td>Why collect preliminary data? Why sketch the scene?</td><td>02-1-digital-forensics-investigation-methodology, slides 33, 35</td></tr></tbody></table>
+<h2 id="inferred-priorities"><a aria-hidden="true" tabindex="-1" href="#inferred-priorities"><span class="icon icon-link"></span></a>Inferred priorities</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Topic</th><th>Inferred priority</th><th>Why</th><th>Evidence</th></tr></thead><tbody><tr><td>Five-phase methodology and first responder role</td><td>High</td><td>Core process; repeated in two decks</td><td>Chapters s1-02, s1-03</td></tr><tr><td>Chain of custody, hash, write blocker, image versus clone</td><td>High</td><td>Definitions and short explanations</td><td>Chapter s1-03</td></tr><tr><td>Volatility and order of volatility</td><td>High</td><td>Appears in evidence and acquisition decks</td><td>Chapters s1-04, s1-06</td></tr><tr><td>Static versus live acquisition, acquisition formats</td><td>High</td><td>Clean comparison tables</td><td>Chapter s1-06</td></tr><tr><td>Evidence types (inculpatory, hearsay, direct)</td><td>Medium</td><td>Definition recall</td><td>Chapter s1-04</td></tr><tr><td>Malaysian laws and court levels</td><td>Medium</td><td>Local context</td><td>Chapter s1-01</td></tr><tr><td>Policies and codes of ethics</td><td>Medium</td><td>Listable points</td><td>Chapter s1-05</td></tr><tr><td>Tool names and purposes</td><td>Medium</td><td>Matching questions</td><td>Chapter s1-05</td></tr><tr><td>Scene types (data centre, cyber cafe, office, home)</td><td>Medium</td><td>Scenario answers</td><td>Chapter s1-06</td></tr></tbody></table>
+<aside class="study-callout" data-kind="exam"><strong>Using this table</strong><p>Treat the labels as <em>Inferred priority</em>, not facts about your exam. If your lecturer or past papers say otherwise, those override this table.</p></aside>
+<h2 id="answer-writing-checklist"><a aria-hidden="true" tabindex="-1" href="#answer-writing-checklist"><span class="icon icon-link"></span></a>Answer-writing checklist</h2>
+<ul>
+<li>Name the phase or concept first, then the action.</li>
+<li>Give the reason (volatility, integrity, admissibility).</li>
+<li>Cite the shutdown trade-off rather than a single rule.</li>
+<li>Never invent a source, past question or frequency.</li>
+</ul>
+<h2 id="part-2"><a aria-hidden="true" tabindex="-1" href="#part-2"><span class="icon icon-link"></span></a>Part 2</h2>
+<aside class="study-callout" data-kind="warning"><strong>Historical examination analysis is unavailable in this session</strong><p>The source manifest lists past papers, but no past-paper text was attached to this session. This page therefore does <strong>not</strong> claim any historical frequency, repeat rate, mark allocation or confirmed prediction. Priorities below are <strong>inferred</strong> from lecture content only. Past-paper analysis should be added when the past-paper sources are supplied.</p></aside>
+<h2 id="what-is-available-1"><a aria-hidden="true" tabindex="-1" href="#what-is-available-1"><span class="icon icon-link"></span></a>What is available</h2>
+<ul>
+<li>Five lecture decks with speaker notes (sources 04 to 08).</li>
+<li>Four practice-style questions that the lecturer placed inside the slides. They are lecture items, not past-paper questions.</li>
+<li>Inferred revision priorities based on how much space and detail the lecture gives each topic.</li>
+</ul>
+<h2 id="what-is-not-available-1"><a aria-hidden="true" tabindex="-1" href="#what-is-not-available-1"><span class="icon icon-link"></span></a>What is not available</h2>
+<ul>
+<li>Past-paper questions, marking schemes, examiner reports or mark counts.</li>
+<li>Historical frequency tables or statistical trends.</li>
+<li>Lecturer instructions about scope or confirmed predictions.</li>
+</ul>
+<h2 id="in-slide-practice-questions-observed-not-past-paper-evidence"><a aria-hidden="true" tabindex="-1" href="#in-slide-practice-questions-observed-not-past-paper-evidence"><span class="icon icon-link"></span></a>In-slide practice questions (observed, not past-paper evidence)</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Source and slide</th><th>What the slide shows</th></tr></thead><tbody><tr><td>06-email-social-media-forensics, slide 21</td><td>Multiple-choice: which of attachment, message contents, domain name or company name is information contained in an e-mail header</td></tr><tr><td>07-various-internet-forensics, slide 27</td><td>Short answer: specify TWO ways to isolate a mobile device from incoming signals; the notes list four methods at 1 mark each</td></tr><tr><td>07-various-internet-forensics, slide 28</td><td>Multiple-choice: which of internal memory, SIM card, removable memory card or power cable is not a storage location</td></tr><tr><td>08-report-writing-expert-witness, slide 32</td><td>Example leading and verification questions that opposing counsel may ask</td></tr></tbody></table>
+<p>The first three suggest the lecturer is comfortable with multiple-choice and short mark-per-point answers on header content, signal isolation and storage locations. This is an observation about the slides, not about any examination.</p>
+<h2 id="inferred-priorities-1"><a aria-hidden="true" tabindex="-1" href="#inferred-priorities-1"><span class="icon icon-link"></span></a>Inferred priorities</h2>
+<p>The table is a study-planning aid. “Priority” means “spend time here first if these topics are in scope”.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Topic</th><th>Inferred priority</th><th>Why it is worth revising</th><th>Evidence in this bundle</th></tr></thead><tbody><tr><td>Windows artifacts: registry, USB traces, Recycle Bin, event IDs</td><td>High</td><td>Largest block of the OS lecture; many named files, keys and IDs</td><td>Chapter s2-01</td></tr><tr><td>FAT and NTFS structures, deletion and formatting</td><td>High</td><td>Precise facts (E5, MFT attributes, quick versus full format) are easy to mark</td><td>Chapter s2-01</td></tr><tr><td>Volatility pslist versus psscan and memory files</td><td>Medium</td><td>Short reasoning question about rootkits</td><td>Chapter s2-01</td></tr><tr><td>Linux system files, inodes</td><td>Medium</td><td>Reference tables and a structure question</td><td>Chapter s2-02</td></tr><tr><td>Steganography and image authentication</td><td>Medium</td><td>Compare-and-contrast items</td><td>Chapter s2-03</td></tr><tr><td>Network procedure, log patterns and tools</td><td>High</td><td>Lists, port table and tool comparisons</td><td>Chapter s2-04</td></tr><tr><td>E-mail headers, tracing and file types</td><td>High</td><td>Embedded exam-style question and many slides</td><td>Chapter s2-05</td></tr><tr><td>Social media challenges</td><td>Medium</td><td>Short list answers</td><td>Chapter s2-06</td></tr><tr><td>Cloud forensics and golden rules</td><td>High</td><td>Warrant and service-level questions; golden rules recur across the course</td><td>Chapter s2-07</td></tr><tr><td>Static versus dynamic malware analysis</td><td>Medium</td><td>Direct comparison question</td><td>Chapter s2-08</td></tr><tr><td>Mobile acquisition and IoT challenges</td><td>High</td><td>Embedded mark-per-point question; five-item list</td><td>Chapter s2-09</td></tr><tr><td>Report types, structure and writing guidelines</td><td>High</td><td>List-based answers</td><td>Chapter s2-10</td></tr><tr><td>Expert witness, testimony and Malaysian law references</td><td>High</td><td>Specific section numbers and procedures</td><td>Chapter s2-11</td></tr></tbody></table>
+<aside class="study-callout" data-kind="exam"><strong>How to use these priorities</strong><p>If your lecturer has published a syllabus, topic list or past papers, those override this table. Otherwise revise the high-priority rows first, then use the quiz to find gaps. Do not memorise the priority labels as facts about the examination.</p></aside>
+<h2 id="suggested-revision-sequence"><a aria-hidden="true" tabindex="-1" href="#suggested-revision-sequence"><span class="icon icon-link"></span></a>Suggested revision sequence</h2>
+<ol>
+<li><strong>Windows and Linux.</strong> Read s2-01 and s2-02, write the FAT delete and NTFS MFT facts from memory, and redo the slack calculation with different numbers.</li>
+<li><strong>Multimedia.</strong> Read s2-03 and explain active versus passive authentication aloud.</li>
+<li><strong>Network.</strong> Read s2-04, recite the port table, and describe the five procedure steps in order.</li>
+<li><strong>E-mail and social media.</strong> Read s2-05 and s2-06, then read a header from the bottom Received line upwards.</li>
+<li><strong>Cloud, malware, mobile and IoT.</strong> Read s2-07 to s2-09, listing the four isolation methods and five IoT challenges.</li>
+<li><strong>Reports and expert witness.</strong> Read s2-10 and s2-11 and practise the prepared answers table.</li>
+<li><strong>Mixed practice.</strong> Take the quiz, review every wrong answer and use the flashcards.</li>
+</ol>
+<h2 id="answer-writing-checklist-1"><a aria-hidden="true" tabindex="-1" href="#answer-writing-checklist-1"><span class="icon icon-link"></span></a>Answer-writing checklist</h2>
+<ul>
+<li>Name the artifact, its location and what it proves.</li>
+<li>Give a definition, an example and a limitation for each concept.</li>
+<li>For lists, count the items the question asks for and give exactly that many.</li>
+<li>Distinguish static from dynamic, direct from cross-examination and deposition from hearing.</li>
+<li>Say “inferred” when you are inferring and “unavailable” when evidence is missing.</li>
+<li>Do not invent a source, a past-paper question or a frequency.</li>
+</ul>
+<h2 id="part-3"><a aria-hidden="true" tabindex="-1" href="#part-3"><span class="icon icon-link"></span></a>Part 3</h2>
+<aside class="study-callout" data-kind="warning"><strong>Scope of this analysis</strong><p>Five past papers were supplied: compforen-sem1-2324, compforen-sem2-2324, compforen-sem1-2425, compforen-sem1-2526 and compforen-sem2-2526. This page describes only what those five papers contain. No marking schemes, examiner reports, answer keys or lecturer instructions were supplied, so nothing here is a historical frequency across all years, a statistical trend or a confirmed prediction. The ratings marked “Inferred priority” are my own study-planning judgement.</p></aside>
+<h2 id="what-the-papers-show"><a aria-hidden="true" tabindex="-1" href="#what-the-papers-show"><span class="icon icon-link"></span></a>What the papers show</h2>
+<p>All five papers have a multiple-choice section worth 30 marks. Four have a short-answer or structured Section B and a one-question Section C; compforen-sem2-2324 has seven Section B questions worth 70 marks and no Section C. The two 2025/2026 papers use scenario-based Section B and C questions. [src: compforen-sem1-2324, p. 1] [src: compforen-sem2-2324, p. 1] [src: compforen-sem1-2425, p. 1] [src: compforen-sem1-2526, p. 1] [src: compforen-sem2-2526, p. 1]</p>
+<p>See <code>past-papers.md</code> for every question with page references.</p>
+<h2 id="topics-that-recur-in-the-supplied-papers"><a aria-hidden="true" tabindex="-1" href="#topics-that-recur-in-the-supplied-papers"><span class="icon icon-link"></span></a>Topics that recur in the supplied papers</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Topic</th><th>Where it appears in the sample</th></tr></thead><tbody><tr><td>Browser-history reconstruction challenge (multiple choice)</td><td>compforen-sem1-2324 A1, compforen-sem2-2324 A1, compforen-sem1-2425 A12</td></tr><tr><td>Bit-stream image purpose</td><td>compforen-sem1-2324 A10, compforen-sem2-2324 A4</td></tr><tr><td>FAT purpose</td><td>compforen-sem1-2324 A5, compforen-sem2-2324 A2</td></tr><tr><td>Firewall log content</td><td>compforen-sem1-2324 A7, compforen-sem2-2324 A3</td></tr><tr><td><code>ipconfig /all</code></td><td>compforen-sem1-2324 A11, compforen-sem2-2324 A5</td></tr><tr><td>Hardware write blocker</td><td>compforen-sem1-2324 A13, compforen-sem2-2324 A6, compforen-sem2-2526 A1</td></tr><tr><td>Social media first page (identical wording)</td><td>compforen-sem1-2324 A3, compforen-sem2-2324 A13</td></tr><tr><td>Cloud evidence: three challenges and virtual environments (identical wording)</td><td>compforen-sem1-2425 B1, compforen-sem2-2324 B7</td></tr><tr><td>Financial institution breach: three tools and two reasons for protocol knowledge (identical wording)</td><td>compforen-sem1-2324 B5, compforen-sem2-2324 B5</td></tr><tr><td>Email header analysis</td><td>compforen-sem2-2324 B6, compforen-sem1-2425 B4, compforen-sem1-2526 C1, compforen-sem2-2526 A11, A14 and B3</td></tr><tr><td>Report writing</td><td>compforen-sem1-2324 B4, compforen-sem2-2324 B3, compforen-sem1-2526 B4</td></tr><tr><td>Steganography</td><td>compforen-sem1-2324 A2, compforen-sem2-2324 B4, compforen-sem1-2526 B3, compforen-sem2-2526 B5 (modified JPEG header)</td></tr><tr><td>Acquisition formats</td><td>compforen-sem1-2324 B1, compforen-sem1-2425 B5</td></tr><tr><td>Volatile data and memory</td><td>compforen-sem1-2425 A3 and A8, compforen-sem1-2526 B2, compforen-sem2-2526 A3</td></tr><tr><td>Mobile forensics</td><td>compforen-sem2-2324 A7, compforen-sem1-2526 B1, compforen-sem2-2526 A4 and B4</td></tr><tr><td>FAT slack space and recovery</td><td>compforen-sem1-2324 A14, compforen-sem1-2425 B2</td></tr></tbody></table>
+<p>All entries are page-referenced in <code>past-papers.md</code>. Repetition in five papers shows that the question or topic was reused in this sample; it does not show how the topic will be weighted in a future paper.</p>
+<h2 id="scenario-questions-in-the-sample"><a aria-hidden="true" tabindex="-1" href="#scenario-questions-in-the-sample"><span class="icon icon-link"></span></a>Scenario questions in the sample</h2>
+<p>The Section C cases are: a cyber cafe malware investigation (compforen-sem1-2324), an online scam with a desktop, printer and router (compforen-sem1-2425), a phishing email (compforen-sem1-2526) and an insider data-theft case across a workstation, mobile device, network and email (compforen-sem2-2526). Each asks for methodology or analysis steps tied to the story. [src: compforen-sem1-2324, p. 10] [src: compforen-sem1-2425, p. 9] [src: compforen-sem1-2526, p. 8] [src: compforen-sem2-2526, p. 9]</p>
+<h2 id="inferred-priorities-for-this-part"><a aria-hidden="true" tabindex="-1" href="#inferred-priorities-for-this-part"><span class="icon icon-link"></span></a>Inferred priorities for this part</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Topic</th><th>Inferred priority</th><th>Why</th><th>Evidence in this bundle</th></tr></thead><tbody><tr><td>Email header and phishing analysis</td><td>High</td><td>Present in four of the five supplied papers</td><td>Table above</td></tr><tr><td>Data acquisition formats and write blockers</td><td>High</td><td>Repeated in multiple-choice and written questions</td><td>Table above</td></tr><tr><td>Volatile data and memory forensics</td><td>High</td><td>Written and multiple-choice questions; backed by Lab 5</td><td>Chapter s3-04</td></tr><tr><td>Steganography</td><td>Medium</td><td>Appears in four of the five supplied papers (not compforen-sem1-2425); Lab 7 gives a worked example</td><td>Chapter s3-06</td></tr><tr><td>Mobile and cloud forensics</td><td>Medium</td><td>Present in the sample; this part has no lab on them</td><td>Past-paper inventory</td></tr><tr><td>FAT, slack space and recovery</td><td>Medium</td><td>Two papers; also named in the hint image</td><td>Chapter s3-08</td></tr><tr><td>Windows registry and artifact mapping</td><td>Medium</td><td>Labs 3 and 6 train it; the 2025/2026 papers ask for Windows examination</td><td>Chapters s3-02 and s3-05</td></tr><tr><td>Network log analysis and Wireshark</td><td>Medium</td><td>Labs 1, 2 and 4; Section B network questions</td><td>Chapters s3-01 and s3-03</td></tr></tbody></table>
+<aside class="study-callout" data-kind="exam"><strong>Using these priorities</strong><p>If your lecturer publishes a syllabus or topic list, it overrides this table. The supplied hint image also names residual data, slack space, chain of custody and common collection mistakes, which fit the priorities above. [src: 6093478997619577784-121, p. 1]</p></aside>
+<h2 id="what-is-not-available-2"><a aria-hidden="true" tabindex="-1" href="#what-is-not-available-2"><span class="icon icon-link"></span></a>What is not available</h2>
+<ul>
+<li>Marking schemes, model answers and mark breakdowns.</li>
+<li>Examiner reports and lecturer instructions.</li>
+<li>Papers before 2023/2024 or other sessions’ lecture slides.</li>
+<li>The image of the email header on page 9 of compforen-sem1-2526.</li>
+</ul>
+<h2 id="answer-writing-checklist-2"><a aria-hidden="true" tabindex="-1" href="#answer-writing-checklist-2"><span class="icon icon-link"></span></a>Answer-writing checklist</h2>
+<ul>
+<li>Read the sub-questions before the scenario, then the scenario, then the sub-questions again. [src: 6093478997619577784-121, p. 1]</li>
+<li>Name the artifact or tool and say what it proves.</li>
+<li>Answer exactly the number of points asked (for example “THREE”).</li>
+<li>Justify with the scenario’s own evidence.</li>
+<li>Do not invent a statute, tool name or frequency; check your slides.</li>
+</ul> </article> <section class="study-prose study-bundle-warnings" aria-labelledby="bundle-warnings"> <h2 id="bundle-warnings">Bundle warnings</h2> <ul class="study-report-list"> <li>Not human-reviewed; verification remains unverified.</li><li>Contradictory shutdown advice across slides: 01 slide 11 (leave on), 02-1 slides 33 and 49 (orderly shutdown versus unplug), 03 slide 2 (do not shut down before checking processes). Confirm the expected answer.</li><li>02-2 slide 3 says three types of evidence but lists five.</li><li>Missing or image-only content: 01 slides 6, 9, 11; 02-0 slides 16-21, 27-28; 02-1 slides 4, 20, 25, 46; 02-2 slides 7, 8, 22-27, 29, 35, 40-42; 03 slides 9, 29-32.</li><li>02-3-4 slide 19 notes describe RegRipper, and slide 23 notes list a feature that does not look like memory forensics; verify.</li><li>Court limits and statute details come from slide text and may have changed; verify against current law.</li><li>Run studyforge validate before importing; no validator was run in generating this bundle.</li><li>Historical examination analysis is unavailable in this session; priorities in exam-analysis.md are inferred from lecture content only.</li><li>Diagram, screenshot or image-only content was not extracted for: 04 slides 8, 41, 42; 05 slides 11, 17, 22, 26; 06 slides 9, 26, 27; 07 slides 14, 25, 27; 08 slides 5, 18, 20, 38, 40-42. Nothing was guessed for these.</li><li>Slide 41 of 04 (two registry examination methods) is a diagram. The chapter infers image-based versus live analysis from slide 42&#39;s notes and flags it for review.</li><li>Contradictions flagged in the chapters: Linux inode pointers called direct (04 slide 71) and indirect (slide 72); inode MAC times described as creation (slide 71) versus ctime as change (slide 47); timestamp versus timestomp (slides 44 and 47); USBSTOR spelt USBTOR on 04 slide 39.</li><li>Apple Mail file extensions differ between 06 slide 15 (.mbox, .emlc) and slide 28 (.emlx); both are recorded in the chapter.</li><li>Worked examples marked as own numbers or own scenario are original explanations, not from the slides.</li><li>08 slide 37 text for Criminal Procedure Code Section 51 is partly garbled; check the original wording.</li><li>Schema checks are not a substitute for human review of educational correctness; verification stays unverified.</li><li>Lab screenshots were not supplied as images; answers visible only in screenshots are left as &#39;in a screenshot&#39; and not guessed.</li><li>Lab 1: the attacker&#39;s origin city and the exact first-SQLi URI (frame 357) are not in the text. Lab 1 Q3 text says script.php while other text says search.php.</li><li>Lab 5: values for Q1, Q5, Q8, Q9, Q10, Q11, Q14 and Q15 are screenshot-only; Q13&#39;s program name is inferred from the summary mention of Skype.exe.</li><li>Lab 6: most final values are screenshot-only; the Q10 and Q11 notes may be swapped relative to the question text; the App Paths key path in the lab omits &#39;Microsoft&#39;.</li><li>Lab 4 states SMB runs over UDP and TCP; this bundle notes the capture used TCP port 445. The link between ssales, HR-PC and 10.0.0.130 is not clear in the text.</li><li>Lab 3 infers tampering from an all-zero file; other causes are not ruled out in the lab.</li><li>Lab 7 uses a synthetic fsevents workaround and names the tool ios_apt-windows-x64.exe; check the executable name on your system.</li><li>Page 9 of compforen-sem1-2526 holds an email-header image that was not available; the three header indicators were not answered from it.</li><li>The hint image does not name its author; &#39;cs sketching&#39; is read as crime-scene sketching, which is uncertain.</li><li>Suggested multiple-choice answers and answer outlines are my own reasoning, not an official key, and are labelled as not from the slides.</li><li>compforen-sem1-2425 cover says Semester 1 2024/2025 but the date field reads January 2024.</li><li>Assignment 1 notes are revision guidance, not a submission-ready answer; Malaysian statutes are not named in the supplied sources.</li><li>No studyforge validator was run; only a local JSON schema and reference check was performed on the files in this bundle.</li><li>Merged from 3 separately generated parts.</li><li>Past-paper practice: 75 multiple-choice questions were added to the quiz (ids start with pp-) with AI-reasoned suggested answers; no official key was supplied. Per paper: compforen-sem1-2324 18, compforen-sem1-2425 14, compforen-sem2-2324 13, compforen-sem1-2526 15, compforen-sem2-2526 15.</li><li>Five multiple-choice questions were left unanswered because they could not be settled (sem1-2324 Q3 and Q12, sem2-2324 Q12 and Q13, sem1-2425 Q14); they are listed in past-papers.md.</li><li>Written past-paper questions have recommended answers in past-papers.md; marking points and mark splits are AI estimates, not an official scheme. Questions marked low confidence need checking against lecture notes.</li><li>sem2-2324 B5 part (a) was cropped in the scan; the answer reuses sem1-2324 B5, which the inventory showed to be the same scenario.</li> </ul> </section> </div> </div> <aside class="study-rail study-rail-right"> <nav class="study-page-toc" aria-label="On this page" data-study-toc-panel><h2>On this page</h2><ul class="study-toc-list"><li><a href="#part-1" data-toc-link="part-1">Part 1</a></li><li><a href="#what-is-available" data-toc-link="what-is-available">What is available</a></li><li><a href="#what-is-not-available" data-toc-link="what-is-not-available">What is not available</a></li><li><a href="#questions-posed-inside-the-slides" data-toc-link="questions-posed-inside-the-slides">Questions posed inside the slides</a></li><li><a href="#inferred-priorities" data-toc-link="inferred-priorities">Inferred priorities</a></li><li><a href="#answer-writing-checklist" data-toc-link="answer-writing-checklist">Answer-writing checklist</a></li><li><a href="#part-2" data-toc-link="part-2">Part 2</a></li><li><a href="#what-is-available-1" data-toc-link="what-is-available-1">What is available</a></li><li><a href="#what-is-not-available-1" data-toc-link="what-is-not-available-1">What is not available</a></li><li><a href="#in-slide-practice-questions-observed-not-past-paper-evidence" data-toc-link="in-slide-practice-questions-observed-not-past-paper-evidence">In-slide practice questions (observed, not past-paper evidence)</a></li><li><a href="#inferred-priorities-1" data-toc-link="inferred-priorities-1">Inferred priorities</a></li><li><a href="#suggested-revision-sequence" data-toc-link="suggested-revision-sequence">Suggested revision sequence</a></li><li><a href="#answer-writing-checklist-1" data-toc-link="answer-writing-checklist-1">Answer-writing checklist</a></li><li><a href="#part-3" data-toc-link="part-3">Part 3</a></li><li><a href="#what-the-papers-show" data-toc-link="what-the-papers-show">What the papers show</a></li><li><a href="#topics-that-recur-in-the-supplied-papers" data-toc-link="topics-that-recur-in-the-supplied-papers">Topics that recur in the supplied papers</a></li><li><a href="#scenario-questions-in-the-sample" data-toc-link="scenario-questions-in-the-sample">Scenario questions in the sample</a></li><li><a href="#inferred-priorities-for-this-part" data-toc-link="inferred-priorities-for-this-part">Inferred priorities for this part</a></li><li><a href="#what-is-not-available-2" data-toc-link="what-is-not-available-2">What is not available</a></li><li><a href="#answer-writing-checklist-2" data-toc-link="answer-writing-checklist-2">Answer-writing checklist</a></li></ul></nav> </aside> </div> </div> <dialog id="study-subject-nav" class="study-nav-dialog" data-study-nav-dialog aria-labelledby="study-nav-dialog-title"> <div class="study-nav-dialog-head"> <div> <span class="study-nav-dialog-kicker">Subject workspace</span> <strong id="study-nav-dialog-title">Computer Forensics</strong> </div> <button type="button" class="study-nav-dialog-close" data-study-nav-close aria-label="Close subject navigation"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path> </svg> </button> </div> <div class="study-nav-dialog-body"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/computer-forensics/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Digital forensics foundations, law and landscape</span> </a> </li><li> <a href="/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> </a> </li><li> <a href="/study/computer-forensics/chapters/03-data-acquisition/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Data acquisition</span> </a> </li><li> <a href="/study/computer-forensics/chapters/04-os-and-multimedia-forensics/"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: OS and Multimedia Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/05-network-forensics/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Network forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/06-email-social-media-forensics/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Email &amp; Social Media Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/07-various-internet-forensics/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Various Internet Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/08-report-writing-expert-witness/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Report Writing &amp; Expert Witness</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/lab-01-web-investigation-sql-injection-and-reverse-shell/"> <span class="study-nav-number"> 01 </span> <span>Labs 1–2: Web investigation: SQL injection and reverse shell</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-03-malware-and-disk-evidence-fake-sysinternals/"> <span class="study-nav-number"> 03 </span> <span>Lab 3: Malware and disk evidence: fake SysInternals</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-04-psexec-and-smb-lateral-movement/"> <span class="study-nav-number"> 04 </span> <span>Lab 4: PsExec and SMB lateral movement</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-05-memory-forensics-with-volatility-2/"> <span class="study-nav-number"> 05 </span> <span>Lab 5: Memory forensics with Volatility 2</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-06-endpoint-and-disk-forensics-hireme/"> <span class="study-nav-number"> 06 </span> <span>Lab 6: Endpoint and disk forensics: HireMe</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-07-macos-forensics-and-steganography/"> <span class="study-nav-number"> 07 </span> <span>Lab 7: macOS forensics and steganography</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">2</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/extra-first-responder-assignment/"> <span class="study-nav-number"> 01 </span> <span>First responder assignment: digital evidence investigation</span> </a> </li><li> <a href="/study/computer-forensics/chapters/extra-exam-hints-and-answer-outlines/"> <span class="study-nav-number"> 02 </span> <span>Exam hints and answer outlines</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a class="is-active" href="/study/computer-forensics/exam-analysis/" aria-current="page"> <span>Exam analysis</span> </a> </li><li> <a href="/study/computer-forensics/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/computer-forensics/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/computer-forensics/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/computer-forensics/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="computer-forensics" data-quiz-total="237" data-card-total="195" data-quiz-answers="{&#34;s1-q-001&#34;:0,&#34;s1-q-002&#34;:1,&#34;s1-q-003&#34;:2,&#34;s1-q-004&#34;:1,&#34;s1-q-005&#34;:1,&#34;s1-q-006&#34;:1,&#34;s1-q-007&#34;:0,&#34;s1-q-008&#34;:1,&#34;s1-q-009&#34;:1,&#34;s1-q-010&#34;:2,&#34;s1-q-011&#34;:2,&#34;s1-q-012&#34;:1,&#34;s1-q-013&#34;:1,&#34;s1-q-014&#34;:2,&#34;s1-q-015&#34;:1,&#34;s1-q-016&#34;:1,&#34;s1-q-017&#34;:1,&#34;s1-q-018&#34;:1,&#34;s1-q-019&#34;:2,&#34;s1-q-020&#34;:1,&#34;s1-q-021&#34;:2,&#34;s1-q-022&#34;:1,&#34;s1-q-023&#34;:1,&#34;s1-q-024&#34;:1,&#34;s1-q-025&#34;:1,&#34;s1-q-026&#34;:1,&#34;s1-q-027&#34;:2,&#34;s1-q-028&#34;:1,&#34;s1-q-029&#34;:1,&#34;s1-q-030&#34;:3,&#34;s1-q-031&#34;:1,&#34;s1-q-032&#34;:1,&#34;s2-q-001&#34;:1,&#34;s2-q-002&#34;:0,&#34;s2-q-003&#34;:0,&#34;s2-q-004&#34;:0,&#34;s2-q-005&#34;:0,&#34;s2-q-006&#34;:1,&#34;s2-q-007&#34;:2,&#34;s2-q-008&#34;:0,&#34;s2-q-009&#34;:0,&#34;s2-q-010&#34;:3,&#34;s2-q-011&#34;:3,&#34;s2-q-012&#34;:2,&#34;s2-q-013&#34;:0,&#34;s2-q-014&#34;:0,&#34;s2-q-015&#34;:1,&#34;s2-q-016&#34;:2,&#34;s2-q-017&#34;:2,&#34;s2-q-018&#34;:3,&#34;s2-q-019&#34;:2,&#34;s2-q-020&#34;:2,&#34;s2-q-021&#34;:0,&#34;s2-q-022&#34;:1,&#34;s2-q-023&#34;:0,&#34;s2-q-024&#34;:1,&#34;s2-q-025&#34;:0,&#34;s2-q-026&#34;:0,&#34;s2-q-027&#34;:3,&#34;s2-q-028&#34;:1,&#34;s2-q-029&#34;:3,&#34;s2-q-030&#34;:2,&#34;s2-q-031&#34;:3,&#34;s2-q-032&#34;:0,&#34;s2-q-033&#34;:3,&#34;s2-q-034&#34;:0,&#34;s2-q-035&#34;:0,&#34;s2-q-036&#34;:1,&#34;s2-q-037&#34;:1,&#34;s2-q-038&#34;:3,&#34;s2-q-039&#34;:0,&#34;s2-q-040&#34;:2,&#34;s2-q-041&#34;:0,&#34;s2-q-042&#34;:1,&#34;s2-q-043&#34;:3,&#34;s2-q-044&#34;:3,&#34;s2-q-045&#34;:1,&#34;s2-q-046&#34;:2,&#34;s2-q-047&#34;:2,&#34;s2-q-048&#34;:3,&#34;s2-q-049&#34;:0,&#34;s2-q-050&#34;:3,&#34;s2-q-051&#34;:1,&#34;s2-q-052&#34;:3,&#34;s2-q-053&#34;:2,&#34;s2-q-054&#34;:1,&#34;s2-q-055&#34;:0,&#34;s2-q-056&#34;:0,&#34;s2-q-057&#34;:1,&#34;s2-q-058&#34;:2,&#34;s2-q-059&#34;:0,&#34;s2-q-060&#34;:2,&#34;s2-q-061&#34;:3,&#34;s2-q-062&#34;:1,&#34;s2-q-063&#34;:0,&#34;s2-q-064&#34;:2,&#34;s2-q-065&#34;:3,&#34;s2-q-066&#34;:2,&#34;s2-q-067&#34;:1,&#34;s2-q-068&#34;:1,&#34;s2-q-069&#34;:1,&#34;s2-q-070&#34;:1,&#34;s2-q-071&#34;:1,&#34;s2-q-072&#34;:2,&#34;s2-q-073&#34;:1,&#34;s2-q-074&#34;:1,&#34;s2-q-075&#34;:2,&#34;s2-q-076&#34;:0,&#34;s2-q-077&#34;:2,&#34;s2-q-078&#34;:2,&#34;s2-q-079&#34;:3,&#34;s2-q-080&#34;:2,&#34;s2-q-081&#34;:1,&#34;s2-q-082&#34;:0,&#34;s2-q-083&#34;:0,&#34;s2-q-084&#34;:1,&#34;s2-q-085&#34;:3,&#34;s2-q-086&#34;:1,&#34;s2-q-087&#34;:2,&#34;s2-q-088&#34;:3,&#34;s3-q-001&#34;:1,&#34;s3-q-002&#34;:2,&#34;s3-q-003&#34;:3,&#34;s3-q-004&#34;:0,&#34;s3-q-005&#34;:1,&#34;s3-q-006&#34;:2,&#34;s3-q-007&#34;:3,&#34;s3-q-008&#34;:0,&#34;s3-q-009&#34;:1,&#34;s3-q-010&#34;:2,&#34;s3-q-011&#34;:3,&#34;s3-q-012&#34;:0,&#34;s3-q-013&#34;:1,&#34;s3-q-014&#34;:2,&#34;s3-q-015&#34;:3,&#34;s3-q-016&#34;:0,&#34;s3-q-017&#34;:1,&#34;s3-q-018&#34;:2,&#34;s3-q-019&#34;:3,&#34;s3-q-020&#34;:0,&#34;s3-q-021&#34;:1,&#34;s3-q-022&#34;:2,&#34;s3-q-023&#34;:3,&#34;s3-q-024&#34;:0,&#34;s3-q-025&#34;:1,&#34;s3-q-026&#34;:2,&#34;s3-q-027&#34;:3,&#34;s3-q-028&#34;:0,&#34;s3-q-029&#34;:1,&#34;s3-q-030&#34;:2,&#34;s3-q-031&#34;:3,&#34;s3-q-032&#34;:0,&#34;s3-q-033&#34;:1,&#34;s3-q-034&#34;:2,&#34;s3-q-035&#34;:3,&#34;s3-q-036&#34;:0,&#34;s3-q-037&#34;:1,&#34;s3-q-038&#34;:2,&#34;s3-q-039&#34;:3,&#34;s3-q-040&#34;:0,&#34;s3-q-041&#34;:1,&#34;s3-q-042&#34;:2,&#34;pp-sem1-2324-q01&#34;:1,&#34;pp-sem1-2324-q02&#34;:1,&#34;pp-sem1-2324-q04&#34;:3,&#34;pp-sem1-2324-q05&#34;:2,&#34;pp-sem1-2324-q06&#34;:3,&#34;pp-sem1-2324-q07&#34;:1,&#34;pp-sem1-2324-q08&#34;:2,&#34;pp-sem1-2324-q09&#34;:3,&#34;pp-sem1-2324-q10&#34;:2,&#34;pp-sem1-2324-q11&#34;:0,&#34;pp-sem1-2324-q13&#34;:3,&#34;pp-sem1-2324-q14&#34;:0,&#34;pp-sem1-2324-q15&#34;:3,&#34;pp-sem1-2324-q16&#34;:1,&#34;pp-sem1-2324-q17&#34;:0,&#34;pp-sem1-2324-q18&#34;:2,&#34;pp-sem1-2324-q19&#34;:1,&#34;pp-sem1-2324-q20&#34;:2,&#34;pp-sem1-2425-q01&#34;:0,&#34;pp-sem1-2425-q02&#34;:0,&#34;pp-sem1-2425-q03&#34;:1,&#34;pp-sem1-2425-q04&#34;:2,&#34;pp-sem1-2425-q05&#34;:3,&#34;pp-sem1-2425-q06&#34;:3,&#34;pp-sem1-2425-q07&#34;:0,&#34;pp-sem1-2425-q08&#34;:1,&#34;pp-sem1-2425-q09&#34;:1,&#34;pp-sem1-2425-q10&#34;:2,&#34;pp-sem1-2425-q11&#34;:0,&#34;pp-sem1-2425-q12&#34;:1,&#34;pp-sem1-2425-q13&#34;:1,&#34;pp-sem1-2425-q15&#34;:3,&#34;pp-sem2-2324-q01&#34;:1,&#34;pp-sem2-2324-q02&#34;:2,&#34;pp-sem2-2324-q03&#34;:1,&#34;pp-sem2-2324-q04&#34;:2,&#34;pp-sem2-2324-q05&#34;:0,&#34;pp-sem2-2324-q06&#34;:3,&#34;pp-sem2-2324-q07&#34;:2,&#34;pp-sem2-2324-q08&#34;:2,&#34;pp-sem2-2324-q09&#34;:2,&#34;pp-sem2-2324-q10&#34;:0,&#34;pp-sem2-2324-q11&#34;:1,&#34;pp-sem2-2324-q14&#34;:2,&#34;pp-sem2-2324-q15&#34;:0,&#34;pp-sem1-2526-q01&#34;:0,&#34;pp-sem1-2526-q02&#34;:1,&#34;pp-sem1-2526-q03&#34;:1,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:2,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:0,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:2,&#34;pp-sem1-2526-q13&#34;:0,&#34;pp-sem1-2526-q14&#34;:1,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2526-q01&#34;:1,&#34;pp-sem2-2526-q02&#34;:1,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:1,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:1,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:1,&#34;pp-sem2-2526-q09&#34;:1,&#34;pp-sem2-2526-q10&#34;:1,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:1,&#34;pp-sem2-2526-q13&#34;:1,&#34;pp-sem2-2526-q14&#34;:1,&#34;pp-sem2-2526-q15&#34;:1}" data-card-ids="[&#34;s1-fc-001&#34;,&#34;s1-fc-002&#34;,&#34;s1-fc-003&#34;,&#34;s1-fc-004&#34;,&#34;s1-fc-005&#34;,&#34;s1-fc-006&#34;,&#34;s1-fc-007&#34;,&#34;s1-fc-008&#34;,&#34;s1-fc-009&#34;,&#34;s1-fc-010&#34;,&#34;s1-fc-011&#34;,&#34;s1-fc-012&#34;,&#34;s1-fc-013&#34;,&#34;s1-fc-014&#34;,&#34;s1-fc-015&#34;,&#34;s1-fc-016&#34;,&#34;s1-fc-017&#34;,&#34;s1-fc-018&#34;,&#34;s1-fc-019&#34;,&#34;s1-fc-020&#34;,&#34;s1-fc-021&#34;,&#34;s1-fc-022&#34;,&#34;s1-fc-023&#34;,&#34;s1-fc-024&#34;,&#34;s1-fc-025&#34;,&#34;s1-fc-026&#34;,&#34;s1-fc-027&#34;,&#34;s1-fc-028&#34;,&#34;s1-fc-029&#34;,&#34;s1-fc-030&#34;,&#34;s1-fc-031&#34;,&#34;s1-fc-032&#34;,&#34;s1-fc-033&#34;,&#34;s1-fc-034&#34;,&#34;s1-fc-035&#34;,&#34;s1-fc-036&#34;,&#34;s2-fc-001&#34;,&#34;s2-fc-002&#34;,&#34;s2-fc-003&#34;,&#34;s2-fc-004&#34;,&#34;s2-fc-005&#34;,&#34;s2-fc-006&#34;,&#34;s2-fc-007&#34;,&#34;s2-fc-008&#34;,&#34;s2-fc-009&#34;,&#34;s2-fc-010&#34;,&#34;s2-fc-011&#34;,&#34;s2-fc-012&#34;,&#34;s2-fc-013&#34;,&#34;s2-fc-014&#34;,&#34;s2-fc-015&#34;,&#34;s2-fc-016&#34;,&#34;s2-fc-017&#34;,&#34;s2-fc-018&#34;,&#34;s2-fc-019&#34;,&#34;s2-fc-020&#34;,&#34;s2-fc-021&#34;,&#34;s2-fc-022&#34;,&#34;s2-fc-023&#34;,&#34;s2-fc-024&#34;,&#34;s2-fc-025&#34;,&#34;s2-fc-026&#34;,&#34;s2-fc-027&#34;,&#34;s2-fc-028&#34;,&#34;s2-fc-029&#34;,&#34;s2-fc-030&#34;,&#34;s2-fc-031&#34;,&#34;s2-fc-032&#34;,&#34;s2-fc-033&#34;,&#34;s2-fc-034&#34;,&#34;s2-fc-035&#34;,&#34;s2-fc-036&#34;,&#34;s2-fc-037&#34;,&#34;s2-fc-038&#34;,&#34;s2-fc-039&#34;,&#34;s2-fc-040&#34;,&#34;s2-fc-041&#34;,&#34;s2-fc-042&#34;,&#34;s2-fc-043&#34;,&#34;s2-fc-044&#34;,&#34;s2-fc-045&#34;,&#34;s2-fc-046&#34;,&#34;s2-fc-047&#34;,&#34;s2-fc-048&#34;,&#34;s2-fc-049&#34;,&#34;s2-fc-050&#34;,&#34;s2-fc-051&#34;,&#34;s2-fc-052&#34;,&#34;s2-fc-053&#34;,&#34;s2-fc-054&#34;,&#34;s2-fc-055&#34;,&#34;s2-fc-056&#34;,&#34;s2-fc-057&#34;,&#34;s2-fc-058&#34;,&#34;s2-fc-059&#34;,&#34;s2-fc-060&#34;,&#34;s2-fc-061&#34;,&#34;s2-fc-062&#34;,&#34;s2-fc-063&#34;,&#34;s2-fc-064&#34;,&#34;s2-fc-065&#34;,&#34;s2-fc-066&#34;,&#34;s2-fc-067&#34;,&#34;s2-fc-068&#34;,&#34;s2-fc-069&#34;,&#34;s2-fc-070&#34;,&#34;s2-fc-071&#34;,&#34;s2-fc-072&#34;,&#34;s2-fc-073&#34;,&#34;s2-fc-074&#34;,&#34;s2-fc-075&#34;,&#34;s2-fc-076&#34;,&#34;s2-fc-077&#34;,&#34;s2-fc-078&#34;,&#34;s2-fc-079&#34;,&#34;s2-fc-080&#34;,&#34;s2-fc-081&#34;,&#34;s2-fc-082&#34;,&#34;s2-fc-083&#34;,&#34;s2-fc-084&#34;,&#34;s2-fc-085&#34;,&#34;s2-fc-086&#34;,&#34;s2-fc-087&#34;,&#34;s2-fc-088&#34;,&#34;s2-fc-089&#34;,&#34;s2-fc-090&#34;,&#34;s2-fc-091&#34;,&#34;s2-fc-092&#34;,&#34;s2-fc-093&#34;,&#34;s2-fc-094&#34;,&#34;s2-fc-095&#34;,&#34;s2-fc-096&#34;,&#34;s2-fc-097&#34;,&#34;s2-fc-098&#34;,&#34;s2-fc-099&#34;,&#34;s2-fc-100&#34;,&#34;s2-fc-101&#34;,&#34;s2-fc-102&#34;,&#34;s2-fc-103&#34;,&#34;s2-fc-104&#34;,&#34;s2-fc-105&#34;,&#34;s2-fc-106&#34;,&#34;s2-fc-107&#34;,&#34;s2-fc-108&#34;,&#34;s2-fc-109&#34;,&#34;s2-fc-110&#34;,&#34;s2-fc-111&#34;,&#34;s2-fc-112&#34;,&#34;s2-fc-113&#34;,&#34;s2-fc-114&#34;,&#34;s2-fc-115&#34;,&#34;s2-fc-116&#34;,&#34;s2-fc-117&#34;,&#34;s3-fc-001&#34;,&#34;s3-fc-002&#34;,&#34;s3-fc-003&#34;,&#34;s3-fc-004&#34;,&#34;s3-fc-005&#34;,&#34;s3-fc-006&#34;,&#34;s3-fc-007&#34;,&#34;s3-fc-008&#34;,&#34;s3-fc-009&#34;,&#34;s3-fc-010&#34;,&#34;s3-fc-011&#34;,&#34;s3-fc-012&#34;,&#34;s3-fc-013&#34;,&#34;s3-fc-014&#34;,&#34;s3-fc-015&#34;,&#34;s3-fc-016&#34;,&#34;s3-fc-017&#34;,&#34;s3-fc-018&#34;,&#34;s3-fc-019&#34;,&#34;s3-fc-020&#34;,&#34;s3-fc-021&#34;,&#34;s3-fc-022&#34;,&#34;s3-fc-023&#34;,&#34;s3-fc-024&#34;,&#34;s3-fc-025&#34;,&#34;s3-fc-026&#34;,&#34;s3-fc-027&#34;,&#34;s3-fc-028&#34;,&#34;s3-fc-029&#34;,&#34;s3-fc-030&#34;,&#34;s3-fc-031&#34;,&#34;s3-fc-032&#34;,&#34;s3-fc-033&#34;,&#34;s3-fc-034&#34;,&#34;s3-fc-035&#34;,&#34;s3-fc-036&#34;,&#34;s3-fc-037&#34;,&#34;s3-fc-038&#34;,&#34;s3-fc-039&#34;,&#34;s3-fc-040&#34;,&#34;s3-fc-041&#34;,&#34;s3-fc-042&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#part-1" data-toc-link="part-1">Part 1</a></li><li><a href="#what-is-available" data-toc-link="what-is-available">What is available</a></li><li><a href="#what-is-not-available" data-toc-link="what-is-not-available">What is not available</a></li><li><a href="#questions-posed-inside-the-slides" data-toc-link="questions-posed-inside-the-slides">Questions posed inside the slides</a></li><li><a href="#inferred-priorities" data-toc-link="inferred-priorities">Inferred priorities</a></li><li><a href="#answer-writing-checklist" data-toc-link="answer-writing-checklist">Answer-writing checklist</a></li><li><a href="#part-2" data-toc-link="part-2">Part 2</a></li><li><a href="#what-is-available-1" data-toc-link="what-is-available-1">What is available</a></li><li><a href="#what-is-not-available-1" data-toc-link="what-is-not-available-1">What is not available</a></li><li><a href="#in-slide-practice-questions-observed-not-past-paper-evidence" data-toc-link="in-slide-practice-questions-observed-not-past-paper-evidence">In-slide practice questions (observed, not past-paper evidence)</a></li><li><a href="#inferred-priorities-1" data-toc-link="inferred-priorities-1">Inferred priorities</a></li><li><a href="#suggested-revision-sequence" data-toc-link="suggested-revision-sequence">Suggested revision sequence</a></li><li><a href="#answer-writing-checklist-1" data-toc-link="answer-writing-checklist-1">Answer-writing checklist</a></li><li><a href="#part-3" data-toc-link="part-3">Part 3</a></li><li><a href="#what-the-papers-show" data-toc-link="what-the-papers-show">What the papers show</a></li><li><a href="#topics-that-recur-in-the-supplied-papers" data-toc-link="topics-that-recur-in-the-supplied-papers">Topics that recur in the supplied papers</a></li><li><a href="#scenario-questions-in-the-sample" data-toc-link="scenario-questions-in-the-sample">Scenario questions in the sample</a></li><li><a href="#inferred-priorities-for-this-part" data-toc-link="inferred-priorities-for-this-part">Inferred priorities for this part</a></li><li><a href="#what-is-not-available-2" data-toc-link="what-is-not-available-2">What is not available</a></li><li><a href="#answer-writing-checklist-2" data-toc-link="answer-writing-checklist-2">Answer-writing checklist</a></li></ul></nav></details> </div> </dialog> </div>  </main> <footer class="wrap footer"> <span>kyvrtseu</span> <a href="https://github.com/WhitePaper233/yukina" rel="noreferrer">Built on Yukina’s MIT-licensed foundation</a> </footer> <dialog id="site-search" aria-labelledby="search-title"> <div class="dialog-head"> <h2 id="search-title">Search hikki の blog</h2> <form method="dialog"><button type="submit">Close</button></form> </div> <label class="sr-only" for="site-query">Search writing and study materials</label> <input class="hub-filter-control" id="site-query" type="search" placeholder="Search writing and study materials"> <ul class="search-results"> <li data-result data-terms="{&#34;title&#34;:&#34;apoorvctf&#34;,&#34;description&#34;:&#34;the question is about aes-ecb plaintext recovery. it is a cryptographic attack that exploits the weaknesses of the ecb mode.&#34;,&#34;href&#34;:&#34;/2025/03/05/apoorvctf/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;aes-ecb&#34;]}">  <a href="/2025/03/05/ApoorvCTF/">ApoorvCTF</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;nowruz-1404&#34;,&#34;description&#34;:&#34;nowruz 1404 is an online jeopardy-style capture the flag competition organized by the flagmotori team. i played this ctf under re:un10n team and got 10th place. this writeup will cover the crypto challenges only.&#34;,&#34;href&#34;:&#34;/2025/05/01/nowruz-1404/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;predicting python urandom&#34;,&#34;rsa&#34;]}">  <a href="/2025/05/01/Nowruz-1404/">Nowruz-1404</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;cryptohack&#34;,&#34;href&#34;:&#34;/2024/12/23/cryptohack/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;cryptohack&#34;]}">  <a href="/2024/12/23/Cryptohack/">CryptoHack</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;pwn - rop (deadface ctf 2025)&#34;,&#34;description&#34;:&#34;i will make a slight change on how the article will be. instead of one ctf per article, i will make one challenge per article. this will ensure to ease my future writeup reference.&#34;,&#34;href&#34;:&#34;/2025/10/26/pwn1-deadface2025/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;rop&#34;,&#34;ret2libc&#34;]}">  <a href="/2025/10/26/pwn1-deadface2025/">PWN - ROP (Deadface CTF 2025)</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;wargamesmy 2024&#34;,&#34;description&#34;:&#34;writeup for the challenges that i solved in wargames.my 2024. this is my first time participating in wmgy and we solved some solvable challenges.&#34;,&#34;href&#34;:&#34;/2024/12/30/wargamesmy-2024/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;]}">  <a href="/2024/12/30/wargamesMY-2024/">WargamesMY 2024</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;rsa-notes&#34;,&#34;description&#34;:&#34;a practical reference for recognizing a weakness, choosing an attack, and checking the result.&#34;,&#34;href&#34;:&#34;/2026/10/24/rsa-notes/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;rsa&#34;,&#34;crypto&#34;]}">  <a href="/2026/10/24/rsa-notes/">rsa-notes</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;computer forensics&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5223 computer forensics, session 1 of 3. covers digital forensics foundations and law, the first responder sop, the investigation methodology, digital evidence, policies, ethics and tools, and data acquisition. built only from the lecture slides supplied for this session.&#34;,&#34;href&#34;:&#34;/study/computer-forensics/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/computer-forensics/">Computer Forensics</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;information security management&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb4122 information security management. covers laws and ethics, security policy, frameworks and models, seta programmes, contingency planning, incident response, bia, bcp and drp, plus a supplementary chapter on risk management and audit. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/information-security-management/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/information-security-management/">Information Security Management</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;malware analysis&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5213 malware analysis. covers malware types and lab setup, files and virtual memory, the pe format and rva, windows apis, packers, persistence, network communication, injection, hooking and rootkits, analysis workflow and classification, maldocs and scripting malware, plus the labs and six past papers answered interactively.&#34;,&#34;href&#34;:&#34;/study/malware-analysis/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/malware-analysis/">Malware Analysis</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;network security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb3123 network security. covers security concepts, web and transport-layer security (tls, ssh), e-mail and dns security, ipsec, network attacks, firewalls, ids and ips, network access control, wireless and mobile security, and cloud security. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/network-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/network-security/">Network Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;software security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5113 software security. covers security pillars and touchpoints, secure sdlc and owasp samm, input validation and sql injection, static analysis, buffer overflow, broken access control, exception handling and broken authentication. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/software-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/software-security/">Software Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;technology entrepreneurship&#34;,&#34;description&#34;:&#34;final-exam preparation for cgeb4123 technology entrepreneurship, based on byers, dorf and nelson's technology ventures and the lecturer's exam briefing. covers entrepreneurship and capital, opportunities and innovation, the business model canvas and value proposition canvas, the six forces, marketing and the chasm, licensing and sources of capital, with interactive mcqs and section b case practice.&#34;,&#34;href&#34;:&#34;/study/technology-entrepreneurship/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;entrepreneurship&#34;}">  <a href="/study/technology-entrepreneurship/">Technology Entrepreneurship</a> <small>Study bundle · unverified</small>  </li> </ul> <p id="search-empty" role="status" hidden>No matching results.</p> </dialog> <script type="module" src="/_astro/PrototypeLayout.astro_astro_type_script_index_0_lang.XxEhAqQu.js"></script> </body> </html>

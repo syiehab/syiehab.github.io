@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" style="--brand-accent:#e11d2e;--brand-accent-text-dark:#ff6975;--brand-accent-text-light:#a7192a"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta name="author" content="Syihab Dhiaulhaq"><link rel="canonical" href="https://syihabdhiaulhaq.my/study/software-security/chapters/02-secure-sdlc-and-standards/"><meta property="og:type" content="website"><meta property="og:site_name" content="hikki の blog"><meta property="og:title" content="Chapter 2: Secure SDLC and standards · Software Security · hikki の blog"><meta property="og:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta property="og:url" content="https://syihabdhiaulhaq.my/study/software-security/chapters/02-secure-sdlc-and-standards/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Chapter 2: Secure SDLC and standards · Software Security · hikki の blog"><meta name="twitter:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><title>Chapter 2: Secure SDLC and standards · Software Security · hikki の blog</title><script>
+      try {
+        const theme = localStorage.getItem("kyvrtseu-theme");
+        if (theme === "light" || theme === "dark")
+          document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script><!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;04b77205afac403c9715d5351078d1d9&quot;}"></script><link rel="stylesheet" href="/_astro/_page_.CdYHZ0vZ.css">
+<link rel="stylesheet" href="/_astro/about.D4SoKciI.css">
+<style>.study-library,.study-subject{width:min(100% - 2rem,74rem);margin:1.5rem auto 4rem}.study-subject-meta,.study-badges{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}.study-subject-meta{justify-content:space-between;margin-bottom:1.25rem}.study-meta{color:var(--secondary);font-size:.85rem}.study-library .filter-bar{grid-template-columns:2fr 1fr}.study-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;padding:0;list-style:none}.study-cards article,.study-toc,.study-callout,.study-answer,.study-practice{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem}.study-cards h2{font-size:1.35rem;margin:0}.study-cards p{margin:.55rem 0}.study-reading{display:grid;grid-template-columns:minmax(12rem,16rem) minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);align-items:start}.study-toc{position:sticky;top:5rem}.study-toc nav{max-height:calc(100dvh - 10rem);overflow-y:auto;font-size:.85rem}.study-toc ul{list-style:none;padding:0}.study-toc li{margin:.45rem 0}.study-toc-subheading{padding-inline-start:.8rem;color:var(--secondary)}.study-prose{min-width:0;max-width:85ch}.study-prose :is(h2,h3,h4,[id]){scroll-margin-top:5rem}.study-prose h2{font-size:1.6rem;margin:1.8rem 0 .9rem}.study-section>h2{border-inline-start:2px solid var(--crimson);padding-inline-start:.7rem}.study-prose h3{font-size:1.2rem;margin:1.5rem 0 .65rem}.study-prose h4{font-size:1rem;font-weight:650}.study-prose :is(p,ul,ol,figure,pre,table,h4,details,aside){margin-block:.75rem}.study-prose ul{list-style:disc;padding-inline-start:1.5rem}.study-prose ol{list-style:decimal;padding-inline-start:1.5rem}.study-prose a,.study-subject-meta a{color:var(--accent-text);text-decoration:underline}.study-prose table{display:block;overflow-x:auto;border-collapse:collapse}.study-prose :is(th,td){border:1px solid var(--border);padding:.45rem .65rem;text-align:start;vertical-align:top}.study-prose th{background:var(--raised)}.study-prose pre{overflow-x:auto;background:var(--raised);padding:.8rem;white-space:pre}.study-prose img{max-width:100%;height:auto}.study-callout{border-inline-start:3px solid var(--crimson)}.study-callout[data-kind=definition],.study-callout[data-kind=recall]{border-inline-start-color:var(--secondary)}.study-callout>strong{color:var(--accent-text)}.study-subject summary{cursor:pointer;font-weight:650}.study-practice-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}.study-practice button,.study-practice select{color:var(--text);background:var(--raised);border:1px solid var(--border);border-radius:8px;padding:.35rem .65rem}.study-practice button:disabled{opacity:.65}@media(max-width:720px){.study-reading,.study-library .filter-bar{grid-template-columns:minmax(0,1fr)}.study-toc{position:static}.study-toc nav{max-height:40vh}}@media print{body:has(.study-subject){background:#fff;color:#000}body:has(.study-subject) :is(.hub-navbar,.hub-banner,footer,.study-toc,.study-subject-meta,.skip,.study-practice-controls){display:none!important}.study-reading{display:block}.study-subject{width:100%;margin:0}.study-prose{max-width:none}.study-prose :is(a,.study-callout>strong){color:#000}.study-prose :is(details,aside,pre,th){background:#fff;color:#000}.study-prose pre{overflow:visible;font-size:8pt}.study-prose table{display:table;width:100%}.study-prose :is(h2,h3,h4,summary){-moz-column-break-after:avoid;break-after:avoid}body.study-print-cheat .study-section:not(.study-group-cheat-sheet){display:none}}.study-subject-meta button{border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:.35rem .65rem}@media print{.study-prose details::details-content{content-visibility:visible}}.study-print-heading{display:none}@media print{.study-print-heading{display:block}}
+</style>
+<link rel="stylesheet" href="/_astro/assignments.ZbixXRfw.css">
+<link rel="stylesheet" href="/_astro/_slug_.BRn8IODJ.css"><script type="module" src="/_astro/page.8D0meccd.js"></script></head> <body class="prototype-shell"> <a class="skip" href="#content">Skip to content</a> <header class="hub-navbar"> <div class="hub-navbar-inner"> <a class="hub-brand" href="/"> hikki の blog </a> <nav class="hub-desktop-nav" aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> <div class="hub-nav-tools"> <details class="hub-mobile-nav"> <summary aria-label="Navigation menu"> <span>Menu</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m6 9 6 6 6-6"></path> </svg> </summary> <nav aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> </details> <button type="button" id="open-search" aria-label="Search site" title="Search site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle> </svg></button> <button type="button" id="theme" aria-label="Light mode" aria-pressed="false" title="Toggle light mode"><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path> </svg><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path> </svg></button> </div> </div> </header> <main id="content" class="wrap hub-full-width">  <div class="study-bundle" data-study-slug="software-security" data-study-bundle="software-security"> <div class="study-workspace"> <header class="study-subject-header"> <div class="study-header-top"> <nav class="study-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/study-notes/">Study Notes</a></li> <li aria-hidden="true">/</li> <li> <a href="/study/software-security/">Software Security</a> </li> <li aria-hidden="true">/</li> <li aria-current="page">Chapter 02</li> </ol> </nav> <button type="button" class="study-nav-toggle" data-study-nav-open aria-controls="study-subject-nav" aria-expanded="false"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path> </svg>
+Contents
+</button> </div> <div class="study-header-copy"> <h1>Chapter 2: Secure SDLC and standards</h1> <p class="study-header-description">OWASP SAMM, SDLC phases, ISO/IEC 27034, OWASP Top 10, CWE and development methodologies.</p> </div> <div class="study-header-meta">  <span class="study-meta">CCSB5113</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Eight lecture decks, seven lab handouts and three readable past papers, plus the group Assignment 2 report and classmate exam tips</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Cybersecurity</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">
+Updated <time datetime="2026-12-11">2026-12-11</time> </span> </div> </header> <aside class="study-verification" data-status="unverified" aria-label="Verification status"> <strong>Unverified content</strong> <p>Generated from eight lectures, seven lab handouts and three readable papers (one scanned paper not transcribed). Not human-reviewed. Past-paper answers are AI reasoning, not an official key.</p> </aside> <div class="study-workspace-grid"> <aside class="study-rail study-rail-left"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/software-security/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/software-security/chapters/01-overview-and-risk-management/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Overview and risk management</span> </a> </li><li> <a class="is-active" href="/study/software-security/chapters/02-secure-sdlc-and-standards/" aria-current="page"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: Secure SDLC and standards</span> </a> </li><li> <a href="/study/software-security/chapters/03-handling-input-and-sql-injection/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Handling input and SQL injection</span> </a> </li><li> <a href="/study/software-security/chapters/04-static-analysis/"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: Static analysis</span> </a> </li><li> <a href="/study/software-security/chapters/05-buffer-overflow/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Buffer overflow</span> </a> </li><li> <a href="/study/software-security/chapters/06-broken-access-control/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Broken access control</span> </a> </li><li> <a href="/study/software-security/chapters/07-error-and-exception-handling/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Error and exception handling</span> </a> </li><li> <a href="/study/software-security/chapters/08-broken-authentication/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Broken authentication</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">1</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/software-security/chapters/lab-01-lab-work-overview/"> <span class="study-nav-number"> 01 </span> <span>Lab work overview</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/software-security/chapters/extra-final-exam-notes/"> <span class="study-nav-number"> 01 </span> <span>Final exam notes</span> </a> </li><li> <a href="/study/software-security/chapters/extra-supplementary-web-vulnerabilities/"> <span class="study-nav-number"> 02 </span> <span>Chapter 9: Web vulnerabilities in the past papers (supplementary)</span> </a> </li><li> <a href="/study/software-security/chapters/extra-assignment-2-secured-system/"> <span class="study-nav-number"> 03 </span> <span>Chapter 10: Assignment 2, the secured system</span> </a> </li><li> <a href="/study/software-security/chapters/extra-final-exam-focus/"> <span class="study-nav-number"> 04 </span> <span>Chapter 11: Final exam focus</span> </a> </li><li> <a href="/study/software-security/chapters/extra-mock-final-paper/"> <span class="study-nav-number"> 05 </span> <span>Chapter 12: Mock final paper</span> </a> </li><li> <a href="/study/software-security/chapters/extra-one-page-cheat-sheet/"> <span class="study-nav-number"> 06 </span> <span>Chapter 13: One-page cheat sheet</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a href="/study/software-security/exam-analysis/"> <span>Exam analysis</span> </a> </li><li> <a href="/study/software-security/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/software-security/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/software-security/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/software-security/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="software-security" data-quiz-total="118" data-card-total="72" data-quiz-answers="{&#34;ss-q-001&#34;:0,&#34;ss-q-002&#34;:0,&#34;ss-q-003&#34;:0,&#34;ss-q-004&#34;:0,&#34;ss-q-005&#34;:0,&#34;ss-q-006&#34;:0,&#34;ss-q-007&#34;:0,&#34;ss-q-008&#34;:0,&#34;ss-q-009&#34;:0,&#34;ss-q-010&#34;:0,&#34;ss-q-011&#34;:0,&#34;ss-q-012&#34;:0,&#34;ss-q-013&#34;:0,&#34;ss-q-014&#34;:0,&#34;ss-q-015&#34;:0,&#34;ss-q-016&#34;:0,&#34;ss-q-017&#34;:0,&#34;ss-q-018&#34;:0,&#34;ss-q-019&#34;:0,&#34;ss-q-020&#34;:0,&#34;ss-q-021&#34;:0,&#34;ss-q-022&#34;:0,&#34;ss-q-023&#34;:0,&#34;ss-q-024&#34;:0,&#34;ss-q-025&#34;:0,&#34;ss-q-026&#34;:0,&#34;ss-q-027&#34;:0,&#34;ss-q-028&#34;:0,&#34;ss-q-029&#34;:0,&#34;ss-q-030&#34;:0,&#34;ss-q-031&#34;:0,&#34;ss-q-032&#34;:0,&#34;ss-q-033&#34;:0,&#34;ss-q-034&#34;:0,&#34;ss-q-035&#34;:0,&#34;ss-q-036&#34;:0,&#34;ss-q-037&#34;:0,&#34;ss-q-038&#34;:0,&#34;ss-q-039&#34;:0,&#34;ss-q-040&#34;:0,&#34;ss-q-041&#34;:0,&#34;ss-q-042&#34;:0,&#34;ss-q-043&#34;:0,&#34;ss-q-044&#34;:0,&#34;ss-q-045&#34;:0,&#34;ss-q-046&#34;:0,&#34;ss-q-047&#34;:0,&#34;pp-sem1-2526-q01&#34;:2,&#34;pp-sem1-2526-q02&#34;:2,&#34;pp-sem1-2526-q03&#34;:3,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:1,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:1,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:1,&#34;pp-sem1-2526-q13&#34;:1,&#34;pp-sem1-2526-q14&#34;:3,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2425-q01&#34;:1,&#34;pp-sem2-2425-q02&#34;:1,&#34;pp-sem2-2425-q03&#34;:3,&#34;pp-sem2-2425-q05&#34;:3,&#34;pp-sem2-2425-q06&#34;:0,&#34;pp-sem2-2425-q07&#34;:2,&#34;pp-sem2-2425-q08&#34;:0,&#34;pp-sem2-2425-q09&#34;:1,&#34;pp-sem2-2425-q10&#34;:3,&#34;pp-sem2-2425-q11&#34;:0,&#34;pp-sem2-2425-q12&#34;:0,&#34;pp-sem2-2425-q13&#34;:1,&#34;pp-sem2-2425-q14&#34;:1,&#34;pp-sem2-2425-q15&#34;:0,&#34;pp-sem2-2526-q01&#34;:2,&#34;pp-sem2-2526-q02&#34;:3,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:2,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:2,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:0,&#34;pp-sem2-2526-q09&#34;:0,&#34;pp-sem2-2526-q10&#34;:0,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:3,&#34;pp-sem2-2526-q13&#34;:0,&#34;pp-sem2-2526-q14&#34;:2,&#34;pp-sem2-2526-q15&#34;:1,&#34;ss-q-new-001&#34;:0,&#34;ss-q-new-002&#34;:0,&#34;ss-q-new-003&#34;:0,&#34;ss-q-new-004&#34;:0,&#34;ss-q-new-005&#34;:0,&#34;ss-q-new-006&#34;:0,&#34;ss-q-new-007&#34;:0,&#34;ss-q-new-008&#34;:0,&#34;ss-q-new-009&#34;:0,&#34;ss-q-new-010&#34;:0,&#34;ss-q-ch1-001&#34;:0,&#34;ss-q-ch1-002&#34;:0,&#34;ss-q-ch1-003&#34;:3,&#34;ss-q-ch1-004&#34;:0,&#34;ss-q-ch1-005&#34;:0,&#34;ss-q-ch1-006&#34;:3,&#34;ss-q-rev-001&#34;:0,&#34;ss-q-rev-002&#34;:0,&#34;ss-q-rev-003&#34;:0,&#34;ss-q-rev-004&#34;:0,&#34;ss-q-rev-005&#34;:0,&#34;ss-q-rev-006&#34;:0,&#34;ss-q-rev-007&#34;:0,&#34;ss-q-rev-008&#34;:0,&#34;ss-q-rev-009&#34;:0,&#34;ss-q-rev-010&#34;:0,&#34;ss-q-rev-011&#34;:0}" data-card-ids="[&#34;ss-fc-001&#34;,&#34;ss-fc-002&#34;,&#34;ss-fc-003&#34;,&#34;ss-fc-004&#34;,&#34;ss-fc-005&#34;,&#34;ss-fc-006&#34;,&#34;ss-fc-007&#34;,&#34;ss-fc-008&#34;,&#34;ss-fc-009&#34;,&#34;ss-fc-010&#34;,&#34;ss-fc-011&#34;,&#34;ss-fc-012&#34;,&#34;ss-fc-013&#34;,&#34;ss-fc-014&#34;,&#34;ss-fc-015&#34;,&#34;ss-fc-016&#34;,&#34;ss-fc-017&#34;,&#34;ss-fc-018&#34;,&#34;ss-fc-019&#34;,&#34;ss-fc-020&#34;,&#34;ss-fc-021&#34;,&#34;ss-fc-022&#34;,&#34;ss-fc-023&#34;,&#34;ss-fc-024&#34;,&#34;ss-fc-025&#34;,&#34;ss-fc-026&#34;,&#34;ss-fc-027&#34;,&#34;ss-fc-028&#34;,&#34;ss-fc-029&#34;,&#34;ss-fc-030&#34;,&#34;ss-fc-031&#34;,&#34;ss-fc-032&#34;,&#34;ss-fc-033&#34;,&#34;ss-fc-034&#34;,&#34;ss-fc-035&#34;,&#34;ss-fc-036&#34;,&#34;ss-fc-037&#34;,&#34;ss-fc-038&#34;,&#34;ss-fc-039&#34;,&#34;ss-fc-040&#34;,&#34;ss-fc-041&#34;,&#34;ss-fc-042&#34;,&#34;ss-fc-043&#34;,&#34;ss-fc-044&#34;,&#34;ss-fc-045&#34;,&#34;ss-fc-046&#34;,&#34;ss-fc-047&#34;,&#34;ss-fc-048&#34;,&#34;ss-fc-049&#34;,&#34;ss-fc-050&#34;,&#34;ss-fc-051&#34;,&#34;ss-fc-052&#34;,&#34;ss-fc-053&#34;,&#34;ss-fc-054&#34;,&#34;ss-fc-055&#34;,&#34;ss-fc-056&#34;,&#34;ss-fc-057&#34;,&#34;ss-fc-058&#34;,&#34;ss-fc-059&#34;,&#34;ss-fc-060&#34;,&#34;ss-fc-061&#34;,&#34;ss-fc-062&#34;,&#34;ss-fc-063&#34;,&#34;ss-fc-064&#34;,&#34;ss-fc-065&#34;,&#34;ss-fc-066&#34;,&#34;ss-fc-067&#34;,&#34;ss-fc-068&#34;,&#34;ss-fc-069&#34;,&#34;ss-fc-070&#34;,&#34;ss-fc-071&#34;,&#34;ss-fc-072&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> </aside> <div class="study-workspace-main"> <div class="study-toc-inline-slot"> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#owasp-samm" data-toc-link="owasp-samm">OWASP SAMM</a></li><li><a href="#application-security-risk" data-toc-link="application-security-risk">Application security risk</a></li><li><a href="#security-in-each-sdlc-phase" data-toc-link="security-in-each-sdlc-phase">Security in each SDLC phase</a></li><li><a href="#isoiec-27034" data-toc-link="isoiec-27034">ISO/IEC 27034</a></li><li><a href="#owasp-top-10" data-toc-link="owasp-top-10">OWASP Top 10</a></li><li><a href="#cwe-common-weakness-enumeration" data-toc-link="cwe-common-weakness-enumeration">CWE (Common Weakness Enumeration)</a></li><li><a href="#development-methodologies" data-toc-link="development-methodologies">Development methodologies</a></li></ul></nav></details> </div> <div class="study-workspace-content" data-pagefind-body>  <article class="study-prose study-chapter"> <span hidden data-pagefind-meta="title">Software Security · Chapter 2: Secure SDLC and standards</span> <section class="study-chapter-objectives" aria-labelledby="chapter-objectives"> <h2 id="chapter-objectives">Chapter objectives</h2> <ul> <li>Explain the three OWASP SAMM maturity levels.</li><li>Describe security activities in each SDLC phase.</li><li>Define ISO/IEC 27034 concepts such as ASC and ASCL.</li><li>Compare Waterfall and DevSecOps.</li> </ul> </section> <h1 id="chapter-2-secure-sdlc-maturity-models-and-standards"><a aria-hidden="true" tabindex="-1" href="#chapter-2-secure-sdlc-maturity-models-and-standards"><span class="icon icon-link"></span></a>Chapter 2: Secure SDLC, maturity models and standards</h1>
+<h2 id="owasp-samm"><a aria-hidden="true" tabindex="-1" href="#owasp-samm"><span class="icon icon-link"></span></a>OWASP SAMM</h2>
+<p><strong>OWASP</strong> is the Open Worldwide Application Security Project. <strong>SAMM</strong> (Software Assurance Maturity Model) is an open-source framework for software security maturity. It helps an organisation evaluate current security practices, build a roadmap for improvement, measure progress over time, and see where it is now and how to mature. [src: chapter-2-secure-sdlc, slide 3]</p>
+<aside class="study-callout" data-kind="definition"><strong>SAMM structure: 5 business functions, each with 2 practices</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Business function</th><th>Practices</th></tr></thead><tbody><tr><td>Governance</td><td>Strategy and Metrics; Policy and Compliance</td></tr><tr><td>Design</td><td>Threat Assessment; Security Requirements</td></tr><tr><td>Implementation</td><td>Secure Build; Secure Deployment</td></tr><tr><td>Verification</td><td>Security Testing; Security Review</td></tr><tr><td>Operations</td><td>Incident Management; Environment Management</td></tr></tbody></table></aside>
+<p>[src: chapter-2-secure-sdlc, slide 4] Maturity levels: <strong>Level 1</strong> ad-hoc or basic activities; <strong>Level 2</strong> defined, repeatable, organisation-wide; <strong>Level 3</strong> optimised, measured, continuous improvement. [src: chapter-2-secure-sdlc, slide 5]</p>
+<aside class="study-callout" data-kind="worked"><strong>The slide's SAMM example (three steps)</strong><ol>
+<li><strong>Assessment:</strong> strong compliance policies (Governance Level 2) but weak secure coding (Implementation Level 1).</li>
+<li><strong>Target maturity:</strong> the business wants Level 2 in all domains within 2 years to reduce risk.</li>
+<li><strong>Improvement plan:</strong> Governance, set up a formal AppSec steering committee; Design, threat modelling workshops for high-risk applications; Implementation, train developers on the OWASP Top 10 and introduce SAST/DAST tools; Verification, regular penetration tests and CI/CD security checks; Operations, incident response playbooks and security monitoring dashboards.</li>
+</ol></aside>
+<p>[src: chapter-2-secure-sdlc, slide 7]</p>
+<h2 id="application-security-risk"><a aria-hidden="true" tabindex="-1" href="#application-security-risk"><span class="icon icon-link"></span></a>Application security risk</h2>
+<p>Attackers can use many paths through an application to harm the business. Each path is a risk that may or may not be serious enough to need attention; some paths are trivial to exploit and some are extremely difficult. Risk is judged from the likelihood of each threat agent, attack vector and security weakness, combined with an estimate of the technical and business impact. [src: chapter-2-secure-sdlc, slides 8-9] The two impacts of a successful attack are <strong>technical</strong> (decreased privacy, stolen sensitive data, disabled computers) and <strong>business</strong> (delayed sales or income, increased expenses). [src: chapter-2-secure-sdlc, slide 10]</p>
+<h2 id="security-in-each-sdlc-phase"><a aria-hidden="true" tabindex="-1" href="#security-in-each-sdlc-phase"><span class="icon icon-link"></span></a>Security in each SDLC phase</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Phase</th><th>Security activities</th></tr></thead><tbody><tr><td>Planning and requirements</td><td>Risk assessment; abuse cases (how attackers approach the system’s assumptions); security requirements defined alongside functional ones [src: chapter-2-secure-sdlc, slide 11]</td></tr><tr><td>Design</td><td>Threat modelling; secure design principles such as least privilege and defence in depth [src: chapter-2-secure-sdlc, slide 12]</td></tr><tr><td>Implementation</td><td>Secure coding practices (against SQL injection and XSS); regular security-focused code reviews [src: chapter-2-secure-sdlc, slide 13]</td></tr><tr><td>Testing</td><td>Static and dynamic analysis, penetration testing, vulnerability scanning; risk-based security testing (inside-out, architecture plus attacker’s mindset); automated tools [src: chapter-2-secure-sdlc, slide 14]</td></tr><tr><td>Deployment</td><td>Configuration management (secure configurations before deployment); access controls (roles) [src: chapter-2-secure-sdlc, slide 15]</td></tr><tr><td>Maintenance</td><td>Regular updates of software and dependencies; incident response plan [src: chapter-2-secure-sdlc, slide 16]</td></tr></tbody></table>
+<p>Static code analysis fits the implementation phase (code-level checking) and is also used during testing; the slides list “static and dynamic analysis” under testing, so a past-paper answer is a judgment call. <em>Explanation (not from the slides).</em></p>
+<h2 id="isoiec-27034"><a aria-hidden="true" tabindex="-1" href="#isoiec-27034"><span class="icon icon-link"></span></a>ISO/IEC 27034</h2>
+<p>ISO/IEC 27034 is part of the ISO 27000 (information security) family. It focuses on application security during the software lifecycle and provides guidelines, principles and frameworks. It matters because applications are a major attack target (SQL injection, XSS, broken authentication), secure apps protect data, business and users, and it supports regulatory compliance. [src: chapter-2-secure-sdlc, slide 17]</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Part</th><th>Title</th></tr></thead><tbody><tr><td>27034-1:2011</td><td>Overview and concepts (introduces ASC, ASCL, ASLC, ASMP, ONF)</td></tr><tr><td>27034-2</td><td>Organization Normative Framework (ONF): policies, standards and procedures for application security</td></tr><tr><td>27034-3:2018</td><td><strong>Application Security Management Process (ASMP)</strong>: practical guidance on managing application security</td></tr><tr><td>27034-4</td><td>Application Security Validation (ASV): how to validate that an application meets security requirements</td></tr><tr><td>27034-5</td><td>Protocol bindings: application security in specific technical protocols (planned)</td></tr><tr><td>27034-6</td><td>Case studies (planned)</td></tr><tr><td>27034-7:2018</td><td>Assurance Prediction Framework (APF): predict and measure assurance of controls</td></tr></tbody></table>
+<p>[src: chapter-2-secure-sdlc, slide 18]</p>
+<aside class="study-callout" data-kind="definition"><strong>Key concepts</strong><ul>
+<li><strong>ASC (Application Security Control):</strong> a specific security function, e.g. input validation, use HTTPS, encrypt credit card numbers.</li>
+<li><strong>ASCL (Application Security Control Library):</strong> a reusable catalogue of ASCs, e.g. “payment encryption control”, “session timeout control”.</li>
+<li><strong>ASLC (Application Security Life Cycle):</strong> secure design, development, testing, deployment and maintenance; security integrated into every stage of the SDLC.</li>
+<li><strong>ASMP (Application Security Management Process):</strong> the governance structure ensuring continuous application security; managers monitor and ensure developers follow the controls.</li>
+<li><strong>ONF (Organizational Normative Framework):</strong> reusable policies, standards, guidelines and resources that keep applications developed and maintained securely, e.g. “all payment apps must comply with PCI DSS”.</li>
+</ul></aside>
+<p>[src: chapter-2-secure-sdlc, slide 19] ISO/IEC 27034 provides the <strong>framework</strong> and the process to manage application security; it does <strong>not</strong> give a ready-made list of controls. Controls come from other standards: ISO/IEC 27001 (general information security controls), OWASP ASVS (web and mobile application security requirements), PCI DSS (payment card data protection), NIST SP 800-53 (security and privacy control catalogue) and CWE (known weakness patterns). [src: chapter-2-secure-sdlc, slide 20]</p>
+<h2 id="owasp-top-10"><a aria-hidden="true" tabindex="-1" href="#owasp-top-10"><span class="icon icon-link"></span></a>OWASP Top 10</h2>
+<p>The OWASP Top 10 lists the ten most critical web application security risks and gives a view of the current threat landscape that helps organisations prioritise. [src: chapter-2-secure-sdlc, slide 21]</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>#</th><th>Risk</th><th>Meaning</th></tr></thead><tbody><tr><td>1</td><td>Broken access control</td><td>Users can do things they are not supposed to (e.g. normal users using admin functions or others’ data)</td></tr><tr><td>2</td><td>Cryptography failures</td><td>Weak, missing or misused encryption exposing sensitive data; first determine protection needs in transit and at rest</td></tr><tr><td>3</td><td>Injection</td><td>Malicious data (SQL, command, XSS) tricks the program into running unintended commands; source code review is the best detection method</td></tr><tr><td>4</td><td>Insecure design</td><td>Flaws in architecture or design, e.g. no threat modelling, insecure workflows</td></tr><tr><td>5</td><td>Security misconfiguration</td><td>Default passwords, open cloud storage, unnecessary features left on</td></tr><tr><td>6</td><td>Vulnerable and outdated components</td><td>Old libraries or frameworks with known bugs</td></tr><tr><td>7</td><td>Identification and authentication failures</td><td>Broken password resets, no MFA, session problems that let attackers impersonate users</td></tr><tr><td>8</td><td>Software and data integrity failures</td><td>Software or data not verified, e.g. updates from untrusted sources, supply chain attacks</td></tr><tr><td>9</td><td>Security logging and monitoring failures</td><td>Attacks go undetected because logs are missing, weak or ignored</td></tr><tr><td>10</td><td>Server-side request forgery (SSRF)</td><td>An attacker tricks a server into making requests, often to internal systems; occurs when a user-supplied URL is fetched without validation</td></tr></tbody></table>
+<p>[src: chapter-2-secure-sdlc, slides 23-25]</p>
+<h2 id="cwe-common-weakness-enumeration"><a aria-hidden="true" tabindex="-1" href="#cwe-common-weakness-enumeration"><span class="icon icon-link"></span></a>CWE (Common Weakness Enumeration)</h2>
+<p>A catalogue of common software coding weaknesses, published and maintained by MITRE (which also manages CVE). Each weakness has a unique ID. It helps developers know what errors to avoid, helps testers check for known flaws, and helps organisations set coding standards and measure maturity. [src: chapter-2-secure-sdlc, slide 26]</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>CWE</th><th>Weakness</th></tr></thead><tbody><tr><td>CWE-20</td><td>Improper input validation</td></tr><tr><td>CWE-74</td><td>Injection</td></tr><tr><td>CWE-120</td><td>Buffer overflow (copies data without checking size)</td></tr><tr><td>CWE-119</td><td>Memory bound error</td></tr><tr><td>CWE-384</td><td>Session fixation</td></tr><tr><td>CWE-287</td><td>Improper authentication</td></tr><tr><td>CWE-316</td><td>Cleartext storage in memory</td></tr><tr><td>CWE-117</td><td>Improper logging</td></tr><tr><td>CWE-223</td><td>Missing security information (in logs)</td></tr><tr><td>CWE-209</td><td>Information exposure in an error message</td></tr><tr><td>CWE-200</td><td>Information exposure</td></tr></tbody></table>
+<p>[src: chapter-2-secure-sdlc, slides 27-29]</p>
+<aside class="study-callout" data-kind="comparison"><strong>OWASP Top 10 versus CWE</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Aspect</th><th>OWASP Top 10</th><th>CWE</th></tr></thead><tbody><tr><td>Focus</td><td>Risks, the attacker’s view</td><td>Weaknesses, the developer’s view (coding or design flaws)</td></tr><tr><td>Level</td><td>High-level categories (e.g. Broken Access Control)</td><td>Low-level, detailed issues (e.g. CWE-285 Improper Authorization)</td></tr><tr><td>Purpose</td><td>Raise awareness of the most critical web application risks</td><td>Catalogue the root causes of software flaws</td></tr><tr><td>Example</td><td>A01:2021 Broken Access Control</td><td>CWE-284 Improper Access Control</td></tr><tr><td>Relationship</td><td>One category maps to many CWE entries</td><td>A CWE entry may belong to several OWASP categories</td></tr></tbody></table></aside>
+<p>[src: chapter-2-secure-sdlc, slide 30]</p>
+<h2 id="development-methodologies"><a aria-hidden="true" tabindex="-1" href="#development-methodologies"><span class="icon icon-link"></span></a>Development methodologies</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Group</th><th>Model</th><th>Security</th></tr></thead><tbody><tr><td>Traditional</td><td>Waterfall</td><td>Linear; security added late (reactive); flaws found during testing</td></tr><tr><td>Traditional</td><td>V-model</td><td>Testing at every stage; maps security testing; limited flexibility</td></tr><tr><td>Iterative and incremental</td><td>Spiral</td><td>Risk-driven; security considered early (threat and risk analysis)</td></tr><tr><td>Iterative and incremental</td><td>RUP</td><td>Iterative, architecture-centric; security in requirements and design</td></tr><tr><td>Agile</td><td>Agile</td><td>Speed and adaptability, but security often ignored</td></tr><tr><td>Agile</td><td>Secure Agile / DevSecOps</td><td>Security in every sprint; threat modelling; automated testing in CI/CD</td></tr><tr><td>Security-specific</td><td>Microsoft SDL</td><td>Security in all phases: threat modelling, secure coding, testing, incident response</td></tr><tr><td>Security-specific</td><td>OWASP SAMM</td><td>Framework to assess and improve security practices</td></tr></tbody></table>
+<p>[src: chapter-2-secure-sdlc, slides 31-35]</p>
+<aside class="study-callout" data-kind="comparison"><strong>Waterfall versus Agile (DevSecOps)</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Aspect</th><th>Waterfall</th><th>Agile / DevSecOps</th></tr></thead><tbody><tr><td>When security is added</td><td>Late, reactive; flaws found during testing</td><td>In every sprint, continuously</td></tr><tr><td>Techniques</td><td>Security testing at the end</td><td>Threat modelling per sprint, automated security tests in CI/CD</td></tr></tbody></table></aside>
+<aside class="study-callout" data-kind="recall"><strong>Summary</strong><ol>
+<li>SAMM: 5 business functions x 2 practices; levels ad-hoc, defined and repeatable, optimised and measured.</li>
+<li>ISO/IEC 27034: ASC, ASCL, ASLC, ASMP, ONF; part 3 is the ASMP; it gives a framework, not a list of controls.</li>
+<li>OWASP Top 10 = risks (attacker’s view); CWE = weaknesses (developer’s view).</li>
+<li>DevSecOps builds security into every sprint; waterfall adds it late.</li>
+</ol></aside> </article> <nav class="study-bundle-pager" aria-label="Chapter navigation" data-pagefind-ignore> <a class="study-pager-link study-pager-previous" href="/study/software-security/chapters/01-overview-and-risk-management/"> <span>Previous chapter</span> <strong>← Chapter 1: Overview and risk management</strong> </a> <a class="study-pager-link study-pager-next" href="/study/software-security/chapters/03-handling-input-and-sql-injection/"> <span>Next chapter</span> <strong>Chapter 3: Handling input and SQL injection →</strong> </a> </nav>  </div> </div> <aside class="study-rail study-rail-right"> <nav class="study-page-toc" aria-label="On this page" data-study-toc-panel><h2>On this page</h2><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#owasp-samm" data-toc-link="owasp-samm">OWASP SAMM</a></li><li><a href="#application-security-risk" data-toc-link="application-security-risk">Application security risk</a></li><li><a href="#security-in-each-sdlc-phase" data-toc-link="security-in-each-sdlc-phase">Security in each SDLC phase</a></li><li><a href="#isoiec-27034" data-toc-link="isoiec-27034">ISO/IEC 27034</a></li><li><a href="#owasp-top-10" data-toc-link="owasp-top-10">OWASP Top 10</a></li><li><a href="#cwe-common-weakness-enumeration" data-toc-link="cwe-common-weakness-enumeration">CWE (Common Weakness Enumeration)</a></li><li><a href="#development-methodologies" data-toc-link="development-methodologies">Development methodologies</a></li></ul></nav> </aside> </div> </div> <dialog id="study-subject-nav" class="study-nav-dialog" data-study-nav-dialog aria-labelledby="study-nav-dialog-title"> <div class="study-nav-dialog-head"> <div> <span class="study-nav-dialog-kicker">Subject workspace</span> <strong id="study-nav-dialog-title">Software Security</strong> </div> <button type="button" class="study-nav-dialog-close" data-study-nav-close aria-label="Close subject navigation"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path> </svg> </button> </div> <div class="study-nav-dialog-body"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/software-security/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/software-security/chapters/01-overview-and-risk-management/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Overview and risk management</span> </a> </li><li> <a class="is-active" href="/study/software-security/chapters/02-secure-sdlc-and-standards/" aria-current="page"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: Secure SDLC and standards</span> </a> </li><li> <a href="/study/software-security/chapters/03-handling-input-and-sql-injection/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Handling input and SQL injection</span> </a> </li><li> <a href="/study/software-security/chapters/04-static-analysis/"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: Static analysis</span> </a> </li><li> <a href="/study/software-security/chapters/05-buffer-overflow/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Buffer overflow</span> </a> </li><li> <a href="/study/software-security/chapters/06-broken-access-control/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Broken access control</span> </a> </li><li> <a href="/study/software-security/chapters/07-error-and-exception-handling/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Error and exception handling</span> </a> </li><li> <a href="/study/software-security/chapters/08-broken-authentication/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Broken authentication</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">1</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/software-security/chapters/lab-01-lab-work-overview/"> <span class="study-nav-number"> 01 </span> <span>Lab work overview</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/software-security/chapters/extra-final-exam-notes/"> <span class="study-nav-number"> 01 </span> <span>Final exam notes</span> </a> </li><li> <a href="/study/software-security/chapters/extra-supplementary-web-vulnerabilities/"> <span class="study-nav-number"> 02 </span> <span>Chapter 9: Web vulnerabilities in the past papers (supplementary)</span> </a> </li><li> <a href="/study/software-security/chapters/extra-assignment-2-secured-system/"> <span class="study-nav-number"> 03 </span> <span>Chapter 10: Assignment 2, the secured system</span> </a> </li><li> <a href="/study/software-security/chapters/extra-final-exam-focus/"> <span class="study-nav-number"> 04 </span> <span>Chapter 11: Final exam focus</span> </a> </li><li> <a href="/study/software-security/chapters/extra-mock-final-paper/"> <span class="study-nav-number"> 05 </span> <span>Chapter 12: Mock final paper</span> </a> </li><li> <a href="/study/software-security/chapters/extra-one-page-cheat-sheet/"> <span class="study-nav-number"> 06 </span> <span>Chapter 13: One-page cheat sheet</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a href="/study/software-security/exam-analysis/"> <span>Exam analysis</span> </a> </li><li> <a href="/study/software-security/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/software-security/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/software-security/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/software-security/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="software-security" data-quiz-total="118" data-card-total="72" data-quiz-answers="{&#34;ss-q-001&#34;:0,&#34;ss-q-002&#34;:0,&#34;ss-q-003&#34;:0,&#34;ss-q-004&#34;:0,&#34;ss-q-005&#34;:0,&#34;ss-q-006&#34;:0,&#34;ss-q-007&#34;:0,&#34;ss-q-008&#34;:0,&#34;ss-q-009&#34;:0,&#34;ss-q-010&#34;:0,&#34;ss-q-011&#34;:0,&#34;ss-q-012&#34;:0,&#34;ss-q-013&#34;:0,&#34;ss-q-014&#34;:0,&#34;ss-q-015&#34;:0,&#34;ss-q-016&#34;:0,&#34;ss-q-017&#34;:0,&#34;ss-q-018&#34;:0,&#34;ss-q-019&#34;:0,&#34;ss-q-020&#34;:0,&#34;ss-q-021&#34;:0,&#34;ss-q-022&#34;:0,&#34;ss-q-023&#34;:0,&#34;ss-q-024&#34;:0,&#34;ss-q-025&#34;:0,&#34;ss-q-026&#34;:0,&#34;ss-q-027&#34;:0,&#34;ss-q-028&#34;:0,&#34;ss-q-029&#34;:0,&#34;ss-q-030&#34;:0,&#34;ss-q-031&#34;:0,&#34;ss-q-032&#34;:0,&#34;ss-q-033&#34;:0,&#34;ss-q-034&#34;:0,&#34;ss-q-035&#34;:0,&#34;ss-q-036&#34;:0,&#34;ss-q-037&#34;:0,&#34;ss-q-038&#34;:0,&#34;ss-q-039&#34;:0,&#34;ss-q-040&#34;:0,&#34;ss-q-041&#34;:0,&#34;ss-q-042&#34;:0,&#34;ss-q-043&#34;:0,&#34;ss-q-044&#34;:0,&#34;ss-q-045&#34;:0,&#34;ss-q-046&#34;:0,&#34;ss-q-047&#34;:0,&#34;pp-sem1-2526-q01&#34;:2,&#34;pp-sem1-2526-q02&#34;:2,&#34;pp-sem1-2526-q03&#34;:3,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:1,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:1,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:1,&#34;pp-sem1-2526-q13&#34;:1,&#34;pp-sem1-2526-q14&#34;:3,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2425-q01&#34;:1,&#34;pp-sem2-2425-q02&#34;:1,&#34;pp-sem2-2425-q03&#34;:3,&#34;pp-sem2-2425-q05&#34;:3,&#34;pp-sem2-2425-q06&#34;:0,&#34;pp-sem2-2425-q07&#34;:2,&#34;pp-sem2-2425-q08&#34;:0,&#34;pp-sem2-2425-q09&#34;:1,&#34;pp-sem2-2425-q10&#34;:3,&#34;pp-sem2-2425-q11&#34;:0,&#34;pp-sem2-2425-q12&#34;:0,&#34;pp-sem2-2425-q13&#34;:1,&#34;pp-sem2-2425-q14&#34;:1,&#34;pp-sem2-2425-q15&#34;:0,&#34;pp-sem2-2526-q01&#34;:2,&#34;pp-sem2-2526-q02&#34;:3,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:2,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:2,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:0,&#34;pp-sem2-2526-q09&#34;:0,&#34;pp-sem2-2526-q10&#34;:0,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:3,&#34;pp-sem2-2526-q13&#34;:0,&#34;pp-sem2-2526-q14&#34;:2,&#34;pp-sem2-2526-q15&#34;:1,&#34;ss-q-new-001&#34;:0,&#34;ss-q-new-002&#34;:0,&#34;ss-q-new-003&#34;:0,&#34;ss-q-new-004&#34;:0,&#34;ss-q-new-005&#34;:0,&#34;ss-q-new-006&#34;:0,&#34;ss-q-new-007&#34;:0,&#34;ss-q-new-008&#34;:0,&#34;ss-q-new-009&#34;:0,&#34;ss-q-new-010&#34;:0,&#34;ss-q-ch1-001&#34;:0,&#34;ss-q-ch1-002&#34;:0,&#34;ss-q-ch1-003&#34;:3,&#34;ss-q-ch1-004&#34;:0,&#34;ss-q-ch1-005&#34;:0,&#34;ss-q-ch1-006&#34;:3,&#34;ss-q-rev-001&#34;:0,&#34;ss-q-rev-002&#34;:0,&#34;ss-q-rev-003&#34;:0,&#34;ss-q-rev-004&#34;:0,&#34;ss-q-rev-005&#34;:0,&#34;ss-q-rev-006&#34;:0,&#34;ss-q-rev-007&#34;:0,&#34;ss-q-rev-008&#34;:0,&#34;ss-q-rev-009&#34;:0,&#34;ss-q-rev-010&#34;:0,&#34;ss-q-rev-011&#34;:0}" data-card-ids="[&#34;ss-fc-001&#34;,&#34;ss-fc-002&#34;,&#34;ss-fc-003&#34;,&#34;ss-fc-004&#34;,&#34;ss-fc-005&#34;,&#34;ss-fc-006&#34;,&#34;ss-fc-007&#34;,&#34;ss-fc-008&#34;,&#34;ss-fc-009&#34;,&#34;ss-fc-010&#34;,&#34;ss-fc-011&#34;,&#34;ss-fc-012&#34;,&#34;ss-fc-013&#34;,&#34;ss-fc-014&#34;,&#34;ss-fc-015&#34;,&#34;ss-fc-016&#34;,&#34;ss-fc-017&#34;,&#34;ss-fc-018&#34;,&#34;ss-fc-019&#34;,&#34;ss-fc-020&#34;,&#34;ss-fc-021&#34;,&#34;ss-fc-022&#34;,&#34;ss-fc-023&#34;,&#34;ss-fc-024&#34;,&#34;ss-fc-025&#34;,&#34;ss-fc-026&#34;,&#34;ss-fc-027&#34;,&#34;ss-fc-028&#34;,&#34;ss-fc-029&#34;,&#34;ss-fc-030&#34;,&#34;ss-fc-031&#34;,&#34;ss-fc-032&#34;,&#34;ss-fc-033&#34;,&#34;ss-fc-034&#34;,&#34;ss-fc-035&#34;,&#34;ss-fc-036&#34;,&#34;ss-fc-037&#34;,&#34;ss-fc-038&#34;,&#34;ss-fc-039&#34;,&#34;ss-fc-040&#34;,&#34;ss-fc-041&#34;,&#34;ss-fc-042&#34;,&#34;ss-fc-043&#34;,&#34;ss-fc-044&#34;,&#34;ss-fc-045&#34;,&#34;ss-fc-046&#34;,&#34;ss-fc-047&#34;,&#34;ss-fc-048&#34;,&#34;ss-fc-049&#34;,&#34;ss-fc-050&#34;,&#34;ss-fc-051&#34;,&#34;ss-fc-052&#34;,&#34;ss-fc-053&#34;,&#34;ss-fc-054&#34;,&#34;ss-fc-055&#34;,&#34;ss-fc-056&#34;,&#34;ss-fc-057&#34;,&#34;ss-fc-058&#34;,&#34;ss-fc-059&#34;,&#34;ss-fc-060&#34;,&#34;ss-fc-061&#34;,&#34;ss-fc-062&#34;,&#34;ss-fc-063&#34;,&#34;ss-fc-064&#34;,&#34;ss-fc-065&#34;,&#34;ss-fc-066&#34;,&#34;ss-fc-067&#34;,&#34;ss-fc-068&#34;,&#34;ss-fc-069&#34;,&#34;ss-fc-070&#34;,&#34;ss-fc-071&#34;,&#34;ss-fc-072&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#owasp-samm" data-toc-link="owasp-samm">OWASP SAMM</a></li><li><a href="#application-security-risk" data-toc-link="application-security-risk">Application security risk</a></li><li><a href="#security-in-each-sdlc-phase" data-toc-link="security-in-each-sdlc-phase">Security in each SDLC phase</a></li><li><a href="#isoiec-27034" data-toc-link="isoiec-27034">ISO/IEC 27034</a></li><li><a href="#owasp-top-10" data-toc-link="owasp-top-10">OWASP Top 10</a></li><li><a href="#cwe-common-weakness-enumeration" data-toc-link="cwe-common-weakness-enumeration">CWE (Common Weakness Enumeration)</a></li><li><a href="#development-methodologies" data-toc-link="development-methodologies">Development methodologies</a></li></ul></nav></details> </div> </dialog> </div>  </main> <footer class="wrap footer"> <span>kyvrtseu</span> <a href="https://github.com/WhitePaper233/yukina" rel="noreferrer">Built on Yukina’s MIT-licensed foundation</a> </footer> <dialog id="site-search" aria-labelledby="search-title"> <div class="dialog-head"> <h2 id="search-title">Search hikki の blog</h2> <form method="dialog"><button type="submit">Close</button></form> </div> <label class="sr-only" for="site-query">Search writing and study materials</label> <input class="hub-filter-control" id="site-query" type="search" placeholder="Search writing and study materials"> <ul class="search-results"> <li data-result data-terms="{&#34;title&#34;:&#34;apoorvctf&#34;,&#34;description&#34;:&#34;the question is about aes-ecb plaintext recovery. it is a cryptographic attack that exploits the weaknesses of the ecb mode.&#34;,&#34;href&#34;:&#34;/2025/03/05/apoorvctf/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;aes-ecb&#34;]}">  <a href="/2025/03/05/ApoorvCTF/">ApoorvCTF</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;nowruz-1404&#34;,&#34;description&#34;:&#34;nowruz 1404 is an online jeopardy-style capture the flag competition organized by the flagmotori team. i played this ctf under re:un10n team and got 10th place. this writeup will cover the crypto challenges only.&#34;,&#34;href&#34;:&#34;/2025/05/01/nowruz-1404/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;predicting python urandom&#34;,&#34;rsa&#34;]}">  <a href="/2025/05/01/Nowruz-1404/">Nowruz-1404</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;cryptohack&#34;,&#34;href&#34;:&#34;/2024/12/23/cryptohack/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;cryptohack&#34;]}">  <a href="/2024/12/23/Cryptohack/">CryptoHack</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;pwn - rop (deadface ctf 2025)&#34;,&#34;description&#34;:&#34;i will make a slight change on how the article will be. instead of one ctf per article, i will make one challenge per article. this will ensure to ease my future writeup reference.&#34;,&#34;href&#34;:&#34;/2025/10/26/pwn1-deadface2025/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;rop&#34;,&#34;ret2libc&#34;]}">  <a href="/2025/10/26/pwn1-deadface2025/">PWN - ROP (Deadface CTF 2025)</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;wargamesmy 2024&#34;,&#34;description&#34;:&#34;writeup for the challenges that i solved in wargames.my 2024. this is my first time participating in wmgy and we solved some solvable challenges.&#34;,&#34;href&#34;:&#34;/2024/12/30/wargamesmy-2024/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;]}">  <a href="/2024/12/30/wargamesMY-2024/">WargamesMY 2024</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;rsa-notes&#34;,&#34;description&#34;:&#34;a practical reference for recognizing a weakness, choosing an attack, and checking the result.&#34;,&#34;href&#34;:&#34;/2026/10/24/rsa-notes/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;rsa&#34;,&#34;crypto&#34;]}">  <a href="/2026/10/24/rsa-notes/">rsa-notes</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;computer forensics&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5223 computer forensics, session 1 of 3. covers digital forensics foundations and law, the first responder sop, the investigation methodology, digital evidence, policies, ethics and tools, and data acquisition. built only from the lecture slides supplied for this session.&#34;,&#34;href&#34;:&#34;/study/computer-forensics/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/computer-forensics/">Computer Forensics</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;information security management&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb4122 information security management. covers laws and ethics, security policy, frameworks and models, seta programmes, contingency planning, incident response, bia, bcp and drp, plus a supplementary chapter on risk management and audit. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/information-security-management/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/information-security-management/">Information Security Management</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;malware analysis&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5213 malware analysis. covers malware types and lab setup, files and virtual memory, the pe format and rva, windows apis, packers, persistence, network communication, injection, hooking and rootkits, analysis workflow and classification, maldocs and scripting malware, plus the labs and six past papers answered interactively.&#34;,&#34;href&#34;:&#34;/study/malware-analysis/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/malware-analysis/">Malware Analysis</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;network security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb3123 network security. covers security concepts, web and transport-layer security (tls, ssh), e-mail and dns security, ipsec, network attacks, firewalls, ids and ips, network access control, wireless and mobile security, and cloud security. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/network-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/network-security/">Network Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;software security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5113 software security. covers security pillars and touchpoints, secure sdlc and owasp samm, input validation and sql injection, static analysis, buffer overflow, broken access control, exception handling and broken authentication. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/software-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/software-security/">Software Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;technology entrepreneurship&#34;,&#34;description&#34;:&#34;final-exam preparation for cgeb4123 technology entrepreneurship, based on byers, dorf and nelson's technology ventures and the lecturer's exam briefing. covers entrepreneurship and capital, opportunities and innovation, the business model canvas and value proposition canvas, the six forces, marketing and the chasm, licensing and sources of capital, with interactive mcqs and section b case practice.&#34;,&#34;href&#34;:&#34;/study/technology-entrepreneurship/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;entrepreneurship&#34;}">  <a href="/study/technology-entrepreneurship/">Technology Entrepreneurship</a> <small>Study bundle · unverified</small>  </li> </ul> <p id="search-empty" role="status" hidden>No matching results.</p> </dialog> <script type="module" src="/_astro/PrototypeLayout.astro_astro_type_script_index_0_lang.XxEhAqQu.js"></script> </body> </html>

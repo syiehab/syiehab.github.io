@@ -1,0 +1,712 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" style="--brand-accent:#e11d2e;--brand-accent-text-dark:#ff6975;--brand-accent-text-light:#a7192a"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta name="author" content="Syihab Dhiaulhaq"><link rel="canonical" href="https://syihabdhiaulhaq.my/study/computer-forensics/chapters/04-os-and-multimedia-forensics/"><meta property="og:type" content="website"><meta property="og:site_name" content="hikki の blog"><meta property="og:title" content="Chapter 4: OS and Multimedia Forensics · Computer Forensics · hikki の blog"><meta property="og:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta property="og:url" content="https://syihabdhiaulhaq.my/study/computer-forensics/chapters/04-os-and-multimedia-forensics/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Chapter 4: OS and Multimedia Forensics · Computer Forensics · hikki の blog"><meta name="twitter:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><title>Chapter 4: OS and Multimedia Forensics · Computer Forensics · hikki の blog</title><script>
+      try {
+        const theme = localStorage.getItem("kyvrtseu-theme");
+        if (theme === "light" || theme === "dark")
+          document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script><!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;04b77205afac403c9715d5351078d1d9&quot;}"></script><link rel="stylesheet" href="/_astro/_page_.CdYHZ0vZ.css">
+<link rel="stylesheet" href="/_astro/about.D4SoKciI.css">
+<style>.study-library,.study-subject{width:min(100% - 2rem,74rem);margin:1.5rem auto 4rem}.study-subject-meta,.study-badges{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}.study-subject-meta{justify-content:space-between;margin-bottom:1.25rem}.study-meta{color:var(--secondary);font-size:.85rem}.study-library .filter-bar{grid-template-columns:2fr 1fr}.study-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;padding:0;list-style:none}.study-cards article,.study-toc,.study-callout,.study-answer,.study-practice{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem}.study-cards h2{font-size:1.35rem;margin:0}.study-cards p{margin:.55rem 0}.study-reading{display:grid;grid-template-columns:minmax(12rem,16rem) minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);align-items:start}.study-toc{position:sticky;top:5rem}.study-toc nav{max-height:calc(100dvh - 10rem);overflow-y:auto;font-size:.85rem}.study-toc ul{list-style:none;padding:0}.study-toc li{margin:.45rem 0}.study-toc-subheading{padding-inline-start:.8rem;color:var(--secondary)}.study-prose{min-width:0;max-width:85ch}.study-prose :is(h2,h3,h4,[id]){scroll-margin-top:5rem}.study-prose h2{font-size:1.6rem;margin:1.8rem 0 .9rem}.study-section>h2{border-inline-start:2px solid var(--crimson);padding-inline-start:.7rem}.study-prose h3{font-size:1.2rem;margin:1.5rem 0 .65rem}.study-prose h4{font-size:1rem;font-weight:650}.study-prose :is(p,ul,ol,figure,pre,table,h4,details,aside){margin-block:.75rem}.study-prose ul{list-style:disc;padding-inline-start:1.5rem}.study-prose ol{list-style:decimal;padding-inline-start:1.5rem}.study-prose a,.study-subject-meta a{color:var(--accent-text);text-decoration:underline}.study-prose table{display:block;overflow-x:auto;border-collapse:collapse}.study-prose :is(th,td){border:1px solid var(--border);padding:.45rem .65rem;text-align:start;vertical-align:top}.study-prose th{background:var(--raised)}.study-prose pre{overflow-x:auto;background:var(--raised);padding:.8rem;white-space:pre}.study-prose img{max-width:100%;height:auto}.study-callout{border-inline-start:3px solid var(--crimson)}.study-callout[data-kind=definition],.study-callout[data-kind=recall]{border-inline-start-color:var(--secondary)}.study-callout>strong{color:var(--accent-text)}.study-subject summary{cursor:pointer;font-weight:650}.study-practice-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}.study-practice button,.study-practice select{color:var(--text);background:var(--raised);border:1px solid var(--border);border-radius:8px;padding:.35rem .65rem}.study-practice button:disabled{opacity:.65}@media(max-width:720px){.study-reading,.study-library .filter-bar{grid-template-columns:minmax(0,1fr)}.study-toc{position:static}.study-toc nav{max-height:40vh}}@media print{body:has(.study-subject){background:#fff;color:#000}body:has(.study-subject) :is(.hub-navbar,.hub-banner,footer,.study-toc,.study-subject-meta,.skip,.study-practice-controls){display:none!important}.study-reading{display:block}.study-subject{width:100%;margin:0}.study-prose{max-width:none}.study-prose :is(a,.study-callout>strong){color:#000}.study-prose :is(details,aside,pre,th){background:#fff;color:#000}.study-prose pre{overflow:visible;font-size:8pt}.study-prose table{display:table;width:100%}.study-prose :is(h2,h3,h4,summary){-moz-column-break-after:avoid;break-after:avoid}body.study-print-cheat .study-section:not(.study-group-cheat-sheet){display:none}}.study-subject-meta button{border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:.35rem .65rem}@media print{.study-prose details::details-content{content-visibility:visible}}.study-print-heading{display:none}@media print{.study-print-heading{display:block}}
+</style>
+<link rel="stylesheet" href="/_astro/assignments.ZbixXRfw.css">
+<link rel="stylesheet" href="/_astro/_slug_.BRn8IODJ.css"><script type="module" src="/_astro/page.8D0meccd.js"></script></head> <body class="prototype-shell"> <a class="skip" href="#content">Skip to content</a> <header class="hub-navbar"> <div class="hub-navbar-inner"> <a class="hub-brand" href="/"> hikki の blog </a> <nav class="hub-desktop-nav" aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> <div class="hub-nav-tools"> <details class="hub-mobile-nav"> <summary aria-label="Navigation menu"> <span>Menu</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m6 9 6 6 6-6"></path> </svg> </summary> <nav aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> </details> <button type="button" id="open-search" aria-label="Search site" title="Search site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle> </svg></button> <button type="button" id="theme" aria-label="Light mode" aria-pressed="false" title="Toggle light mode"><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path> </svg><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path> </svg></button> </div> </div> </header> <main id="content" class="wrap hub-full-width">  <div class="study-bundle" data-study-slug="computer-forensics" data-study-bundle="computer-forensics"> <div class="study-workspace"> <header class="study-subject-header"> <div class="study-header-top"> <nav class="study-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/study-notes/">Study Notes</a></li> <li aria-hidden="true">/</li> <li> <a href="/study/computer-forensics/">Computer Forensics</a> </li> <li aria-hidden="true">/</li> <li aria-current="page">Chapter 04</li> </ol> </nav> <button type="button" class="study-nav-toggle" data-study-nav-open aria-controls="study-subject-nav" aria-expanded="false"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path> </svg>
+Contents
+</button> </div> <div class="study-header-copy"> <h1>Chapter 4: OS and Multimedia Forensics</h1> <p class="study-header-description">Windows volatile data and Volatility, clusters and slack, FAT and NTFS, the registry, MAC times, carving, Recycle Bin and event logs. Linux distributions, system files, Ext4, boot block, superblock, inodes and pointers, utilities and the hard-disk analysis steps. Image forgery, watermarking and digital signatures, steganography and steganalysis, video and audio forensics.</p> </div> <div class="study-header-meta">  <span class="study-meta">CCSB5223</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Session 1 of 3: six lecture sources (slides 01 to 03)</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Cybersecurity</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">
+Updated <time datetime="2026-12-05">2026-12-05</time> </span> </div> </header> <aside class="study-verification" data-status="unverified" aria-label="Verification status"> <strong>Unverified content</strong> <p>Generated from lecture slides only, with no past papers in this session. Not reviewed by a human. Check against your own slides and the flagged contradictions before revising.</p> </aside> <div class="study-workspace-grid"> <aside class="study-rail study-rail-left"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/computer-forensics/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Digital forensics foundations, law and landscape</span> </a> </li><li> <a href="/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> </a> </li><li> <a href="/study/computer-forensics/chapters/03-data-acquisition/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Data acquisition</span> </a> </li><li> <a class="is-active" href="/study/computer-forensics/chapters/04-os-and-multimedia-forensics/" aria-current="page"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: OS and Multimedia Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/05-network-forensics/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Network forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/06-email-social-media-forensics/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Email &amp; Social Media Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/07-various-internet-forensics/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Various Internet Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/08-report-writing-expert-witness/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Report Writing &amp; Expert Witness</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/lab-01-web-investigation-sql-injection-and-reverse-shell/"> <span class="study-nav-number"> 01 </span> <span>Labs 1–2: Web investigation: SQL injection and reverse shell</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-03-malware-and-disk-evidence-fake-sysinternals/"> <span class="study-nav-number"> 03 </span> <span>Lab 3: Malware and disk evidence: fake SysInternals</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-04-psexec-and-smb-lateral-movement/"> <span class="study-nav-number"> 04 </span> <span>Lab 4: PsExec and SMB lateral movement</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-05-memory-forensics-with-volatility-2/"> <span class="study-nav-number"> 05 </span> <span>Lab 5: Memory forensics with Volatility 2</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-06-endpoint-and-disk-forensics-hireme/"> <span class="study-nav-number"> 06 </span> <span>Lab 6: Endpoint and disk forensics: HireMe</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-07-macos-forensics-and-steganography/"> <span class="study-nav-number"> 07 </span> <span>Lab 7: macOS forensics and steganography</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">2</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/extra-first-responder-assignment/"> <span class="study-nav-number"> 01 </span> <span>First responder assignment: digital evidence investigation</span> </a> </li><li> <a href="/study/computer-forensics/chapters/extra-exam-hints-and-answer-outlines/"> <span class="study-nav-number"> 02 </span> <span>Exam hints and answer outlines</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a href="/study/computer-forensics/exam-analysis/"> <span>Exam analysis</span> </a> </li><li> <a href="/study/computer-forensics/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/computer-forensics/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/computer-forensics/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/computer-forensics/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="computer-forensics" data-quiz-total="237" data-card-total="195" data-quiz-answers="{&#34;s1-q-001&#34;:0,&#34;s1-q-002&#34;:1,&#34;s1-q-003&#34;:2,&#34;s1-q-004&#34;:1,&#34;s1-q-005&#34;:1,&#34;s1-q-006&#34;:1,&#34;s1-q-007&#34;:0,&#34;s1-q-008&#34;:1,&#34;s1-q-009&#34;:1,&#34;s1-q-010&#34;:2,&#34;s1-q-011&#34;:2,&#34;s1-q-012&#34;:1,&#34;s1-q-013&#34;:1,&#34;s1-q-014&#34;:2,&#34;s1-q-015&#34;:1,&#34;s1-q-016&#34;:1,&#34;s1-q-017&#34;:1,&#34;s1-q-018&#34;:1,&#34;s1-q-019&#34;:2,&#34;s1-q-020&#34;:1,&#34;s1-q-021&#34;:2,&#34;s1-q-022&#34;:1,&#34;s1-q-023&#34;:1,&#34;s1-q-024&#34;:1,&#34;s1-q-025&#34;:1,&#34;s1-q-026&#34;:1,&#34;s1-q-027&#34;:2,&#34;s1-q-028&#34;:1,&#34;s1-q-029&#34;:1,&#34;s1-q-030&#34;:3,&#34;s1-q-031&#34;:1,&#34;s1-q-032&#34;:1,&#34;s2-q-001&#34;:1,&#34;s2-q-002&#34;:0,&#34;s2-q-003&#34;:0,&#34;s2-q-004&#34;:0,&#34;s2-q-005&#34;:0,&#34;s2-q-006&#34;:1,&#34;s2-q-007&#34;:2,&#34;s2-q-008&#34;:0,&#34;s2-q-009&#34;:0,&#34;s2-q-010&#34;:3,&#34;s2-q-011&#34;:3,&#34;s2-q-012&#34;:2,&#34;s2-q-013&#34;:0,&#34;s2-q-014&#34;:0,&#34;s2-q-015&#34;:1,&#34;s2-q-016&#34;:2,&#34;s2-q-017&#34;:2,&#34;s2-q-018&#34;:3,&#34;s2-q-019&#34;:2,&#34;s2-q-020&#34;:2,&#34;s2-q-021&#34;:0,&#34;s2-q-022&#34;:1,&#34;s2-q-023&#34;:0,&#34;s2-q-024&#34;:1,&#34;s2-q-025&#34;:0,&#34;s2-q-026&#34;:0,&#34;s2-q-027&#34;:3,&#34;s2-q-028&#34;:1,&#34;s2-q-029&#34;:3,&#34;s2-q-030&#34;:2,&#34;s2-q-031&#34;:3,&#34;s2-q-032&#34;:0,&#34;s2-q-033&#34;:3,&#34;s2-q-034&#34;:0,&#34;s2-q-035&#34;:0,&#34;s2-q-036&#34;:1,&#34;s2-q-037&#34;:1,&#34;s2-q-038&#34;:3,&#34;s2-q-039&#34;:0,&#34;s2-q-040&#34;:2,&#34;s2-q-041&#34;:0,&#34;s2-q-042&#34;:1,&#34;s2-q-043&#34;:3,&#34;s2-q-044&#34;:3,&#34;s2-q-045&#34;:1,&#34;s2-q-046&#34;:2,&#34;s2-q-047&#34;:2,&#34;s2-q-048&#34;:3,&#34;s2-q-049&#34;:0,&#34;s2-q-050&#34;:3,&#34;s2-q-051&#34;:1,&#34;s2-q-052&#34;:3,&#34;s2-q-053&#34;:2,&#34;s2-q-054&#34;:1,&#34;s2-q-055&#34;:0,&#34;s2-q-056&#34;:0,&#34;s2-q-057&#34;:1,&#34;s2-q-058&#34;:2,&#34;s2-q-059&#34;:0,&#34;s2-q-060&#34;:2,&#34;s2-q-061&#34;:3,&#34;s2-q-062&#34;:1,&#34;s2-q-063&#34;:0,&#34;s2-q-064&#34;:2,&#34;s2-q-065&#34;:3,&#34;s2-q-066&#34;:2,&#34;s2-q-067&#34;:1,&#34;s2-q-068&#34;:1,&#34;s2-q-069&#34;:1,&#34;s2-q-070&#34;:1,&#34;s2-q-071&#34;:1,&#34;s2-q-072&#34;:2,&#34;s2-q-073&#34;:1,&#34;s2-q-074&#34;:1,&#34;s2-q-075&#34;:2,&#34;s2-q-076&#34;:0,&#34;s2-q-077&#34;:2,&#34;s2-q-078&#34;:2,&#34;s2-q-079&#34;:3,&#34;s2-q-080&#34;:2,&#34;s2-q-081&#34;:1,&#34;s2-q-082&#34;:0,&#34;s2-q-083&#34;:0,&#34;s2-q-084&#34;:1,&#34;s2-q-085&#34;:3,&#34;s2-q-086&#34;:1,&#34;s2-q-087&#34;:2,&#34;s2-q-088&#34;:3,&#34;s3-q-001&#34;:1,&#34;s3-q-002&#34;:2,&#34;s3-q-003&#34;:3,&#34;s3-q-004&#34;:0,&#34;s3-q-005&#34;:1,&#34;s3-q-006&#34;:2,&#34;s3-q-007&#34;:3,&#34;s3-q-008&#34;:0,&#34;s3-q-009&#34;:1,&#34;s3-q-010&#34;:2,&#34;s3-q-011&#34;:3,&#34;s3-q-012&#34;:0,&#34;s3-q-013&#34;:1,&#34;s3-q-014&#34;:2,&#34;s3-q-015&#34;:3,&#34;s3-q-016&#34;:0,&#34;s3-q-017&#34;:1,&#34;s3-q-018&#34;:2,&#34;s3-q-019&#34;:3,&#34;s3-q-020&#34;:0,&#34;s3-q-021&#34;:1,&#34;s3-q-022&#34;:2,&#34;s3-q-023&#34;:3,&#34;s3-q-024&#34;:0,&#34;s3-q-025&#34;:1,&#34;s3-q-026&#34;:2,&#34;s3-q-027&#34;:3,&#34;s3-q-028&#34;:0,&#34;s3-q-029&#34;:1,&#34;s3-q-030&#34;:2,&#34;s3-q-031&#34;:3,&#34;s3-q-032&#34;:0,&#34;s3-q-033&#34;:1,&#34;s3-q-034&#34;:2,&#34;s3-q-035&#34;:3,&#34;s3-q-036&#34;:0,&#34;s3-q-037&#34;:1,&#34;s3-q-038&#34;:2,&#34;s3-q-039&#34;:3,&#34;s3-q-040&#34;:0,&#34;s3-q-041&#34;:1,&#34;s3-q-042&#34;:2,&#34;pp-sem1-2324-q01&#34;:1,&#34;pp-sem1-2324-q02&#34;:1,&#34;pp-sem1-2324-q04&#34;:3,&#34;pp-sem1-2324-q05&#34;:2,&#34;pp-sem1-2324-q06&#34;:3,&#34;pp-sem1-2324-q07&#34;:1,&#34;pp-sem1-2324-q08&#34;:2,&#34;pp-sem1-2324-q09&#34;:3,&#34;pp-sem1-2324-q10&#34;:2,&#34;pp-sem1-2324-q11&#34;:0,&#34;pp-sem1-2324-q13&#34;:3,&#34;pp-sem1-2324-q14&#34;:0,&#34;pp-sem1-2324-q15&#34;:3,&#34;pp-sem1-2324-q16&#34;:1,&#34;pp-sem1-2324-q17&#34;:0,&#34;pp-sem1-2324-q18&#34;:2,&#34;pp-sem1-2324-q19&#34;:1,&#34;pp-sem1-2324-q20&#34;:2,&#34;pp-sem1-2425-q01&#34;:0,&#34;pp-sem1-2425-q02&#34;:0,&#34;pp-sem1-2425-q03&#34;:1,&#34;pp-sem1-2425-q04&#34;:2,&#34;pp-sem1-2425-q05&#34;:3,&#34;pp-sem1-2425-q06&#34;:3,&#34;pp-sem1-2425-q07&#34;:0,&#34;pp-sem1-2425-q08&#34;:1,&#34;pp-sem1-2425-q09&#34;:1,&#34;pp-sem1-2425-q10&#34;:2,&#34;pp-sem1-2425-q11&#34;:0,&#34;pp-sem1-2425-q12&#34;:1,&#34;pp-sem1-2425-q13&#34;:1,&#34;pp-sem1-2425-q15&#34;:3,&#34;pp-sem2-2324-q01&#34;:1,&#34;pp-sem2-2324-q02&#34;:2,&#34;pp-sem2-2324-q03&#34;:1,&#34;pp-sem2-2324-q04&#34;:2,&#34;pp-sem2-2324-q05&#34;:0,&#34;pp-sem2-2324-q06&#34;:3,&#34;pp-sem2-2324-q07&#34;:2,&#34;pp-sem2-2324-q08&#34;:2,&#34;pp-sem2-2324-q09&#34;:2,&#34;pp-sem2-2324-q10&#34;:0,&#34;pp-sem2-2324-q11&#34;:1,&#34;pp-sem2-2324-q14&#34;:2,&#34;pp-sem2-2324-q15&#34;:0,&#34;pp-sem1-2526-q01&#34;:0,&#34;pp-sem1-2526-q02&#34;:1,&#34;pp-sem1-2526-q03&#34;:1,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:2,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:0,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:2,&#34;pp-sem1-2526-q13&#34;:0,&#34;pp-sem1-2526-q14&#34;:1,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2526-q01&#34;:1,&#34;pp-sem2-2526-q02&#34;:1,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:1,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:1,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:1,&#34;pp-sem2-2526-q09&#34;:1,&#34;pp-sem2-2526-q10&#34;:1,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:1,&#34;pp-sem2-2526-q13&#34;:1,&#34;pp-sem2-2526-q14&#34;:1,&#34;pp-sem2-2526-q15&#34;:1}" data-card-ids="[&#34;s1-fc-001&#34;,&#34;s1-fc-002&#34;,&#34;s1-fc-003&#34;,&#34;s1-fc-004&#34;,&#34;s1-fc-005&#34;,&#34;s1-fc-006&#34;,&#34;s1-fc-007&#34;,&#34;s1-fc-008&#34;,&#34;s1-fc-009&#34;,&#34;s1-fc-010&#34;,&#34;s1-fc-011&#34;,&#34;s1-fc-012&#34;,&#34;s1-fc-013&#34;,&#34;s1-fc-014&#34;,&#34;s1-fc-015&#34;,&#34;s1-fc-016&#34;,&#34;s1-fc-017&#34;,&#34;s1-fc-018&#34;,&#34;s1-fc-019&#34;,&#34;s1-fc-020&#34;,&#34;s1-fc-021&#34;,&#34;s1-fc-022&#34;,&#34;s1-fc-023&#34;,&#34;s1-fc-024&#34;,&#34;s1-fc-025&#34;,&#34;s1-fc-026&#34;,&#34;s1-fc-027&#34;,&#34;s1-fc-028&#34;,&#34;s1-fc-029&#34;,&#34;s1-fc-030&#34;,&#34;s1-fc-031&#34;,&#34;s1-fc-032&#34;,&#34;s1-fc-033&#34;,&#34;s1-fc-034&#34;,&#34;s1-fc-035&#34;,&#34;s1-fc-036&#34;,&#34;s2-fc-001&#34;,&#34;s2-fc-002&#34;,&#34;s2-fc-003&#34;,&#34;s2-fc-004&#34;,&#34;s2-fc-005&#34;,&#34;s2-fc-006&#34;,&#34;s2-fc-007&#34;,&#34;s2-fc-008&#34;,&#34;s2-fc-009&#34;,&#34;s2-fc-010&#34;,&#34;s2-fc-011&#34;,&#34;s2-fc-012&#34;,&#34;s2-fc-013&#34;,&#34;s2-fc-014&#34;,&#34;s2-fc-015&#34;,&#34;s2-fc-016&#34;,&#34;s2-fc-017&#34;,&#34;s2-fc-018&#34;,&#34;s2-fc-019&#34;,&#34;s2-fc-020&#34;,&#34;s2-fc-021&#34;,&#34;s2-fc-022&#34;,&#34;s2-fc-023&#34;,&#34;s2-fc-024&#34;,&#34;s2-fc-025&#34;,&#34;s2-fc-026&#34;,&#34;s2-fc-027&#34;,&#34;s2-fc-028&#34;,&#34;s2-fc-029&#34;,&#34;s2-fc-030&#34;,&#34;s2-fc-031&#34;,&#34;s2-fc-032&#34;,&#34;s2-fc-033&#34;,&#34;s2-fc-034&#34;,&#34;s2-fc-035&#34;,&#34;s2-fc-036&#34;,&#34;s2-fc-037&#34;,&#34;s2-fc-038&#34;,&#34;s2-fc-039&#34;,&#34;s2-fc-040&#34;,&#34;s2-fc-041&#34;,&#34;s2-fc-042&#34;,&#34;s2-fc-043&#34;,&#34;s2-fc-044&#34;,&#34;s2-fc-045&#34;,&#34;s2-fc-046&#34;,&#34;s2-fc-047&#34;,&#34;s2-fc-048&#34;,&#34;s2-fc-049&#34;,&#34;s2-fc-050&#34;,&#34;s2-fc-051&#34;,&#34;s2-fc-052&#34;,&#34;s2-fc-053&#34;,&#34;s2-fc-054&#34;,&#34;s2-fc-055&#34;,&#34;s2-fc-056&#34;,&#34;s2-fc-057&#34;,&#34;s2-fc-058&#34;,&#34;s2-fc-059&#34;,&#34;s2-fc-060&#34;,&#34;s2-fc-061&#34;,&#34;s2-fc-062&#34;,&#34;s2-fc-063&#34;,&#34;s2-fc-064&#34;,&#34;s2-fc-065&#34;,&#34;s2-fc-066&#34;,&#34;s2-fc-067&#34;,&#34;s2-fc-068&#34;,&#34;s2-fc-069&#34;,&#34;s2-fc-070&#34;,&#34;s2-fc-071&#34;,&#34;s2-fc-072&#34;,&#34;s2-fc-073&#34;,&#34;s2-fc-074&#34;,&#34;s2-fc-075&#34;,&#34;s2-fc-076&#34;,&#34;s2-fc-077&#34;,&#34;s2-fc-078&#34;,&#34;s2-fc-079&#34;,&#34;s2-fc-080&#34;,&#34;s2-fc-081&#34;,&#34;s2-fc-082&#34;,&#34;s2-fc-083&#34;,&#34;s2-fc-084&#34;,&#34;s2-fc-085&#34;,&#34;s2-fc-086&#34;,&#34;s2-fc-087&#34;,&#34;s2-fc-088&#34;,&#34;s2-fc-089&#34;,&#34;s2-fc-090&#34;,&#34;s2-fc-091&#34;,&#34;s2-fc-092&#34;,&#34;s2-fc-093&#34;,&#34;s2-fc-094&#34;,&#34;s2-fc-095&#34;,&#34;s2-fc-096&#34;,&#34;s2-fc-097&#34;,&#34;s2-fc-098&#34;,&#34;s2-fc-099&#34;,&#34;s2-fc-100&#34;,&#34;s2-fc-101&#34;,&#34;s2-fc-102&#34;,&#34;s2-fc-103&#34;,&#34;s2-fc-104&#34;,&#34;s2-fc-105&#34;,&#34;s2-fc-106&#34;,&#34;s2-fc-107&#34;,&#34;s2-fc-108&#34;,&#34;s2-fc-109&#34;,&#34;s2-fc-110&#34;,&#34;s2-fc-111&#34;,&#34;s2-fc-112&#34;,&#34;s2-fc-113&#34;,&#34;s2-fc-114&#34;,&#34;s2-fc-115&#34;,&#34;s2-fc-116&#34;,&#34;s2-fc-117&#34;,&#34;s3-fc-001&#34;,&#34;s3-fc-002&#34;,&#34;s3-fc-003&#34;,&#34;s3-fc-004&#34;,&#34;s3-fc-005&#34;,&#34;s3-fc-006&#34;,&#34;s3-fc-007&#34;,&#34;s3-fc-008&#34;,&#34;s3-fc-009&#34;,&#34;s3-fc-010&#34;,&#34;s3-fc-011&#34;,&#34;s3-fc-012&#34;,&#34;s3-fc-013&#34;,&#34;s3-fc-014&#34;,&#34;s3-fc-015&#34;,&#34;s3-fc-016&#34;,&#34;s3-fc-017&#34;,&#34;s3-fc-018&#34;,&#34;s3-fc-019&#34;,&#34;s3-fc-020&#34;,&#34;s3-fc-021&#34;,&#34;s3-fc-022&#34;,&#34;s3-fc-023&#34;,&#34;s3-fc-024&#34;,&#34;s3-fc-025&#34;,&#34;s3-fc-026&#34;,&#34;s3-fc-027&#34;,&#34;s3-fc-028&#34;,&#34;s3-fc-029&#34;,&#34;s3-fc-030&#34;,&#34;s3-fc-031&#34;,&#34;s3-fc-032&#34;,&#34;s3-fc-033&#34;,&#34;s3-fc-034&#34;,&#34;s3-fc-035&#34;,&#34;s3-fc-036&#34;,&#34;s3-fc-037&#34;,&#34;s3-fc-038&#34;,&#34;s3-fc-039&#34;,&#34;s3-fc-040&#34;,&#34;s3-fc-041&#34;,&#34;s3-fc-042&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> </aside> <div class="study-workspace-main"> <div class="study-toc-inline-slot"> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#windows-forensics-memory-file-systems-registry-and-artifacts" data-toc-link="windows-forensics-memory-file-systems-registry-and-artifacts">Windows forensics: memory, file systems, registry and artifacts</a></li><li class="study-toc-subheading"><a href="#where-windows-evidence-lives" data-toc-link="where-windows-evidence-lives">Where Windows evidence lives</a></li><li class="study-toc-subheading"><a href="#volatile-data-and-memory-acquisition" data-toc-link="volatile-data-and-memory-acquisition">Volatile data and memory acquisition</a></li><li class="study-toc-subheading"><a href="#memory-analysis-with-the-volatility-framework" data-toc-link="memory-analysis-with-the-volatility-framework">Memory analysis with the Volatility Framework</a></li><li class="study-toc-subheading"><a href="#basic-file-system-concepts" data-toc-link="basic-file-system-concepts">Basic file-system concepts</a></li><li class="study-toc-subheading"><a href="#fat-file-systems" data-toc-link="fat-file-systems">FAT file systems</a></li><li class="study-toc-subheading"><a href="#ntfs-and-the-master-file-table" data-toc-link="ntfs-and-the-master-file-table">NTFS and the Master File Table</a></li><li class="study-toc-subheading"><a href="#the-windows-registry" data-toc-link="the-windows-registry">The Windows registry</a></li><li class="study-toc-subheading"><a href="#analysis-preparation-carving-and-mac-times" data-toc-link="analysis-preparation-carving-and-mac-times">Analysis preparation, carving and MAC times</a></li><li class="study-toc-subheading"><a href="#recycle-bin-forensics" data-toc-link="recycle-bin-forensics">Recycle Bin forensics</a></li><li class="study-toc-subheading"><a href="#event-logs" data-toc-link="event-logs">Event logs</a></li><li class="study-toc-subheading"><a href="#quick-revision" data-toc-link="quick-revision">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter" data-toc-link="sources-for-this-chapter">Sources for this chapter</a></li><li><a href="#linux-forensics-file-system-inodes-and-tools" data-toc-link="linux-forensics-file-system-inodes-and-tools">Linux forensics: file system, inodes and tools</a></li><li class="study-toc-subheading"><a href="#why-linux-matters-to-an-investigator" data-toc-link="why-linux-matters-to-an-investigator">Why Linux matters to an investigator</a></li><li class="study-toc-subheading"><a href="#important-files-and-directories" data-toc-link="important-files-and-directories">Important files and directories</a></li><li class="study-toc-subheading"><a href="#ext4-and-file-system-structure" data-toc-link="ext4-and-file-system-structure">Ext4 and file-system structure</a></li><li class="study-toc-subheading"><a href="#inodes" data-toc-link="inodes">Inodes</a></li><li class="study-toc-subheading"><a href="#linux-forensic-utilities" data-toc-link="linux-forensic-utilities">Linux forensic utilities</a></li><li class="study-toc-subheading"><a href="#quick-revision-1" data-toc-link="quick-revision-1">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-1" data-toc-link="sources-for-this-chapter-1">Sources for this chapter</a></li><li><a href="#multimedia-forensics-images-steganography-audio-and-video" data-toc-link="multimedia-forensics-images-steganography-audio-and-video">Multimedia forensics: images, steganography, audio and video</a></li><li class="study-toc-subheading"><a href="#scope-of-multimedia-forensics" data-toc-link="scope-of-multimedia-forensics">Scope of multimedia forensics</a></li><li class="study-toc-subheading"><a href="#image-forgery" data-toc-link="image-forgery">Image forgery</a></li><li class="study-toc-subheading"><a href="#steganography-and-steganalysis" data-toc-link="steganography-and-steganalysis">Steganography and steganalysis</a></li><li class="study-toc-subheading"><a href="#video-forensics" data-toc-link="video-forensics">Video forensics</a></li><li class="study-toc-subheading"><a href="#audio-forensics" data-toc-link="audio-forensics">Audio forensics</a></li><li class="study-toc-subheading"><a href="#quick-revision-2" data-toc-link="quick-revision-2">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-2" data-toc-link="sources-for-this-chapter-2">Sources for this chapter</a></li></ul></nav></details> </div> <div class="study-workspace-content" data-pagefind-body>  <article class="study-prose study-chapter"> <span hidden data-pagefind-meta="title">Computer Forensics · Chapter 4: OS and Multimedia Forensics</span> <section class="study-chapter-objectives" aria-labelledby="chapter-objectives"> <h2 id="chapter-objectives">Chapter objectives</h2> <ul> <li>Explain what volatile memory and the Windows memory files can reveal.</li><li>Describe FAT and NTFS structures and how deletion and formatting affect recovery.</li><li>Identify registry hives, USB traces, Recycle Bin and event-log artifacts.</li><li>Name key Linux system files and directories used in investigations.</li><li>Explain the Linux file system components and the inode pointer structure.</li><li>Use the lecture&#39;s Linux utilities for imaging and analysis.</li><li>Differentiate active and passive image authentication.</li><li>Explain steganography, steganalysis and LSB substitution.</li><li>State the concerns of audio and video forensics.</li> </ul> </section> <h1 id="chapter-4-os-and-multimedia-forensics"><a aria-hidden="true" tabindex="-1" href="#chapter-4-os-and-multimedia-forensics"><span class="icon icon-link"></span></a>Chapter 4: OS and Multimedia Forensics</h1>
+<h2 id="windows-forensics-memory-file-systems-registry-and-artifacts"><a aria-hidden="true" tabindex="-1" href="#windows-forensics-memory-file-systems-registry-and-artifacts"><span class="icon icon-link"></span></a>Windows forensics: memory, file systems, registry and artifacts</h2>
+<h3 id="where-windows-evidence-lives"><a aria-hidden="true" tabindex="-1" href="#where-windows-evidence-lives"><span class="icon icon-link"></span></a>Where Windows evidence lives</h3>
+<p>Windows investigations follow four stages: acquire, preserve, analyse and report the evidence [src: 04-os-and-multimedia-forensics, slide 5]. The lecture’s first rule is to know where to look and never to search the suspect system itself, because using Windows to search or open files can change file metadata and may get evidence disallowed in court [src: 04-os-and-multimedia-forensics, slide 3].</p>
+<aside class="study-callout" data-kind="exam"><strong>Exam focus</strong><p>Inferred priority: High. This chapter is the largest block of the OS lecture (slides 2-63). Expect questions that ask you to name an artifact, say what it proves, and say where it is stored. Practise the pattern “artifact, location, what it tells the investigator”.</p></aside>
+<h3 id="volatile-data-and-memory-acquisition"><a aria-hidden="true" tabindex="-1" href="#volatile-data-and-memory-acquisition"><span class="icon icon-link"></span></a>Volatile data and memory acquisition</h3>
+<p>Since 2008 the field moved from “pull the plug” dead forensics, which focused on disk images, to live forensics, because encryption and malware leave evidence that exists only in RAM [src: 04-os-and-multimedia-forensics, slide 5].</p>
+<aside class="study-callout" data-kind="definition"><strong>Volatile source</strong><p>A source of evidence that can only be recovered while the system is powered on [src: 04-os-and-multimedia-forensics, slide 6].</p></aside>
+<p>Memory can give you the following [src: 04-os-and-multimedia-forensics, slide 6]:</p>
+<ul>
+<li>running processes and the objects they use;</li>
+<li>active network connections and loaded drivers;</li>
+<li>user credentials (hashed, obfuscated or even in clear text);</li>
+<li>portions of the registry, event log and Master File Table;</li>
+<li>remnants of console commands and of data that is encrypted on disk;</li>
+<li>kernel data structures that show process accounting and behaviour.</li>
+</ul>
+<p>Volatile items to collect from a live Windows host are system information, processes, network information, logged-on users, clipboard contents, command history and MAC times. Use small-footprint tools so you disturb the live system as little as possible [src: 04-os-and-multimedia-forensics, slide 7].</p>
+<h4 id="three-memory-related-files"><a aria-hidden="true" tabindex="-1" href="#three-memory-related-files"><span class="icon icon-link"></span></a>Three memory-related files</h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>File</th><th>What it is</th><th>Forensic value</th></tr></thead><tbody><tr><td>Pagefile.sys</td><td>Secondary storage for process data that does not fit in RAM; hidden attribute set and protected on a running system [src: 04-os-and-multimedia-forensics, slide 9]</td><td>Can hold information shifted from RAM; a process’s data may sit in non-contiguous regions across the pagefile and RAM</td></tr><tr><td>Hiberfil.sys</td><td>Saves the full contents of physical memory to disk when the system hibernates, then reloads it at power-up [src: 04-os-and-multimedia-forensics, slide 10]</td><td>A disk-resident snapshot of memory. The notes add that modern Windows (8 and 10) stores only the kernel session and drivers [src: 04-os-and-multimedia-forensics, slide 8]</td></tr><tr><td>Swapfile.sys</td><td>Holds idle or non-active objects ejected from RAM; they return to RAM when the process is used again [src: 04-os-and-multimedia-forensics, slide 8]</td><td>Another place where memory content can persist on disk</td></tr></tbody></table>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: swap file wording</strong><p>Slide 11 describes a generic “swap file” as virtual-memory extension where least recently used pages are swapped out [src: 04-os-and-multimedia-forensics, slide 11]. Slide 8 describes Swapfile.sys specifically. The lecture uses the terms close together, so keep the file names separate in an answer. The diagram on slide 8 was not converted to text; check it visually.</p></aside>
+<h4 id="memory-acquisition-tools"><a aria-hidden="true" tabindex="-1" href="#memory-acquisition-tools"><span class="icon icon-link"></span></a>Memory acquisition tools</h4>
+<ul>
+<li>Host-based: winen.exe (Guidance Software), MemoryDD (ManTech), FTK Imager (AccessData), Belkasoft Live RAM Capturer [src: 04-os-and-multimedia-forensics, slide 12].</li>
+<li>Remote: F-Response and FTK, which work by running an agent on the suspect machine [src: 04-os-and-multimedia-forensics, slide 12].</li>
+</ul>
+<h3 id="memory-analysis-with-the-volatility-framework"><a aria-hidden="true" tabindex="-1" href="#memory-analysis-with-the-volatility-framework"><span class="icon icon-link"></span></a>Memory analysis with the Volatility Framework</h3>
+<p>Volatility is an open-source, Python-based framework for memory forensics. It supports Linux, Windows, macOS and Android, and reads raw dumps, crash dumps, hibernation files and virtual-machine snapshots [src: 04-os-and-multimedia-forensics, slide 13].</p>
+<pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#8B949E"># Step 1: identify the OS profile of the dump</span></span>
+<span class="line"><span style="color:#FFA657">vol.py</span><span style="color:#79C0FF"> -f</span><span style="color:#A5D6FF"> memfile</span><span style="color:#A5D6FF"> imageinfo</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#8B949E"># Step 2: pass the suggested profile to a plug-in (example from the slide)</span></span>
+<span class="line"><span style="color:#FFA657">vol.py</span><span style="color:#79C0FF"> -profile=WinXPSP3x86</span><span style="color:#A5D6FF"> connscan</span><span style="color:#79C0FF"> -f</span><span style="color:#A5D6FF"> memfile</span></span></code></pre>
+<p>The plug-ins named on the slide are imageinfo, pslist, psscan, thrdscan, dlllist, modules, sockets, sockscan, connections, connscan, hivelist and malfind [src: 04-os-and-multimedia-forensics, slide 13].</p>
+<aside class="study-callout" data-kind="comparison"><strong>pslist versus psscan</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Plug-in</th><th>How it finds processes</th><th>What it reveals</th></tr></thead><tbody><tr><td>pslist</td><td>Walks the doubly linked list of EPROCESS structures from the active-process head</td><td>Processes that are still linked; rootkit-hidden processes are missed</td></tr><tr><td>psscan</td><td>Scans memory for EPROCESS structures without using the list</td><td>Also finds processes a rootkit has unlinked</td></tr></tbody></table></aside>
+<p>The lecture’s reasoning [src: 04-os-and-multimedia-forensics, slide 13]: a rootkit hides a process by unlinking it from the EPROCESS list. The process still runs, but Task Manager and Sysinternals tools will not show it. A difference between pslist and psscan output therefore suggests a rootkit. The same idea applies to network connections: connscan can find hidden connections that the connections plug-in misses.</p>
+<aside class="study-callout" data-kind="tip"><strong>Explanation (not from the slides)</strong><p>Think of pslist as asking the official staff register who is in the building, and psscan as searching every room for people. Anyone missing from the register but found in a room is suspicious.</p></aside>
+<aside class="study-callout" data-kind="mistake"><strong>Common mistake: treating imageinfo as optional</strong><p>You run imageinfo first to get the profile (service pack, architecture and kernel debug structure address). Other plug-ins need that profile to locate kernel objects [src: 04-os-and-multimedia-forensics, slide 13].</p></aside>
+<h3 id="basic-file-system-concepts"><a aria-hidden="true" tabindex="-1" href="#basic-file-system-concepts"><span class="icon icon-link"></span></a>Basic file-system concepts</h3>
+<aside class="study-callout" data-kind="definition"><strong>Cluster</strong><p>The basic storage unit of a disk and the smallest piece of storage an OS can place data into. The lecture’s example uses 1 cluster = 4 sectors [src: 04-os-and-multimedia-forensics, slides 17-18].</p></aside>
+<aside class="study-callout" data-kind="definition"><strong>Allocated and unallocated clusters</strong><p>An allocated cluster is flagged as unavailable because it holds active data. An unallocated cluster is flagged as available but may still contain data from deleted files, so it should always be examined [src: 04-os-and-multimedia-forensics, slides 19-20].</p></aside>
+<aside class="study-callout" data-kind="definition"><strong>Slack space</strong><p>Space between the end of a file and the end of its last cluster, or a cluster not used by current data. It may hold nothing, data from a previously deleted file, or memory content, and it can hide information or reveal user names and passwords [src: 04-os-and-multimedia-forensics, slides 17, 21].</p></aside>
+<p>The notes add that when a cluster is reused but not filled, Windows does not overwrite the unused part, whereas Linux/UNIX usually fills the unused part of a block with zeros [src: 04-os-and-multimedia-forensics, slide 17].</p>
+<aside class="study-callout" data-kind="worked"><strong>Worked example: slack space (own numbers)</strong><p><strong>Question.</strong> A 5,000-byte file is saved on a volume with 4,096-byte clusters. How much file slack does the last cluster contain?</p><p><strong>Answer.</strong> <em>Explanation (not from the slides).</em> The file needs <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⌈</mo><mn>5000</mn><mi mathvariant="normal">/</mi><mn>4096</mn><mo stretchy="false">⌉</mo><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\lceil 5000 / 4096 \rceil = 2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">⌈</span><span class="mord">5000/4096</span><span class="mclose">⌉</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2</span></span></span></span> clusters, which is <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo>×</mo><mn>4096</mn><mo>=</mo><mn>8192</mn></mrow><annotation encoding="application/x-tex">2 \times 4096 = 8192</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">4096</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">8192</span></span></span></span> bytes. Slack is <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>8192</mn><mo>−</mo><mn>5000</mn><mo>=</mo><mn>3192</mn></mrow><annotation encoding="application/x-tex">8192 - 5000 = 3192</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">8192</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">5000</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">3192</span></span></span></span> bytes, and all of it lies in the second cluster.</p><p><strong>Marking points.</strong> State the cluster size assumption, the number of clusters, and the subtraction. Say that the slack may contain remnants of earlier data.</p></aside>
+<h3 id="fat-file-systems"><a aria-hidden="true" tabindex="-1" href="#fat-file-systems"><span class="icon icon-link"></span></a>FAT file systems</h3>
+<p>FAT is the most widely used Windows file system and the default on media such as USB drives because it is globally compatible [src: 04-os-and-multimedia-forensics, slide 25]. The lecture lists FAT12, FAT16, FAT32 and exFAT, then NTFS [src: 04-os-and-multimedia-forensics, slide 24].</p>
+<p>Layout of a FAT volume, in order [src: 04-os-and-multimedia-forensics, slide 25]:</p>
+<pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>[ Boot record ][ FAT (primary) ][ FAT (backup) ][ Root directory ][ Data area ]</span></span></code></pre>
+<p>Limitations: maximum file and drive sizes (the notes give 2 TB and 4 GB per file), no alternate data streams and no native encryption [src: 04-os-and-multimedia-forensics, slide 25].</p>
+<ul>
+<li>The boot record is the first sector of a FAT12/16 volume and the first 3 sectors of FAT32. It defines cluster size, sectors per FAT and root-directory entries, and may hold a boot program [src: 04-os-and-multimedia-forensics, slide 26].</li>
+<li>The FAT is a lookup table that tells which cluster comes next. Each FAT16 entry is 16 bits and can mean a defective cluster, the next cluster in the chain, “not allocated” or “last cluster in the chain” [src: 04-os-and-multimedia-forensics, slide 27].</li>
+<li>In the notes, an unused cluster contains all zeros, the last cluster of a file contains all ones and a bad cluster contains hex FFF7 [src: 04-os-and-multimedia-forensics, slide 27].</li>
+</ul>
+<h4 id="how-to-locate-a-file-in-fat"><a aria-hidden="true" tabindex="-1" href="#how-to-locate-a-file-in-fat"><span class="icon icon-link"></span></a>How to locate a file in FAT</h4>
+<p>Each 32-byte directory entry holds the name and extension, entry type, first cluster (bytes 26-27), length and date/time. Find the entry in the parent directory, read the first cluster, then follow the chain in the FAT. Repeat for each sub-directory [src: 04-os-and-multimedia-forensics, slide 28].</p>
+<h4 id="deletion-recovery-and-formatting-in-fat"><a aria-hidden="true" tabindex="-1" href="#deletion-recovery-and-formatting-in-fat"><span class="icon icon-link"></span></a>Deletion, recovery and formatting in FAT</h4>
+<ul>
+<li>Deleting replaces the first character of the file name with hex E5 and marks the file’s clusters unallocated in the FAT. The content stays until the clusters are reused [src: 04-os-and-multimedia-forensics, slide 29].</li>
+<li>To recover folders, search unallocated clusters for the ”.” and ”..” entries, which indicate an old directory [src: 04-os-and-multimedia-forensics, slide 29].</li>
+<li>A quick format zeroes the root directory and FAT entries but leaves the data area untouched, so recovery tools find much. A full format checks bad sectors and writes F6 or zeros across the disk, leaving no evidence [src: 04-os-and-multimedia-forensics, slide 30].</li>
+</ul>
+<aside class="study-callout" data-kind="worked"><strong>Worked example: following a FAT chain (own numbers)</strong><p><strong>Question.</strong> A directory entry says a file starts at cluster 5. The FAT shows 5 -> 9, 9 -> 12, 12 -> end-of-chain. Which clusters hold the file, and what happens if the file is deleted?</p><p><strong>Answer.</strong> <em>Explanation (not from the slides).</em> The file occupies clusters 5, 9 and 12, in that order. On deletion the first character of the directory entry becomes E5 and the FAT entries for 5, 9 and 12 become “not allocated”. The data stays in clusters 5, 9 and 12 until reused, and the first cluster number in the entry (bytes 26-27) still allows recovery.</p><p><strong>Marking points.</strong> Show the chain, name the E5 marker and say the data is not erased.</p></aside>
+<h3 id="ntfs-and-the-master-file-table"><a aria-hidden="true" tabindex="-1" href="#ntfs-and-the-master-file-table"><span class="icon icon-link"></span></a>NTFS and the Master File Table</h3>
+<p>NTFS arrived with Windows NT 3.1 in 1993. It is more stable, secure and faster than FAT but less compatible with other systems. It supports cluster sizes from 512 bytes to 64 KB, uses 16-bit Unicode names and 64-bit cluster addresses, and logs changes before writing them to disk [src: 04-os-and-multimedia-forensics, slide 31].</p>
+<p>The NTFS volume boot sector begins in the first sector (up to 16 sectors) and holds volume information, the MFT location, the MFT mirror (copies of the first four entries) and boot code [src: 04-os-and-multimedia-forensics, slide 32].</p>
+<aside class="study-callout" data-kind="definition"><strong>Master File Table (MFT)</strong><p>A system file created when an NTFS volume is formatted. It records every file and directory on the volume, including an entry for itself, and holds 16 system files. Its name starts with $ [src: 04-os-and-multimedia-forensics, slide 33].</p></aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>MFT attribute</th><th>Contents</th></tr></thead><tbody><tr><td><code>$File Record Header</code></td><td>First 42 bytes: MFT number, sequence number, link count, file type, size [src: 04-os-and-multimedia-forensics, slide 33]</td></tr><tr><td><code>$STANDARD_INFORMATION</code></td><td>MAC times and flags such as hidden or system [src: 04-os-and-multimedia-forensics, slide 33]</td></tr><tr><td><code>$FILENAME</code></td><td>Name up to 255 characters [src: 04-os-and-multimedia-forensics, slide 33]</td></tr><tr><td><code>$DATA</code></td><td>Cluster addresses, or the content itself for a small file</td></tr></tbody></table>
+<p>If an MFT record is 1,024 bytes, files under about 740 bytes can sit entirely inside the record, which the notes call small files [src: 04-os-and-multimedia-forensics, slide 33]. When metadata exceeds one record, <code>$ATTRIBUTE_LIST</code> points to the other records. A flag of zero marks a record as deleted (unallocated) [src: 04-os-and-multimedia-forensics, slide 34]. Directories list children in <code>$INDEX_ROOT</code>, and overflow entries go into index buffers located through <code>$INDEX_ALLOCATION</code> [src: 04-os-and-multimedia-forensics, slide 34].</p>
+<aside class="study-callout" data-kind="comparison"><strong>FAT versus NTFS</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>FAT</th><th>NTFS</th></tr></thead><tbody><tr><td>Main index structure</td><td>File Allocation Table</td><td>Master File Table</td></tr><tr><td>Cluster address size</td><td>12/16/32 bits depending on version</td><td>64 bits</td></tr><tr><td>Native encryption</td><td>None</td><td>Not stated on the slides</td></tr><tr><td>Alternate data streams</td><td>Not supported</td><td>Not stated on the slides</td></tr><tr><td>Compatibility</td><td>Very broad</td><td>Lower</td></tr><tr><td>Typical use</td><td>USB drives, SD cards</td><td>Modern Windows volumes</td></tr></tbody></table></aside>
+<p>The FAT cells in the table come from slides 25 and 27 and the NTFS cells from slide 31 [src: 04-os-and-multimedia-forensics, slides 25, 27, 31]. Cells marked “Not stated on the slides” are deliberately left open rather than filled from outside knowledge.</p>
+<h3 id="the-windows-registry"><a aria-hidden="true" tabindex="-1" href="#the-windows-registry"><span class="icon icon-link"></span></a>The Windows registry</h3>
+<p>The registry is a hierarchical configuration database that Windows and applications rely on. It holds hardware, user, application and network information and exists in all Windows versions since 95 [src: 04-os-and-multimedia-forensics, slides 35-36]. Items an investigator can find include [src: 04-os-and-multimedia-forensics, slide 35]:</p>
+<ul>
+<li>user names and passwords for programs, e-mail and web sites;</li>
+<li>a history of sites accessed with date and time, and search records;</li>
+<li>recently accessed files and installed programs;</li>
+<li>the types of USB device connected.</li>
+</ul>
+<p>The registry is a tree. A node is a key, which may contain sub-keys and data values [src: 04-os-and-multimedia-forensics, slide 36].</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Hive</th><th>Contents</th></tr></thead><tbody><tr><td>HKEY_CLASSES_ROOT</td><td>File associations [src: 04-os-and-multimedia-forensics, slide 37]</td></tr><tr><td>HKEY_CURRENT_USER</td><td>Settings of the logged-in user</td></tr><tr><td>HKEY_LOCAL_MACHINE</td><td>Most configuration of installed programs and Windows</td></tr><tr><td>HKEY_USERS</td><td>Profiles of all active users</td></tr><tr><td>HKEY_CURRENT_CONFIG</td><td>A pointer to HKLM\System\CurrentControlSet\Hardware Profiles\Current, no data of its own</td></tr></tbody></table>
+<p>The notes say HKLM and HKU are non-volatile (stored on disk) and the remaining hives are volatile and should be captured while the system runs [src: 04-os-and-multimedia-forensics, slide 37].</p>
+<p>Hive files are in Windows\System32\Config; HKEY_CURRENT_USER lives in the user’s profile folder. For live analysis use regedit [src: 04-os-and-multimedia-forensics, slide 42].</p>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: slide 41</strong><p>Slide 41 introduces “two methods” of registry examination, but the list is a diagram that was not extracted. Slide 42 contrasts reading the hive files from a forensic image with using regedit on a live system. Treat those as the likely two methods and confirm against the original slide.</p></aside>
+<h4 id="key-hives-and-what-they-prove"><a aria-hidden="true" tabindex="-1" href="#key-hives-and-what-they-prove"><span class="icon icon-link"></span></a>Key hives and what they prove</h4>
+<ul>
+<li><strong>SAM</strong> holds user and group account information and hashed logon passwords. It maps a user to a SID. The last four characters of the SID, the RID, identify a user, and the last logon time is stored under the RID’s F value while the user name is under the V value [src: 04-os-and-multimedia-forensics, slide 38]. This lets you say who was logged on when an incident happened.</li>
+<li><strong>SYSTEM</strong> holds the computer name, drivers and drive-letter mappings, the active control set, time zone, mounted devices and USB information. USB history is under the USBSTOR key in the control set’s Enum branch. Windows 8 and later also record USB last insertion and removal times [src: 04-os-and-multimedia-forensics, slide 39].</li>
+</ul>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: USBSTOR spelling</strong><p>The slide text writes the path as “\Control\Set00x\Enum\USBTOR”, while the notes say USBSTOR. This looks like a typo on the slide. Use USBSTOR in answers and verify against your lab material.</p></aside>
+<aside class="study-callout" data-kind="exam"><strong>Exam focus</strong><p>The first examiner step in the notes is to set the correct time zone for the investigation, because a wrong time zone gives inaccurate timelines for every event [src: 04-os-and-multimedia-forensics, slide 39]. A short answer on “how do you show a USB drive was used” should combine the USBSTOR registry key with Event Log IDs.</p></aside>
+<h4 id="usb-tracking-in-the-event-log"><a aria-hidden="true" tabindex="-1" href="#usb-tracking-in-the-event-log"><span class="icon icon-link"></span></a>USB tracking in the Event Log</h4>
+<p>Since Windows 7 the event log records device connection and disconnection. Event ID 2003 is associated with USB connected and IDs 2100 or 2102 with USB disconnected. The notes warn that numbers vary between operating systems [src: 04-os-and-multimedia-forensics, slide 40].</p>
+<h3 id="analysis-preparation-carving-and-mac-times"><a aria-hidden="true" tabindex="-1" href="#analysis-preparation-carving-and-mac-times"><span class="icon icon-link"></span></a>Analysis preparation, carving and MAC times</h3>
+<p>Typical preparation steps [src: 04-os-and-multimedia-forensics, slides 44, 49]:</p>
+<ol>
+<li>Set the forensic machine’s time zone to match the suspect system.</li>
+<li>Read the partition table to find mountable partitions and hidden data between them.</li>
+<li>Retrieve deleted files and carve data.</li>
+<li>Build MAC times, run keyword searches for case terms, check e-mail, pictures and internet data.</li>
+<li>Examine registry, Recycle Bin, shortcuts and event logs.</li>
+</ol>
+<aside class="study-callout" data-kind="definition"><strong>File (data) carving</strong><p>Reconstructing a file from fragments by scanning raw bytes and matching the header (first bytes) and footer (last bytes). It does not use file-system metadata, so it works when metadata is damaged and is most often used on unallocated space [src: 04-os-and-multimedia-forensics, slides 44-45].</p></aside>
+<p>Carving tools named in the notes are Foremost, Scalpel, Magic Rescue, FTK and EnCase [src: 04-os-and-multimedia-forensics, slide 44].</p>
+<h4 id="mac-times"><a aria-hidden="true" tabindex="-1" href="#mac-times"><span class="icon icon-link"></span></a>MAC times</h4>
+<ul>
+<li>Windows records Created, Modified and Accessed times [src: 04-os-and-multimedia-forensics, slide 47].</li>
+<li>Linux records ctime (inode last changed), mtime (data last written) and atime (last read) [src: 04-os-and-multimedia-forensics, slide 47].</li>
+<li>The slide 44 notes also describe an E time, the last change of the MFT entry, so Windows has four timestamps in NTFS [src: 04-os-and-multimedia-forensics, slide 44].</li>
+<li>MAC times can be changed deliberately. A free Windows utility called timestomp can alter timestamps [src: 04-os-and-multimedia-forensics, slide 47].</li>
+</ul>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: tool name</strong><p>The extracted notes for slide 44 spell the utility “timestamp” while slide 47 says “timestomp”. The slide 47 spelling is used here; check the original slides.</p></aside>
+<h4 id="timeline-analysis"><a aria-hidden="true" tabindex="-1" href="#timeline-analysis"><span class="icon icon-link"></span></a>Timeline analysis</h4>
+<p>A timeline gives a holistic view of the sequence of events, reduces the data to a specific timeframe, lets you cross-check other findings and helps recreate what a suspect did. For example, a rootkit install leaves several files with very close timestamps. Expert criminals alter data to disrupt the timeline, so the step needs care [src: 04-os-and-multimedia-forensics, slide 48]. Sleuth Kit tools such as ILS, FLS and Mac Time can generate MAC times, and most advanced tools do it automatically [src: 04-os-and-multimedia-forensics, slides 44, 47].</p>
+<h3 id="recycle-bin-forensics"><a aria-hidden="true" tabindex="-1" href="#recycle-bin-forensics"><span class="icon icon-link"></span></a>Recycle Bin forensics</h3>
+<p>Deleted files are moved to the Recycle Bin rather than erased, unless the user changes the settings or holds Shift while deleting. Few users do, which makes the bin a rich source of evidence [src: 04-os-and-multimedia-forensics, slide 50].</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>OS</th><th>File system</th><th>Recycle Bin location</th></tr></thead><tbody><tr><td>Windows 95/98/ME</td><td>FAT/FAT32</td><td>C:\RECYCLED\INFO2</td></tr><tr><td>Windows XP/NT/2000</td><td>NTFS</td><td>C:\RECYCLER%SID%\INFO</td></tr><tr><td>Windows Vista/7/8/10</td><td>NTFS</td><td><code>C:\$Recycle.Bin\%SID%\</code></td></tr></tbody></table>
+<p>The table is from slide 50 [src: 04-os-and-multimedia-forensics, slide 50].</p>
+<p>In Windows 10, the bin folder is hidden, so view it with <code>dir /a</code> from an administrator command prompt. Inside are SID folders, one per user, and <code>wmic useraccount get name,sid</code> maps SIDs to accounts [src: 04-os-and-multimedia-forensics, slides 52-54, 59].</p>
+<pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">dir</span><span style="color:#A5D6FF"> /a</span></span>
+<span class="line"><span style="color:#FFA657">wmic</span><span style="color:#A5D6FF"> useraccount</span><span style="color:#A5D6FF"> get</span><span style="color:#A5D6FF"> name,sid</span></span>
+<span class="line"><span style="color:#79C0FF">cd</span><span style="color:#A5D6FF"> S-1-5-21-3660784980-185845555-2208055020-1001</span></span>
+<span class="line"><span style="color:#FFA657">dir</span><span style="color:#A5D6FF"> /a</span></span></code></pre>
+<p>Each deleted file produces two files [src: 04-os-and-multimedia-forensics, slides 51, 56-58]:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>File</th><th>Holds</th></tr></thead><tbody><tr><td><code>$R</code> file</td><td>The actual contents of the deleted file, renamed with a random six-character name after <code>$R</code></td></tr><tr><td><code>$I</code> file</td><td>Metadata: original path and file name, size and deletion date and time</td></tr></tbody></table>
+<p>Because each account has its own SID folder, a SID lets you attribute an action to a user account [src: 04-os-and-multimedia-forensics, slide 59].</p>
+<aside class="study-callout" data-kind="mistake"><strong>Common mistake: reading the I-file for content</strong><p>The <code>$I</code> file only records metadata. The recoverable content is in the matching <code>$R</code> file [src: 04-os-and-multimedia-forensics, slide 56].</p></aside>
+<h3 id="event-logs"><a aria-hidden="true" tabindex="-1" href="#event-logs"><span class="icon icon-link"></span></a>Event logs</h3>
+<p>Windows logs hardware and software events such as low memory and failed logins. For forensics, the logs help show what a user did at a particular time [src: 04-os-and-multimedia-forensics, slide 60]. View them in Event Viewer [src: 04-os-and-multimedia-forensics, slide 61].</p>
+<ul>
+<li>FullEventLogView (NirSoft) shows all event logs in one table for local, remote or exported logs and exports to TXT or HTML [src: 04-os-and-multimedia-forensics, slide 62].</li>
+<li>Log Parser queries event logs using SQL; Log Parser Lizard GUI also queries IIS logs, the registry, file system and Active Directory [src: 04-os-and-multimedia-forensics, slide 63].</li>
+</ul>
+<h3 id="quick-revision"><a aria-hidden="true" tabindex="-1" href="#quick-revision"><span class="icon icon-link"></span></a>Quick revision</h3>
+<aside class="study-callout" data-kind="recall"><strong>Windows forensics in ten points</strong><ol>
+<li>Never search the suspect system itself; metadata may change.</li>
+<li>Live memory holds processes, connections, credentials and registry fragments.</li>
+<li>Pagefile.sys, Hiberfil.sys and Swapfile.sys keep memory content on disk.</li>
+<li>Volatility: imageinfo first, then plug-ins; a pslist/psscan mismatch hints at a rootkit.</li>
+<li>Slack space and unallocated clusters can hold deleted data.</li>
+<li>FAT delete = E5 plus FAT entries freed; quick format keeps data, full format wipes.</li>
+<li>NTFS keeps everything in the MFT; small files can be resident in the record.</li>
+<li>SAM resolves users and last logon; SYSTEM holds USBSTOR, time zone and control set.</li>
+<li>Event ID 2003 means USB connected; 2100 or 2102 means disconnected.</li>
+<li>Recycle Bin: <code>$I</code> = metadata, <code>$R</code> = content, folder named by user SID.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>04-os-and-multimedia-forensics: slides 2-63 (some slide bodies are diagrams or screenshots; see the generation report).</li>
+</ul>
+<h2 id="linux-forensics-file-system-inodes-and-tools"><a aria-hidden="true" tabindex="-1" href="#linux-forensics-file-system-inodes-and-tools"><span class="icon icon-link"></span></a>Linux forensics: file system, inodes and tools</h2>
+<h3 id="why-linux-matters-to-an-investigator"><a aria-hidden="true" tabindex="-1" href="#why-linux-matters-to-an-investigator"><span class="icon icon-link"></span></a>Why Linux matters to an investigator</h3>
+<p>Linux is a free, UNIX-based, open-source operating system created by Linus Torvalds with help from developers worldwide. It is less common than Windows as a forensic target, but it is useful both as a target and as an examination platform because many freeware and shareware tools are Linux based [src: 04-os-and-multimedia-forensics, slides 64-65].</p>
+<p>Distributions are of three basic types [src: 04-os-and-multimedia-forensics, slide 65]:</p>
+<ul>
+<li>desktop distributions, with a graphical interface, for home use;</li>
+<li>server or enterprise distributions, for business applications;</li>
+<li>live-CD distributions, a bootable version loaded directly into RAM that runs independently of the target computer’s own OS.</li>
+</ul>
+<aside class="study-callout" data-kind="comparison"><strong>Advantages and disadvantages of Linux in forensics</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Advantages</th><th>Disadvantages</th></tr></thead><tbody><tr><td>Software and source code freely available, so tools can be closely analysed</td><td>The investigator may need special training because Linux differs from Windows and macOS</td></tr><tr><td>Efficient: allows automation and scripting</td><td>Frequent updates, because it is open source, take time to adopt and are never final</td></tr><tr><td>Customisable to special requirements</td><td></td></tr><tr><td>Supported by an ad-hoc community and open, published standards</td><td></td></tr></tbody></table></aside>
+<p>The table is from slide 75 [src: 04-os-and-multimedia-forensics, slide 75].</p>
+<h3 id="important-files-and-directories"><a aria-hidden="true" tabindex="-1" href="#important-files-and-directories"><span class="icon icon-link"></span></a>Important files and directories</h3>
+<aside class="study-callout" data-kind="exam"><strong>Exam focus</strong><p>Inferred priority: Medium. The lecture presents two reference tables (system files and top-level directories). They are typical “state the file that records X” questions. Memorise which file shows logons, which shows hashed passwords and which shows mounts.</p></aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>System file</th><th>Contents</th></tr></thead><tbody><tr><td>/etc/exports</td><td>File systems exported to remote hosts; may show remote drive mappings [src: 04-os-and-multimedia-forensics, slide 66]</td></tr><tr><td>/etc/fstab</td><td>Table of devices and mount points</td></tr><tr><td>/var/log/lastlog</td><td>A user’s last logon</td></tr><tr><td>/var/log/wtmp</td><td>Logon and logoff history</td></tr><tr><td>/var/run/utmp</td><td>Current users’ logon information</td></tr><tr><td>/var/log/dmesg</td><td>System messages log</td></tr><tr><td>/var/log/syslog</td><td>System log (sometimes system.log or kernel.log)</td></tr><tr><td>/etc/shadow</td><td>Master password file with hashed passwords</td></tr><tr><td>/etc/group</td><td>Group memberships</td></tr><tr><td>/etc/passwd</td><td>Account information</td></tr></tbody></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Directory</th><th>Purpose</th></tr></thead><tbody><tr><td>/usr</td><td>Most applications and commands; bin holds binaries needed at boot and sbin holds binaries that need superuser permission [src: 04-os-and-multimedia-forensics, slide 67]</td></tr><tr><td>/etc</td><td>Most system configuration files</td></tr><tr><td>/home</td><td>Home directories of users</td></tr><tr><td>/root</td><td>Home directory of the root user</td></tr><tr><td>/dev</td><td>Device files; /dev/sda is the first non-IDE disk, usually the main hard drive</td></tr><tr><td>/var</td><td>Contains log (useful for investigations), mail and spool (print jobs)</td></tr></tbody></table>
+<h3 id="ext4-and-file-system-structure"><a aria-hidden="true" tabindex="-1" href="#ext4-and-file-system-structure"><span class="icon icon-link"></span></a>Ext4 and file-system structure</h3>
+<p>Linux supports many file systems. Ext2 was the early standard, Ext3 added journaling (a built-in recovery mechanism after a crash) and Ext4 added support for partitions larger than 16 TB, better handling of large files and a more flexible approach to adding features. Ext4 is now the standard on most distributions [src: 04-os-and-multimedia-forensics, slides 68].</p>
+<p>In UNIX and Linux everything is considered a file, including disks, monitors, tape drives, network cards, system memory and directories. Files are objects with properties and methods [src: 04-os-and-multimedia-forensics, slide 68].</p>
+<p>Four components define the file system [src: 04-os-and-multimedia-forensics, slide 69]:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Component</th><th>Role</th></tr></thead><tbody><tr><td>Boot block</td><td>Bootstrap code for startup; one per computer on the main disk</td></tr><tr><td>Superblock</td><td>Vital file-system information: disk geometry, available space, tracks all inodes, configuration; part of the metadata</td></tr><tr><td>Inode block</td><td>The first data after the superblock; an inode is assigned to every file allocation unit and is created or deleted with the file</td></tr><tr><td>Data block</td><td>Where files and directories are stored; linked directly to inodes</td></tr></tbody></table>
+<p>A block is the smallest allocation unit and may be 512 bytes or more, depending on how the volume was initiated [src: 04-os-and-multimedia-forensics, slide 69].</p>
+<h3 id="inodes"><a aria-hidden="true" tabindex="-1" href="#inodes"><span class="icon icon-link"></span></a>Inodes</h3>
+<aside class="study-callout" data-kind="definition"><strong>Inode</strong><p>A structure holding a file or directory’s metadata and the mechanism for linking to the data stored in data blocks [src: 04-os-and-multimedia-forensics, slide 70].</p></aside>
+<p>An inode records mode and type, link count, owner UID and GID, size in bytes, last access and last modified times, last status-change time, block addresses (including indirect, double-indirect and triple-indirect addresses), usage status, number of blocks assigned, generation and version numbers and a continuation-inode link [src: 04-os-and-multimedia-forensics, slide 70].</p>
+<aside class="study-callout" data-kind="mistake"><strong>Common mistake: looking for the file name in the inode</strong><p>The only pieces of metadata not stored in the inode are the file name and path [src: 04-os-and-multimedia-forensics, slide 71].</p></aside>
+<h4 id="inode-pointers"><a aria-hidden="true" tabindex="-1" href="#inode-pointers"><span class="icon icon-link"></span></a>Inode pointers</h4>
+<p>An assigned inode has 13 pointers. Pointers 1-10 are direct and refer to one data block each [src: 04-os-and-multimedia-forensics, slide 71]. As a file grows, up to three further layers are used [src: 04-os-and-multimedia-forensics, slides 72-73]:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Pointer</th><th>Layer</th><th>Points to (per the lecture example)</th></tr></thead><tbody><tr><td>1-10</td><td>Direct</td><td>Data blocks 1-10</td></tr><tr><td>11</td><td>Indirect</td><td>128 pointers, each to one block; the last block is 138</td></tr><tr><td>12</td><td>Double-indirect</td><td>128 pointers, each to another 128; first block is 139</td></tr><tr><td>13</td><td>Triple-indirect</td><td>128 pointers, each to 128 pointers, each to another 128</td></tr></tbody></table>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: direct versus indirect wording</strong><p>Slide 71 calls pointers 1-10 direct. Slide 72 says “the first 10 pointers are called indirect pointers”. The first reading is consistent with the rest of the lecture and with the table above, so treat slide 72’s wording as a slip. Confirm with your lecturer.</p></aside>
+<aside class="study-callout" data-kind="worked"><strong>Worked example: maximum blocks addressable by one inode</strong><p><strong>Question.</strong> Using the lecture’s model (10 direct pointers, 128 pointers per index block), how many data blocks can one inode address?</p><p><strong>Answer.</strong> <em>Explanation (not from the slides).</em> Add the capacity of each layer:</p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>10</mn><mo>+</mo><mn>128</mn><mo>+</mo><msup><mn>128</mn><mn>2</mn></msup><mo>+</mo><msup><mn>128</mn><mn>3</mn></msup><mo>=</mo><mn>10</mn><mo>+</mo><mn>128</mn><mo>+</mo><mn>16384</mn><mo>+</mo><mn>2097152</mn><mo>=</mo><mn>2113674</mn><mtext> blocks</mtext></mrow><annotation encoding="application/x-tex">10 + 128 + 128^2 + 128^3 = 10 + 128 + 16384 + 2097152 = 2113674 \text{ blocks}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">128</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.9474em;vertical-align:-0.0833em;"></span><span class="mord">12</span><span class="mord"><span class="mord">8</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8641em;"></span><span class="mord">12</span><span class="mord"><span class="mord">8</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">10</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">128</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">16384</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">2097152</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">2113674</span><span class="mord text"><span class="mord"> blocks</span></span></span></span></span></span><p>The single-indirect layer covers blocks 11-138 and the double-indirect layer begins at block 139, which matches the lecture’s example numbers.</p><p><strong>Marking points.</strong> State the assumption of 128 pointers per block, show each layer and add them.</p></aside>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: MAC times in inodes</strong><p>Slide 71 says inodes contain “modification, access, and creation (MAC) times”. Slide 47 says the third Linux time, ctime, is the last time the inode was changed, not creation. Use the ctime definition from slide 47 in exam answers [src: 04-os-and-multimedia-forensics, slides 47, 71].</p></aside>
+<h3 id="linux-forensic-utilities"><a aria-hidden="true" tabindex="-1" href="#linux-forensic-utilities"><span class="icon icon-link"></span></a>Linux forensic utilities</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Utility</th><th>Use</th></tr></thead><tbody><tr><td>dd and dcfldd</td><td>Copy data from an input file or device to an output; used for imaging</td></tr><tr><td>fdisk and sfdisk</td><td>Determine the disk structure</td></tr><tr><td>grep</td><td>Search files for a pattern</td></tr><tr><td>md5sum and sha1sum</td><td>Create and store hashes of files, lists of files or devices</td></tr><tr><td>file</td><td>Read the file header to determine type regardless of name or extension</td></tr></tbody></table>
+<p>The table is from slide 74 [src: 04-os-and-multimedia-forensics, slide 74].</p>
+<p>Disks are named by type. IDE disks appear as /dev/hda, /dev/hdb and so on, while SCSI or SATA disks appear as /dev/sda, /dev/sdb and so on. A device name refers to the whole disk [src: 04-os-and-multimedia-forensics, slide 76]. List partitions with <code>fdisk -l</code> (lowercase L) [src: 04-os-and-multimedia-forensics, slide 77].</p>
+<pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#FFA657">fdisk</span><span style="color:#79C0FF"> -l</span></span>
+<span class="line"><span style="color:#FFA657">dcfldd</span><span style="color:#A5D6FF"> if=/dev/sdb</span><span style="color:#A5D6FF"> of=evidence.dd</span><span style="color:#A5D6FF"> hash=md5</span><span style="color:#A5D6FF"> hashlog=evidence.md5</span></span>
+<span class="line"><span style="color:#FFA657">md5sum</span><span style="color:#A5D6FF"> evidence.dd</span></span>
+<span class="line"><span style="color:#FFA657">file</span><span style="color:#A5D6FF"> suspect_attachment</span></span></code></pre>
+<aside class="study-callout" data-kind="tip"><strong>Explanation (not from the slides)</strong><p>The dcfldd options above are an illustration of how the utilities fit together; the slides name dcfldd and md5sum but give no command line. Check the options against your lab handout before using them.</p></aside>
+<h4 id="hard-disk-analysis-steps"><a aria-hidden="true" tabindex="-1" href="#hard-disk-analysis-steps"><span class="icon icon-link"></span></a>Hard-disk analysis steps</h4>
+<p>The lecture lists the following sequence [src: 04-os-and-multimedia-forensics, slide 78]:</p>
+<ol>
+<li>Make an image of the hard disk using dcfldd.</li>
+<li>Use md5sum (the slide’s wording is “to collect information about the system time and date”).</li>
+<li>Mount the copy of the evidence into the file system.</li>
+<li>Capture the drive’s forensic data.</li>
+<li>Extract deleted inode times (modification, access, change).</li>
+<li>Combine evidence for timeline conversion.</li>
+<li>Generate the timeline.</li>
+</ol>
+<aside class="study-callout" data-kind="warning"><strong>Review flag: step 2 wording</strong><p>Using md5sum to “collect information about system time and date” does not match what md5sum does (it computes hashes). The slide’s wording is preserved above; a hash of the image to verify integrity is the usual purpose. Check with your lecturer.</p></aside>
+<h3 id="quick-revision-1"><a aria-hidden="true" tabindex="-1" href="#quick-revision-1"><span class="icon icon-link"></span></a>Quick revision</h3>
+<aside class="study-callout" data-kind="recall"><strong>Linux forensics in seven points</strong><ol>
+<li>Three distribution types: desktop, server, live-CD.</li>
+<li>Logon evidence: lastlog, wtmp, utmp; passwords: /etc/shadow; mounts: /etc/fstab.</li>
+<li>Ext4 supports partitions over 16 TB; everything in Linux is a file.</li>
+<li>Four file-system components: boot block, superblock, inode block, data block.</li>
+<li>File name and path are not in the inode.</li>
+<li>13 inode pointers: 10 direct, then indirect, double-indirect and triple-indirect.</li>
+<li>Imaging and hashing tools: dd, dcfldd, md5sum, sha1sum; partitioning: fdisk, sfdisk.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter-1"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter-1"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>04-os-and-multimedia-forensics: slides 64-78.</li>
+</ul>
+<h2 id="multimedia-forensics-images-steganography-audio-and-video"><a aria-hidden="true" tabindex="-1" href="#multimedia-forensics-images-steganography-audio-and-video"><span class="icon icon-link"></span></a>Multimedia forensics: images, steganography, audio and video</h2>
+<h3 id="scope-of-multimedia-forensics"><a aria-hidden="true" tabindex="-1" href="#scope-of-multimedia-forensics"><span class="icon icon-link"></span></a>Scope of multimedia forensics</h3>
+<p>Multimedia forensics analyses audio, video and image signals. Its aims are to reveal the history of digital content, identify the device that produced it, validate integrity and retrieve information from the signals [src: 04-os-and-multimedia-forensics, slide 80]. It has two branches, the manipulation detection scenario and the identification scenario, and it generally assumes the investigator has no knowledge of an original [src: 04-os-and-multimedia-forensics, slide 80].</p>
+<p>The notes make clear that it tests authenticity and source of sensor data rather than analysing the meaning of the media [src: 04-os-and-multimedia-forensics, slide 80]. The field grew because mobile devices, cheap storage and bandwidth create more data than examiners can process [src: 04-os-and-multimedia-forensics, slide 79].</p>
+<h3 id="image-forgery"><a aria-hidden="true" tabindex="-1" href="#image-forgery"><span class="icon icon-link"></span></a>Image forgery</h3>
+<p>Digital images serve as evidence in forensic investigation, journalism, law enforcement, insurance and medical imaging, and forgery is growing faster than defences [src: 04-os-and-multimedia-forensics, slide 81]. The lecture’s examples are the edited photo in the “missing umbrella” story and a lawyer who faced licence suspension for pasting herself into pictures with politicians and celebrities on her website [src: 04-os-and-multimedia-forensics, slides 82-83].</p>
+<aside class="study-callout" data-kind="comparison"><strong>Active versus passive image authentication</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Property</th><th>Active authentication</th><th>Passive-blind authentication</th></tr></thead><tbody><tr><td>Idea</td><td>A known code (signature or watermark) is embedded in or attached to the image before it travels</td><td>Looks for traces in the image pixels with no embedded code</td></tr><tr><td>Examples</td><td>Digital watermarking, digital signature</td><td>Image processing operation detection, device-based detection, format-based detection</td></tr><tr><td>Weakness</td><td>Hard to apply at scale or build into every camera</td><td>Not stated on the slides</td></tr></tbody></table></aside>
+<p>The categories are from slide 84 [src: 04-os-and-multimedia-forensics, slide 84].</p>
+<h4 id="digital-watermarking"><a aria-hidden="true" tabindex="-1" href="#digital-watermarking"><span class="icon icon-link"></span></a>Digital watermarking</h4>
+<p>Watermarking hides a message in a signal such as an image, audio or video, typically to protect copyright. A visible watermark identifies ownership. If someone modifies a watermarked image, the watermark is disrupted, which reveals forgery [src: 04-os-and-multimedia-forensics, slide 85].</p>
+<h4 id="digital-signatures"><a aria-hidden="true" tabindex="-1" href="#digital-signatures"><span class="icon icon-link"></span></a>Digital signatures</h4>
+<p>A digital signature verifies authenticity and integrity and is usually built on public-key cryptography such as RSA or ElGamal [src: 04-os-and-multimedia-forensics, slide 86]. The process:</p>
+<pre class="astro-code github-dark-default" style="background-color:#0d1117;color:#e6edf3; overflow-x: auto;" tabindex="0" data-language="text"><code><span class="line"><span>Creator:   image -> hash (MD5 or SHA-1) -> sign hash with PRIVATE key -> signature</span></span>
+<span class="line"><span>Recipient: decrypt signature with PUBLIC key -> compare with hash of received image</span></span>
+<span class="line"><span>           match = authentic and unchanged</span></span></code></pre>
+<aside class="study-callout" data-kind="tip"><strong>Explanation (not from the slides)</strong><p>This is the same hash-then-sign idea used elsewhere in security. A mismatch tells you the image changed, but a match alone does not say who the creator really is unless the public key is trusted.</p></aside>
+<h3 id="steganography-and-steganalysis"><a aria-hidden="true" tabindex="-1" href="#steganography-and-steganalysis"><span class="icon icon-link"></span></a>Steganography and steganalysis</h3>
+<aside class="study-callout" data-kind="definition"><strong>Steganography</strong><p>A form of data hiding in which a secret message is hidden within another file. The file hosting the secret is the carrier medium, and the file in which the data was hidden is the steganographic medium. Both parties must use the same stega application [src: 04-os-and-multimedia-forensics, slide 87].</p></aside>
+<aside class="study-callout" data-kind="definition"><strong>Steganalysis</strong><p>The practice of detecting messages hidden using steganography, including understanding how an adversary can defeat steganographic systems [src: 04-os-and-multimedia-forensics, slide 87].</p></aside>
+<p>Clues that steganography may be in use [src: 04-os-and-multimedia-forensics, slide 88]:</p>
+<ul>
+<li>technical sophistication of the computer’s owner;</li>
+<li>software clues and program files that show familiarity with data hiding;</li>
+<li>multimedia files present;</li>
+<li>the type of crime being investigated.</li>
+</ul>
+<h4 id="insertion-and-substitution"><a aria-hidden="true" tabindex="-1" href="#insertion-and-substitution"><span class="icon icon-link"></span></a>Insertion and substitution</h4>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Method</th><th>How it works</th><th>Notes</th></tr></thead><tbody><tr><td>Insertion</td><td>Places data from the secret file into the host file</td><td>Hidden data does not show in the associated viewer; analyse the data structure carefully. Example: HTML in a web page [src: 04-os-and-multimedia-forensics, slide 89]</td></tr><tr><td>Substitution</td><td>Replaces bits of the host file with bits of the secret data</td><td>Usually changes the last two least significant bits; hard to detect; mostly used with images, with audio and video options [src: 04-os-and-multimedia-forensics, slide 90]</td></tr></tbody></table>
+<p>For an 8-bit pixel such as 11101100, the leftmost bit is the most significant bit (MSB) and the rightmost is the least significant bit (LSB). Changing only the last two LSBs may not be noticeable [src: 04-os-and-multimedia-forensics, slide 91].</p>
+<aside class="study-callout" data-kind="worked"><strong>Worked example: LSB substitution (own numbers)</strong><p><strong>Question.</strong> The pixel 11101100 has its last two bits replaced with the secret bits 01. What is the new value, and how large is the change?</p><p><strong>Answer.</strong> <em>Explanation (not from the slides).</em> The first six bits stay 111011, so the new pixel is 11101101. The decimal value moves from 236 to 237, a change of 1 out of 255, which is why the edit is hard to see.</p><p><strong>Marking points.</strong> Keep the six high bits, replace the two low bits, and note that the visual change is tiny.</p></aside>
+<p>Steganalysis tools detect, decode and record hidden data, even in renamed files, and can identify the true format from the header. Methods include comparing the suspect file with good or bad image versions, mathematical checks of size and palette colour, and comparing hash values. Even so, hidden data usually cannot be detected when the technique is applied correctly [src: 04-os-and-multimedia-forensics, slide 92].</p>
+<h3 id="video-forensics"><a aria-hidden="true" tabindex="-1" href="#video-forensics"><span class="icon icon-link"></span></a>Video forensics</h3>
+<p>Video forensics uses computers to process video content and apply the results to investigation. Surveillance camcorders are ubiquitous, so there is a huge volume of data that is hard to search manually. Mining evidence from videos recorded by many different camcorders is a major challenge and needs both video-processing skill and forensic knowledge. Software for automatic detection, tracking and recognition of objects is needed [src: 04-os-and-multimedia-forensics, slide 93].</p>
+<h3 id="audio-forensics"><a aria-hidden="true" tabindex="-1" href="#audio-forensics"><span class="icon icon-link"></span></a>Audio forensics</h3>
+<p>Audio forensics is the acquisition, analysis and evaluation of audio recordings that may be presented as admissible evidence [src: 04-os-and-multimedia-forensics, slide 94]. Its principal concerns are:</p>
+<ol>
+<li>establishing authenticity;</li>
+<li>enhancing recordings to improve speech intelligibility and the audibility of faint sounds;</li>
+<li>interpreting and documenting sonic evidence (identifying talkers, transcribing dialogue, reconstructing scenes and timelines).</li>
+</ol>
+<p>Popular tools are Audacity, iZotope RX, Adobe Audition and Pro Tools [src: 04-os-and-multimedia-forensics, slide 94]. For admissibility, techniques must have been shown to be unbiased, have known reliability statistics, be non-destructive and be widely accepted [src: 04-os-and-multimedia-forensics, slide 94].</p>
+<aside class="study-callout" data-kind="exam"><strong>Exam focus</strong><p>Inferred priority: Medium. The lecture’s speech-enhancement example is easy to use as a short-answer case. A court may worry that removing noise could change the meaning of a statement, for example from “I didn’t do it” to “I did too do it”, so the enhancement must be shown not to alter interpretation [src: 04-os-and-multimedia-forensics, slide 95].</p></aside>
+<h3 id="quick-revision-2"><a aria-hidden="true" tabindex="-1" href="#quick-revision-2"><span class="icon icon-link"></span></a>Quick revision</h3>
+<aside class="study-callout" data-kind="recall"><strong>Multimedia forensics in six points</strong><ol>
+<li>Aims: history of content, source device, integrity, information retrieval.</li>
+<li>Two branches: manipulation detection and identification.</li>
+<li>Active authentication = watermark or digital signature; passive-blind = pixel-based detection.</li>
+<li>Steganography hides data in a carrier; steganalysis detects it.</li>
+<li>Insertion adds data to a host file; substitution replaces bits, usually the two LSBs.</li>
+<li>Enhanced audio must be shown not to change meaning in court.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter-2"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter-2"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>04-os-and-multimedia-forensics: slides 79-96. The lecture slide 96 summary stresses understanding how operating systems store files and authenticating images, video and audio used as supporting evidence [src: 04-os-and-multimedia-forensics, slide 96].</li>
+</ul> </article> <nav class="study-bundle-pager" aria-label="Chapter navigation" data-pagefind-ignore> <a class="study-pager-link study-pager-previous" href="/study/computer-forensics/chapters/03-data-acquisition/"> <span>Previous chapter</span> <strong>← Chapter 3: Data acquisition</strong> </a> <a class="study-pager-link study-pager-next" href="/study/computer-forensics/chapters/05-network-forensics/"> <span>Next chapter</span> <strong>Chapter 5: Network forensics →</strong> </a> </nav>  </div> </div> <aside class="study-rail study-rail-right"> <nav class="study-page-toc" aria-label="On this page" data-study-toc-panel><h2>On this page</h2><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#windows-forensics-memory-file-systems-registry-and-artifacts" data-toc-link="windows-forensics-memory-file-systems-registry-and-artifacts">Windows forensics: memory, file systems, registry and artifacts</a></li><li class="study-toc-subheading"><a href="#where-windows-evidence-lives" data-toc-link="where-windows-evidence-lives">Where Windows evidence lives</a></li><li class="study-toc-subheading"><a href="#volatile-data-and-memory-acquisition" data-toc-link="volatile-data-and-memory-acquisition">Volatile data and memory acquisition</a></li><li class="study-toc-subheading"><a href="#memory-analysis-with-the-volatility-framework" data-toc-link="memory-analysis-with-the-volatility-framework">Memory analysis with the Volatility Framework</a></li><li class="study-toc-subheading"><a href="#basic-file-system-concepts" data-toc-link="basic-file-system-concepts">Basic file-system concepts</a></li><li class="study-toc-subheading"><a href="#fat-file-systems" data-toc-link="fat-file-systems">FAT file systems</a></li><li class="study-toc-subheading"><a href="#ntfs-and-the-master-file-table" data-toc-link="ntfs-and-the-master-file-table">NTFS and the Master File Table</a></li><li class="study-toc-subheading"><a href="#the-windows-registry" data-toc-link="the-windows-registry">The Windows registry</a></li><li class="study-toc-subheading"><a href="#analysis-preparation-carving-and-mac-times" data-toc-link="analysis-preparation-carving-and-mac-times">Analysis preparation, carving and MAC times</a></li><li class="study-toc-subheading"><a href="#recycle-bin-forensics" data-toc-link="recycle-bin-forensics">Recycle Bin forensics</a></li><li class="study-toc-subheading"><a href="#event-logs" data-toc-link="event-logs">Event logs</a></li><li class="study-toc-subheading"><a href="#quick-revision" data-toc-link="quick-revision">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter" data-toc-link="sources-for-this-chapter">Sources for this chapter</a></li><li><a href="#linux-forensics-file-system-inodes-and-tools" data-toc-link="linux-forensics-file-system-inodes-and-tools">Linux forensics: file system, inodes and tools</a></li><li class="study-toc-subheading"><a href="#why-linux-matters-to-an-investigator" data-toc-link="why-linux-matters-to-an-investigator">Why Linux matters to an investigator</a></li><li class="study-toc-subheading"><a href="#important-files-and-directories" data-toc-link="important-files-and-directories">Important files and directories</a></li><li class="study-toc-subheading"><a href="#ext4-and-file-system-structure" data-toc-link="ext4-and-file-system-structure">Ext4 and file-system structure</a></li><li class="study-toc-subheading"><a href="#inodes" data-toc-link="inodes">Inodes</a></li><li class="study-toc-subheading"><a href="#linux-forensic-utilities" data-toc-link="linux-forensic-utilities">Linux forensic utilities</a></li><li class="study-toc-subheading"><a href="#quick-revision-1" data-toc-link="quick-revision-1">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-1" data-toc-link="sources-for-this-chapter-1">Sources for this chapter</a></li><li><a href="#multimedia-forensics-images-steganography-audio-and-video" data-toc-link="multimedia-forensics-images-steganography-audio-and-video">Multimedia forensics: images, steganography, audio and video</a></li><li class="study-toc-subheading"><a href="#scope-of-multimedia-forensics" data-toc-link="scope-of-multimedia-forensics">Scope of multimedia forensics</a></li><li class="study-toc-subheading"><a href="#image-forgery" data-toc-link="image-forgery">Image forgery</a></li><li class="study-toc-subheading"><a href="#steganography-and-steganalysis" data-toc-link="steganography-and-steganalysis">Steganography and steganalysis</a></li><li class="study-toc-subheading"><a href="#video-forensics" data-toc-link="video-forensics">Video forensics</a></li><li class="study-toc-subheading"><a href="#audio-forensics" data-toc-link="audio-forensics">Audio forensics</a></li><li class="study-toc-subheading"><a href="#quick-revision-2" data-toc-link="quick-revision-2">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-2" data-toc-link="sources-for-this-chapter-2">Sources for this chapter</a></li></ul></nav> </aside> </div> </div> <dialog id="study-subject-nav" class="study-nav-dialog" data-study-nav-dialog aria-labelledby="study-nav-dialog-title"> <div class="study-nav-dialog-head"> <div> <span class="study-nav-dialog-kicker">Subject workspace</span> <strong id="study-nav-dialog-title">Computer Forensics</strong> </div> <button type="button" class="study-nav-dialog-close" data-study-nav-close aria-label="Close subject navigation"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path> </svg> </button> </div> <div class="study-nav-dialog-body"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/computer-forensics/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Digital forensics foundations, law and landscape</span> </a> </li><li> <a href="/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> </a> </li><li> <a href="/study/computer-forensics/chapters/03-data-acquisition/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Data acquisition</span> </a> </li><li> <a class="is-active" href="/study/computer-forensics/chapters/04-os-and-multimedia-forensics/" aria-current="page"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: OS and Multimedia Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/05-network-forensics/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Network forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/06-email-social-media-forensics/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Email &amp; Social Media Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/07-various-internet-forensics/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Various Internet Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/08-report-writing-expert-witness/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Report Writing &amp; Expert Witness</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/lab-01-web-investigation-sql-injection-and-reverse-shell/"> <span class="study-nav-number"> 01 </span> <span>Labs 1–2: Web investigation: SQL injection and reverse shell</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-03-malware-and-disk-evidence-fake-sysinternals/"> <span class="study-nav-number"> 03 </span> <span>Lab 3: Malware and disk evidence: fake SysInternals</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-04-psexec-and-smb-lateral-movement/"> <span class="study-nav-number"> 04 </span> <span>Lab 4: PsExec and SMB lateral movement</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-05-memory-forensics-with-volatility-2/"> <span class="study-nav-number"> 05 </span> <span>Lab 5: Memory forensics with Volatility 2</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-06-endpoint-and-disk-forensics-hireme/"> <span class="study-nav-number"> 06 </span> <span>Lab 6: Endpoint and disk forensics: HireMe</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-07-macos-forensics-and-steganography/"> <span class="study-nav-number"> 07 </span> <span>Lab 7: macOS forensics and steganography</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">2</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/extra-first-responder-assignment/"> <span class="study-nav-number"> 01 </span> <span>First responder assignment: digital evidence investigation</span> </a> </li><li> <a href="/study/computer-forensics/chapters/extra-exam-hints-and-answer-outlines/"> <span class="study-nav-number"> 02 </span> <span>Exam hints and answer outlines</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a href="/study/computer-forensics/exam-analysis/"> <span>Exam analysis</span> </a> </li><li> <a href="/study/computer-forensics/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/computer-forensics/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/computer-forensics/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/computer-forensics/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="computer-forensics" data-quiz-total="237" data-card-total="195" data-quiz-answers="{&#34;s1-q-001&#34;:0,&#34;s1-q-002&#34;:1,&#34;s1-q-003&#34;:2,&#34;s1-q-004&#34;:1,&#34;s1-q-005&#34;:1,&#34;s1-q-006&#34;:1,&#34;s1-q-007&#34;:0,&#34;s1-q-008&#34;:1,&#34;s1-q-009&#34;:1,&#34;s1-q-010&#34;:2,&#34;s1-q-011&#34;:2,&#34;s1-q-012&#34;:1,&#34;s1-q-013&#34;:1,&#34;s1-q-014&#34;:2,&#34;s1-q-015&#34;:1,&#34;s1-q-016&#34;:1,&#34;s1-q-017&#34;:1,&#34;s1-q-018&#34;:1,&#34;s1-q-019&#34;:2,&#34;s1-q-020&#34;:1,&#34;s1-q-021&#34;:2,&#34;s1-q-022&#34;:1,&#34;s1-q-023&#34;:1,&#34;s1-q-024&#34;:1,&#34;s1-q-025&#34;:1,&#34;s1-q-026&#34;:1,&#34;s1-q-027&#34;:2,&#34;s1-q-028&#34;:1,&#34;s1-q-029&#34;:1,&#34;s1-q-030&#34;:3,&#34;s1-q-031&#34;:1,&#34;s1-q-032&#34;:1,&#34;s2-q-001&#34;:1,&#34;s2-q-002&#34;:0,&#34;s2-q-003&#34;:0,&#34;s2-q-004&#34;:0,&#34;s2-q-005&#34;:0,&#34;s2-q-006&#34;:1,&#34;s2-q-007&#34;:2,&#34;s2-q-008&#34;:0,&#34;s2-q-009&#34;:0,&#34;s2-q-010&#34;:3,&#34;s2-q-011&#34;:3,&#34;s2-q-012&#34;:2,&#34;s2-q-013&#34;:0,&#34;s2-q-014&#34;:0,&#34;s2-q-015&#34;:1,&#34;s2-q-016&#34;:2,&#34;s2-q-017&#34;:2,&#34;s2-q-018&#34;:3,&#34;s2-q-019&#34;:2,&#34;s2-q-020&#34;:2,&#34;s2-q-021&#34;:0,&#34;s2-q-022&#34;:1,&#34;s2-q-023&#34;:0,&#34;s2-q-024&#34;:1,&#34;s2-q-025&#34;:0,&#34;s2-q-026&#34;:0,&#34;s2-q-027&#34;:3,&#34;s2-q-028&#34;:1,&#34;s2-q-029&#34;:3,&#34;s2-q-030&#34;:2,&#34;s2-q-031&#34;:3,&#34;s2-q-032&#34;:0,&#34;s2-q-033&#34;:3,&#34;s2-q-034&#34;:0,&#34;s2-q-035&#34;:0,&#34;s2-q-036&#34;:1,&#34;s2-q-037&#34;:1,&#34;s2-q-038&#34;:3,&#34;s2-q-039&#34;:0,&#34;s2-q-040&#34;:2,&#34;s2-q-041&#34;:0,&#34;s2-q-042&#34;:1,&#34;s2-q-043&#34;:3,&#34;s2-q-044&#34;:3,&#34;s2-q-045&#34;:1,&#34;s2-q-046&#34;:2,&#34;s2-q-047&#34;:2,&#34;s2-q-048&#34;:3,&#34;s2-q-049&#34;:0,&#34;s2-q-050&#34;:3,&#34;s2-q-051&#34;:1,&#34;s2-q-052&#34;:3,&#34;s2-q-053&#34;:2,&#34;s2-q-054&#34;:1,&#34;s2-q-055&#34;:0,&#34;s2-q-056&#34;:0,&#34;s2-q-057&#34;:1,&#34;s2-q-058&#34;:2,&#34;s2-q-059&#34;:0,&#34;s2-q-060&#34;:2,&#34;s2-q-061&#34;:3,&#34;s2-q-062&#34;:1,&#34;s2-q-063&#34;:0,&#34;s2-q-064&#34;:2,&#34;s2-q-065&#34;:3,&#34;s2-q-066&#34;:2,&#34;s2-q-067&#34;:1,&#34;s2-q-068&#34;:1,&#34;s2-q-069&#34;:1,&#34;s2-q-070&#34;:1,&#34;s2-q-071&#34;:1,&#34;s2-q-072&#34;:2,&#34;s2-q-073&#34;:1,&#34;s2-q-074&#34;:1,&#34;s2-q-075&#34;:2,&#34;s2-q-076&#34;:0,&#34;s2-q-077&#34;:2,&#34;s2-q-078&#34;:2,&#34;s2-q-079&#34;:3,&#34;s2-q-080&#34;:2,&#34;s2-q-081&#34;:1,&#34;s2-q-082&#34;:0,&#34;s2-q-083&#34;:0,&#34;s2-q-084&#34;:1,&#34;s2-q-085&#34;:3,&#34;s2-q-086&#34;:1,&#34;s2-q-087&#34;:2,&#34;s2-q-088&#34;:3,&#34;s3-q-001&#34;:1,&#34;s3-q-002&#34;:2,&#34;s3-q-003&#34;:3,&#34;s3-q-004&#34;:0,&#34;s3-q-005&#34;:1,&#34;s3-q-006&#34;:2,&#34;s3-q-007&#34;:3,&#34;s3-q-008&#34;:0,&#34;s3-q-009&#34;:1,&#34;s3-q-010&#34;:2,&#34;s3-q-011&#34;:3,&#34;s3-q-012&#34;:0,&#34;s3-q-013&#34;:1,&#34;s3-q-014&#34;:2,&#34;s3-q-015&#34;:3,&#34;s3-q-016&#34;:0,&#34;s3-q-017&#34;:1,&#34;s3-q-018&#34;:2,&#34;s3-q-019&#34;:3,&#34;s3-q-020&#34;:0,&#34;s3-q-021&#34;:1,&#34;s3-q-022&#34;:2,&#34;s3-q-023&#34;:3,&#34;s3-q-024&#34;:0,&#34;s3-q-025&#34;:1,&#34;s3-q-026&#34;:2,&#34;s3-q-027&#34;:3,&#34;s3-q-028&#34;:0,&#34;s3-q-029&#34;:1,&#34;s3-q-030&#34;:2,&#34;s3-q-031&#34;:3,&#34;s3-q-032&#34;:0,&#34;s3-q-033&#34;:1,&#34;s3-q-034&#34;:2,&#34;s3-q-035&#34;:3,&#34;s3-q-036&#34;:0,&#34;s3-q-037&#34;:1,&#34;s3-q-038&#34;:2,&#34;s3-q-039&#34;:3,&#34;s3-q-040&#34;:0,&#34;s3-q-041&#34;:1,&#34;s3-q-042&#34;:2,&#34;pp-sem1-2324-q01&#34;:1,&#34;pp-sem1-2324-q02&#34;:1,&#34;pp-sem1-2324-q04&#34;:3,&#34;pp-sem1-2324-q05&#34;:2,&#34;pp-sem1-2324-q06&#34;:3,&#34;pp-sem1-2324-q07&#34;:1,&#34;pp-sem1-2324-q08&#34;:2,&#34;pp-sem1-2324-q09&#34;:3,&#34;pp-sem1-2324-q10&#34;:2,&#34;pp-sem1-2324-q11&#34;:0,&#34;pp-sem1-2324-q13&#34;:3,&#34;pp-sem1-2324-q14&#34;:0,&#34;pp-sem1-2324-q15&#34;:3,&#34;pp-sem1-2324-q16&#34;:1,&#34;pp-sem1-2324-q17&#34;:0,&#34;pp-sem1-2324-q18&#34;:2,&#34;pp-sem1-2324-q19&#34;:1,&#34;pp-sem1-2324-q20&#34;:2,&#34;pp-sem1-2425-q01&#34;:0,&#34;pp-sem1-2425-q02&#34;:0,&#34;pp-sem1-2425-q03&#34;:1,&#34;pp-sem1-2425-q04&#34;:2,&#34;pp-sem1-2425-q05&#34;:3,&#34;pp-sem1-2425-q06&#34;:3,&#34;pp-sem1-2425-q07&#34;:0,&#34;pp-sem1-2425-q08&#34;:1,&#34;pp-sem1-2425-q09&#34;:1,&#34;pp-sem1-2425-q10&#34;:2,&#34;pp-sem1-2425-q11&#34;:0,&#34;pp-sem1-2425-q12&#34;:1,&#34;pp-sem1-2425-q13&#34;:1,&#34;pp-sem1-2425-q15&#34;:3,&#34;pp-sem2-2324-q01&#34;:1,&#34;pp-sem2-2324-q02&#34;:2,&#34;pp-sem2-2324-q03&#34;:1,&#34;pp-sem2-2324-q04&#34;:2,&#34;pp-sem2-2324-q05&#34;:0,&#34;pp-sem2-2324-q06&#34;:3,&#34;pp-sem2-2324-q07&#34;:2,&#34;pp-sem2-2324-q08&#34;:2,&#34;pp-sem2-2324-q09&#34;:2,&#34;pp-sem2-2324-q10&#34;:0,&#34;pp-sem2-2324-q11&#34;:1,&#34;pp-sem2-2324-q14&#34;:2,&#34;pp-sem2-2324-q15&#34;:0,&#34;pp-sem1-2526-q01&#34;:0,&#34;pp-sem1-2526-q02&#34;:1,&#34;pp-sem1-2526-q03&#34;:1,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:2,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:0,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:2,&#34;pp-sem1-2526-q13&#34;:0,&#34;pp-sem1-2526-q14&#34;:1,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2526-q01&#34;:1,&#34;pp-sem2-2526-q02&#34;:1,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:1,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:1,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:1,&#34;pp-sem2-2526-q09&#34;:1,&#34;pp-sem2-2526-q10&#34;:1,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:1,&#34;pp-sem2-2526-q13&#34;:1,&#34;pp-sem2-2526-q14&#34;:1,&#34;pp-sem2-2526-q15&#34;:1}" data-card-ids="[&#34;s1-fc-001&#34;,&#34;s1-fc-002&#34;,&#34;s1-fc-003&#34;,&#34;s1-fc-004&#34;,&#34;s1-fc-005&#34;,&#34;s1-fc-006&#34;,&#34;s1-fc-007&#34;,&#34;s1-fc-008&#34;,&#34;s1-fc-009&#34;,&#34;s1-fc-010&#34;,&#34;s1-fc-011&#34;,&#34;s1-fc-012&#34;,&#34;s1-fc-013&#34;,&#34;s1-fc-014&#34;,&#34;s1-fc-015&#34;,&#34;s1-fc-016&#34;,&#34;s1-fc-017&#34;,&#34;s1-fc-018&#34;,&#34;s1-fc-019&#34;,&#34;s1-fc-020&#34;,&#34;s1-fc-021&#34;,&#34;s1-fc-022&#34;,&#34;s1-fc-023&#34;,&#34;s1-fc-024&#34;,&#34;s1-fc-025&#34;,&#34;s1-fc-026&#34;,&#34;s1-fc-027&#34;,&#34;s1-fc-028&#34;,&#34;s1-fc-029&#34;,&#34;s1-fc-030&#34;,&#34;s1-fc-031&#34;,&#34;s1-fc-032&#34;,&#34;s1-fc-033&#34;,&#34;s1-fc-034&#34;,&#34;s1-fc-035&#34;,&#34;s1-fc-036&#34;,&#34;s2-fc-001&#34;,&#34;s2-fc-002&#34;,&#34;s2-fc-003&#34;,&#34;s2-fc-004&#34;,&#34;s2-fc-005&#34;,&#34;s2-fc-006&#34;,&#34;s2-fc-007&#34;,&#34;s2-fc-008&#34;,&#34;s2-fc-009&#34;,&#34;s2-fc-010&#34;,&#34;s2-fc-011&#34;,&#34;s2-fc-012&#34;,&#34;s2-fc-013&#34;,&#34;s2-fc-014&#34;,&#34;s2-fc-015&#34;,&#34;s2-fc-016&#34;,&#34;s2-fc-017&#34;,&#34;s2-fc-018&#34;,&#34;s2-fc-019&#34;,&#34;s2-fc-020&#34;,&#34;s2-fc-021&#34;,&#34;s2-fc-022&#34;,&#34;s2-fc-023&#34;,&#34;s2-fc-024&#34;,&#34;s2-fc-025&#34;,&#34;s2-fc-026&#34;,&#34;s2-fc-027&#34;,&#34;s2-fc-028&#34;,&#34;s2-fc-029&#34;,&#34;s2-fc-030&#34;,&#34;s2-fc-031&#34;,&#34;s2-fc-032&#34;,&#34;s2-fc-033&#34;,&#34;s2-fc-034&#34;,&#34;s2-fc-035&#34;,&#34;s2-fc-036&#34;,&#34;s2-fc-037&#34;,&#34;s2-fc-038&#34;,&#34;s2-fc-039&#34;,&#34;s2-fc-040&#34;,&#34;s2-fc-041&#34;,&#34;s2-fc-042&#34;,&#34;s2-fc-043&#34;,&#34;s2-fc-044&#34;,&#34;s2-fc-045&#34;,&#34;s2-fc-046&#34;,&#34;s2-fc-047&#34;,&#34;s2-fc-048&#34;,&#34;s2-fc-049&#34;,&#34;s2-fc-050&#34;,&#34;s2-fc-051&#34;,&#34;s2-fc-052&#34;,&#34;s2-fc-053&#34;,&#34;s2-fc-054&#34;,&#34;s2-fc-055&#34;,&#34;s2-fc-056&#34;,&#34;s2-fc-057&#34;,&#34;s2-fc-058&#34;,&#34;s2-fc-059&#34;,&#34;s2-fc-060&#34;,&#34;s2-fc-061&#34;,&#34;s2-fc-062&#34;,&#34;s2-fc-063&#34;,&#34;s2-fc-064&#34;,&#34;s2-fc-065&#34;,&#34;s2-fc-066&#34;,&#34;s2-fc-067&#34;,&#34;s2-fc-068&#34;,&#34;s2-fc-069&#34;,&#34;s2-fc-070&#34;,&#34;s2-fc-071&#34;,&#34;s2-fc-072&#34;,&#34;s2-fc-073&#34;,&#34;s2-fc-074&#34;,&#34;s2-fc-075&#34;,&#34;s2-fc-076&#34;,&#34;s2-fc-077&#34;,&#34;s2-fc-078&#34;,&#34;s2-fc-079&#34;,&#34;s2-fc-080&#34;,&#34;s2-fc-081&#34;,&#34;s2-fc-082&#34;,&#34;s2-fc-083&#34;,&#34;s2-fc-084&#34;,&#34;s2-fc-085&#34;,&#34;s2-fc-086&#34;,&#34;s2-fc-087&#34;,&#34;s2-fc-088&#34;,&#34;s2-fc-089&#34;,&#34;s2-fc-090&#34;,&#34;s2-fc-091&#34;,&#34;s2-fc-092&#34;,&#34;s2-fc-093&#34;,&#34;s2-fc-094&#34;,&#34;s2-fc-095&#34;,&#34;s2-fc-096&#34;,&#34;s2-fc-097&#34;,&#34;s2-fc-098&#34;,&#34;s2-fc-099&#34;,&#34;s2-fc-100&#34;,&#34;s2-fc-101&#34;,&#34;s2-fc-102&#34;,&#34;s2-fc-103&#34;,&#34;s2-fc-104&#34;,&#34;s2-fc-105&#34;,&#34;s2-fc-106&#34;,&#34;s2-fc-107&#34;,&#34;s2-fc-108&#34;,&#34;s2-fc-109&#34;,&#34;s2-fc-110&#34;,&#34;s2-fc-111&#34;,&#34;s2-fc-112&#34;,&#34;s2-fc-113&#34;,&#34;s2-fc-114&#34;,&#34;s2-fc-115&#34;,&#34;s2-fc-116&#34;,&#34;s2-fc-117&#34;,&#34;s3-fc-001&#34;,&#34;s3-fc-002&#34;,&#34;s3-fc-003&#34;,&#34;s3-fc-004&#34;,&#34;s3-fc-005&#34;,&#34;s3-fc-006&#34;,&#34;s3-fc-007&#34;,&#34;s3-fc-008&#34;,&#34;s3-fc-009&#34;,&#34;s3-fc-010&#34;,&#34;s3-fc-011&#34;,&#34;s3-fc-012&#34;,&#34;s3-fc-013&#34;,&#34;s3-fc-014&#34;,&#34;s3-fc-015&#34;,&#34;s3-fc-016&#34;,&#34;s3-fc-017&#34;,&#34;s3-fc-018&#34;,&#34;s3-fc-019&#34;,&#34;s3-fc-020&#34;,&#34;s3-fc-021&#34;,&#34;s3-fc-022&#34;,&#34;s3-fc-023&#34;,&#34;s3-fc-024&#34;,&#34;s3-fc-025&#34;,&#34;s3-fc-026&#34;,&#34;s3-fc-027&#34;,&#34;s3-fc-028&#34;,&#34;s3-fc-029&#34;,&#34;s3-fc-030&#34;,&#34;s3-fc-031&#34;,&#34;s3-fc-032&#34;,&#34;s3-fc-033&#34;,&#34;s3-fc-034&#34;,&#34;s3-fc-035&#34;,&#34;s3-fc-036&#34;,&#34;s3-fc-037&#34;,&#34;s3-fc-038&#34;,&#34;s3-fc-039&#34;,&#34;s3-fc-040&#34;,&#34;s3-fc-041&#34;,&#34;s3-fc-042&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#windows-forensics-memory-file-systems-registry-and-artifacts" data-toc-link="windows-forensics-memory-file-systems-registry-and-artifacts">Windows forensics: memory, file systems, registry and artifacts</a></li><li class="study-toc-subheading"><a href="#where-windows-evidence-lives" data-toc-link="where-windows-evidence-lives">Where Windows evidence lives</a></li><li class="study-toc-subheading"><a href="#volatile-data-and-memory-acquisition" data-toc-link="volatile-data-and-memory-acquisition">Volatile data and memory acquisition</a></li><li class="study-toc-subheading"><a href="#memory-analysis-with-the-volatility-framework" data-toc-link="memory-analysis-with-the-volatility-framework">Memory analysis with the Volatility Framework</a></li><li class="study-toc-subheading"><a href="#basic-file-system-concepts" data-toc-link="basic-file-system-concepts">Basic file-system concepts</a></li><li class="study-toc-subheading"><a href="#fat-file-systems" data-toc-link="fat-file-systems">FAT file systems</a></li><li class="study-toc-subheading"><a href="#ntfs-and-the-master-file-table" data-toc-link="ntfs-and-the-master-file-table">NTFS and the Master File Table</a></li><li class="study-toc-subheading"><a href="#the-windows-registry" data-toc-link="the-windows-registry">The Windows registry</a></li><li class="study-toc-subheading"><a href="#analysis-preparation-carving-and-mac-times" data-toc-link="analysis-preparation-carving-and-mac-times">Analysis preparation, carving and MAC times</a></li><li class="study-toc-subheading"><a href="#recycle-bin-forensics" data-toc-link="recycle-bin-forensics">Recycle Bin forensics</a></li><li class="study-toc-subheading"><a href="#event-logs" data-toc-link="event-logs">Event logs</a></li><li class="study-toc-subheading"><a href="#quick-revision" data-toc-link="quick-revision">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter" data-toc-link="sources-for-this-chapter">Sources for this chapter</a></li><li><a href="#linux-forensics-file-system-inodes-and-tools" data-toc-link="linux-forensics-file-system-inodes-and-tools">Linux forensics: file system, inodes and tools</a></li><li class="study-toc-subheading"><a href="#why-linux-matters-to-an-investigator" data-toc-link="why-linux-matters-to-an-investigator">Why Linux matters to an investigator</a></li><li class="study-toc-subheading"><a href="#important-files-and-directories" data-toc-link="important-files-and-directories">Important files and directories</a></li><li class="study-toc-subheading"><a href="#ext4-and-file-system-structure" data-toc-link="ext4-and-file-system-structure">Ext4 and file-system structure</a></li><li class="study-toc-subheading"><a href="#inodes" data-toc-link="inodes">Inodes</a></li><li class="study-toc-subheading"><a href="#linux-forensic-utilities" data-toc-link="linux-forensic-utilities">Linux forensic utilities</a></li><li class="study-toc-subheading"><a href="#quick-revision-1" data-toc-link="quick-revision-1">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-1" data-toc-link="sources-for-this-chapter-1">Sources for this chapter</a></li><li><a href="#multimedia-forensics-images-steganography-audio-and-video" data-toc-link="multimedia-forensics-images-steganography-audio-and-video">Multimedia forensics: images, steganography, audio and video</a></li><li class="study-toc-subheading"><a href="#scope-of-multimedia-forensics" data-toc-link="scope-of-multimedia-forensics">Scope of multimedia forensics</a></li><li class="study-toc-subheading"><a href="#image-forgery" data-toc-link="image-forgery">Image forgery</a></li><li class="study-toc-subheading"><a href="#steganography-and-steganalysis" data-toc-link="steganography-and-steganalysis">Steganography and steganalysis</a></li><li class="study-toc-subheading"><a href="#video-forensics" data-toc-link="video-forensics">Video forensics</a></li><li class="study-toc-subheading"><a href="#audio-forensics" data-toc-link="audio-forensics">Audio forensics</a></li><li class="study-toc-subheading"><a href="#quick-revision-2" data-toc-link="quick-revision-2">Quick revision</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-2" data-toc-link="sources-for-this-chapter-2">Sources for this chapter</a></li></ul></nav></details> </div> </dialog> </div>  </main> <footer class="wrap footer"> <span>kyvrtseu</span> <a href="https://github.com/WhitePaper233/yukina" rel="noreferrer">Built on Yukina’s MIT-licensed foundation</a> </footer> <dialog id="site-search" aria-labelledby="search-title"> <div class="dialog-head"> <h2 id="search-title">Search hikki の blog</h2> <form method="dialog"><button type="submit">Close</button></form> </div> <label class="sr-only" for="site-query">Search writing and study materials</label> <input class="hub-filter-control" id="site-query" type="search" placeholder="Search writing and study materials"> <ul class="search-results"> <li data-result data-terms="{&#34;title&#34;:&#34;apoorvctf&#34;,&#34;description&#34;:&#34;the question is about aes-ecb plaintext recovery. it is a cryptographic attack that exploits the weaknesses of the ecb mode.&#34;,&#34;href&#34;:&#34;/2025/03/05/apoorvctf/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;aes-ecb&#34;]}">  <a href="/2025/03/05/ApoorvCTF/">ApoorvCTF</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;nowruz-1404&#34;,&#34;description&#34;:&#34;nowruz 1404 is an online jeopardy-style capture the flag competition organized by the flagmotori team. i played this ctf under re:un10n team and got 10th place. this writeup will cover the crypto challenges only.&#34;,&#34;href&#34;:&#34;/2025/05/01/nowruz-1404/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;predicting python urandom&#34;,&#34;rsa&#34;]}">  <a href="/2025/05/01/Nowruz-1404/">Nowruz-1404</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;cryptohack&#34;,&#34;href&#34;:&#34;/2024/12/23/cryptohack/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;cryptohack&#34;]}">  <a href="/2024/12/23/Cryptohack/">CryptoHack</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;pwn - rop (deadface ctf 2025)&#34;,&#34;description&#34;:&#34;i will make a slight change on how the article will be. instead of one ctf per article, i will make one challenge per article. this will ensure to ease my future writeup reference.&#34;,&#34;href&#34;:&#34;/2025/10/26/pwn1-deadface2025/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;rop&#34;,&#34;ret2libc&#34;]}">  <a href="/2025/10/26/pwn1-deadface2025/">PWN - ROP (Deadface CTF 2025)</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;wargamesmy 2024&#34;,&#34;description&#34;:&#34;writeup for the challenges that i solved in wargames.my 2024. this is my first time participating in wmgy and we solved some solvable challenges.&#34;,&#34;href&#34;:&#34;/2024/12/30/wargamesmy-2024/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;]}">  <a href="/2024/12/30/wargamesMY-2024/">WargamesMY 2024</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;rsa-notes&#34;,&#34;description&#34;:&#34;a practical reference for recognizing a weakness, choosing an attack, and checking the result.&#34;,&#34;href&#34;:&#34;/2026/10/24/rsa-notes/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;rsa&#34;,&#34;crypto&#34;]}">  <a href="/2026/10/24/rsa-notes/">rsa-notes</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;computer forensics&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5223 computer forensics, session 1 of 3. covers digital forensics foundations and law, the first responder sop, the investigation methodology, digital evidence, policies, ethics and tools, and data acquisition. built only from the lecture slides supplied for this session.&#34;,&#34;href&#34;:&#34;/study/computer-forensics/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/computer-forensics/">Computer Forensics</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;information security management&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb4122 information security management. covers laws and ethics, security policy, frameworks and models, seta programmes, contingency planning, incident response, bia, bcp and drp, plus a supplementary chapter on risk management and audit. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/information-security-management/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/information-security-management/">Information Security Management</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;malware analysis&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5213 malware analysis. covers malware types and lab setup, files and virtual memory, the pe format and rva, windows apis, packers, persistence, network communication, injection, hooking and rootkits, analysis workflow and classification, maldocs and scripting malware, plus the labs and six past papers answered interactively.&#34;,&#34;href&#34;:&#34;/study/malware-analysis/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/malware-analysis/">Malware Analysis</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;network security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb3123 network security. covers security concepts, web and transport-layer security (tls, ssh), e-mail and dns security, ipsec, network attacks, firewalls, ids and ips, network access control, wireless and mobile security, and cloud security. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/network-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/network-security/">Network Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;software security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5113 software security. covers security pillars and touchpoints, secure sdlc and owasp samm, input validation and sql injection, static analysis, buffer overflow, broken access control, exception handling and broken authentication. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/software-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/software-security/">Software Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;technology entrepreneurship&#34;,&#34;description&#34;:&#34;final-exam preparation for cgeb4123 technology entrepreneurship, based on byers, dorf and nelson's technology ventures and the lecturer's exam briefing. covers entrepreneurship and capital, opportunities and innovation, the business model canvas and value proposition canvas, the six forces, marketing and the chasm, licensing and sources of capital, with interactive mcqs and section b case practice.&#34;,&#34;href&#34;:&#34;/study/technology-entrepreneurship/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;entrepreneurship&#34;}">  <a href="/study/technology-entrepreneurship/">Technology Entrepreneurship</a> <small>Study bundle · unverified</small>  </li> </ul> <p id="search-empty" role="status" hidden>No matching results.</p> </dialog> <script type="module" src="/_astro/PrototypeLayout.astro_astro_type_script_index_0_lang.XxEhAqQu.js"></script> </body> </html>

@@ -1,0 +1,525 @@
+<!DOCTYPE html><html lang="en" data-theme="dark" style="--brand-accent:#e11d2e;--brand-accent-text-dark:#ff6975;--brand-accent-text-light:#a7192a"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta name="author" content="Syihab Dhiaulhaq"><link rel="canonical" href="https://syihabdhiaulhaq.my/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/"><meta property="og:type" content="website"><meta property="og:site_name" content="hikki の blog"><meta property="og:title" content="Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools · Computer Forensics · hikki の blog"><meta property="og:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><meta property="og:url" content="https://syihabdhiaulhaq.my/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools · Computer Forensics · hikki の blog"><meta name="twitter:description" content="Syihab Dhiaulhaq's personal study library, technical writing and notes."><title>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools · Computer Forensics · hikki の blog</title><script>
+      try {
+        const theme = localStorage.getItem("kyvrtseu-theme");
+        if (theme === "light" || theme === "dark")
+          document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script><!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;04b77205afac403c9715d5351078d1d9&quot;}"></script><link rel="stylesheet" href="/_astro/_page_.CdYHZ0vZ.css">
+<link rel="stylesheet" href="/_astro/about.D4SoKciI.css">
+<style>.study-library,.study-subject{width:min(100% - 2rem,74rem);margin:1.5rem auto 4rem}.study-subject-meta,.study-badges{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem}.study-subject-meta{justify-content:space-between;margin-bottom:1.25rem}.study-meta{color:var(--secondary);font-size:.85rem}.study-library .filter-bar{grid-template-columns:2fr 1fr}.study-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;padding:0;list-style:none}.study-cards article,.study-toc,.study-callout,.study-answer,.study-practice{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem}.study-cards h2{font-size:1.35rem;margin:0}.study-cards p{margin:.55rem 0}.study-reading{display:grid;grid-template-columns:minmax(12rem,16rem) minmax(0,1fr);gap:clamp(1rem,3vw,2.5rem);align-items:start}.study-toc{position:sticky;top:5rem}.study-toc nav{max-height:calc(100dvh - 10rem);overflow-y:auto;font-size:.85rem}.study-toc ul{list-style:none;padding:0}.study-toc li{margin:.45rem 0}.study-toc-subheading{padding-inline-start:.8rem;color:var(--secondary)}.study-prose{min-width:0;max-width:85ch}.study-prose :is(h2,h3,h4,[id]){scroll-margin-top:5rem}.study-prose h2{font-size:1.6rem;margin:1.8rem 0 .9rem}.study-section>h2{border-inline-start:2px solid var(--crimson);padding-inline-start:.7rem}.study-prose h3{font-size:1.2rem;margin:1.5rem 0 .65rem}.study-prose h4{font-size:1rem;font-weight:650}.study-prose :is(p,ul,ol,figure,pre,table,h4,details,aside){margin-block:.75rem}.study-prose ul{list-style:disc;padding-inline-start:1.5rem}.study-prose ol{list-style:decimal;padding-inline-start:1.5rem}.study-prose a,.study-subject-meta a{color:var(--accent-text);text-decoration:underline}.study-prose table{display:block;overflow-x:auto;border-collapse:collapse}.study-prose :is(th,td){border:1px solid var(--border);padding:.45rem .65rem;text-align:start;vertical-align:top}.study-prose th{background:var(--raised)}.study-prose pre{overflow-x:auto;background:var(--raised);padding:.8rem;white-space:pre}.study-prose img{max-width:100%;height:auto}.study-callout{border-inline-start:3px solid var(--crimson)}.study-callout[data-kind=definition],.study-callout[data-kind=recall]{border-inline-start-color:var(--secondary)}.study-callout>strong{color:var(--accent-text)}.study-subject summary{cursor:pointer;font-weight:650}.study-practice-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem}.study-practice button,.study-practice select{color:var(--text);background:var(--raised);border:1px solid var(--border);border-radius:8px;padding:.35rem .65rem}.study-practice button:disabled{opacity:.65}@media(max-width:720px){.study-reading,.study-library .filter-bar{grid-template-columns:minmax(0,1fr)}.study-toc{position:static}.study-toc nav{max-height:40vh}}@media print{body:has(.study-subject){background:#fff;color:#000}body:has(.study-subject) :is(.hub-navbar,.hub-banner,footer,.study-toc,.study-subject-meta,.skip,.study-practice-controls){display:none!important}.study-reading{display:block}.study-subject{width:100%;margin:0}.study-prose{max-width:none}.study-prose :is(a,.study-callout>strong){color:#000}.study-prose :is(details,aside,pre,th){background:#fff;color:#000}.study-prose pre{overflow:visible;font-size:8pt}.study-prose table{display:table;width:100%}.study-prose :is(h2,h3,h4,summary){-moz-column-break-after:avoid;break-after:avoid}body.study-print-cheat .study-section:not(.study-group-cheat-sheet){display:none}}.study-subject-meta button{border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:.35rem .65rem}@media print{.study-prose details::details-content{content-visibility:visible}}.study-print-heading{display:none}@media print{.study-print-heading{display:block}}
+</style>
+<link rel="stylesheet" href="/_astro/assignments.ZbixXRfw.css">
+<link rel="stylesheet" href="/_astro/_slug_.BRn8IODJ.css"><script type="module" src="/_astro/page.8D0meccd.js"></script></head> <body class="prototype-shell"> <a class="skip" href="#content">Skip to content</a> <header class="hub-navbar"> <div class="hub-navbar-inner"> <a class="hub-brand" href="/"> hikki の blog </a> <nav class="hub-desktop-nav" aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> <div class="hub-nav-tools"> <details class="hub-mobile-nav"> <summary aria-label="Navigation menu"> <span>Menu</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m6 9 6 6 6-6"></path> </svg> </summary> <nav aria-label="Primary navigation"> <a href="/"> Home </a><a href="/study-notes/" aria-current="page"> Study Notes </a><a href="/writing/"> Writing </a><a href="/about/"> About </a> </nav> </details> <button type="button" id="open-search" aria-label="Search site" title="Search site"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle> </svg></button> <button type="button" id="theme" aria-label="Light mode" aria-pressed="false" title="Toggle light mode"><svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path> </svg><svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path> </svg></button> </div> </div> </header> <main id="content" class="wrap hub-full-width">  <div class="study-bundle" data-study-slug="computer-forensics" data-study-bundle="computer-forensics"> <div class="study-workspace"> <header class="study-subject-header"> <div class="study-header-top"> <nav class="study-breadcrumb" aria-label="Breadcrumb"> <ol> <li><a href="/study-notes/">Study Notes</a></li> <li aria-hidden="true">/</li> <li> <a href="/study/computer-forensics/">Computer Forensics</a> </li> <li aria-hidden="true">/</li> <li aria-current="page">Chapter 02</li> </ol> </nav> <button type="button" class="study-nav-toggle" data-study-nav-open aria-controls="study-subject-nav" aria-expanded="false"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M4 6h16"></path><path d="M4 12h16"></path><path d="M4 18h16"></path> </svg>
+Contents
+</button> </div> <div class="study-header-copy"> <h1>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</h1> <p class="study-header-description">Raid preparation, scene conduct, documentation checklists, pre-analysis, labelling and transport. Roles, lab, case acceptance, legal authority, terminology, the five-phase methodology and reporting. Evidence types, digital data types, handling principles, rules of evidence, first responder mistakes, mobile devices and examiner reports. Policy features, acceptable use, incident response, forensic unit policies, ISFCE/HTCIA/IACIS ethics and a tool catalogue.</p> </div> <div class="study-header-meta">  <span class="study-meta">CCSB5223</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Session 1 of 3: six lecture sources (slides 01 to 03)</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">Cybersecurity</span> <span class="study-meta" aria-hidden="true">·</span>  <span class="study-meta">
+Updated <time datetime="2026-12-05">2026-12-05</time> </span> </div> </header> <aside class="study-verification" data-status="unverified" aria-label="Verification status"> <strong>Unverified content</strong> <p>Generated from lecture slides only, with no past papers in this session. Not reviewed by a human. Check against your own slides and the flagged contradictions before revising.</p> </aside> <div class="study-workspace-grid"> <aside class="study-rail study-rail-left"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/computer-forensics/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Digital forensics foundations, law and landscape</span> </a> </li><li> <a class="is-active" href="/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/" aria-current="page"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> </a> </li><li> <a href="/study/computer-forensics/chapters/03-data-acquisition/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Data acquisition</span> </a> </li><li> <a href="/study/computer-forensics/chapters/04-os-and-multimedia-forensics/"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: OS and Multimedia Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/05-network-forensics/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Network forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/06-email-social-media-forensics/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Email &amp; Social Media Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/07-various-internet-forensics/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Various Internet Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/08-report-writing-expert-witness/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Report Writing &amp; Expert Witness</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/lab-01-web-investigation-sql-injection-and-reverse-shell/"> <span class="study-nav-number"> 01 </span> <span>Labs 1–2: Web investigation: SQL injection and reverse shell</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-03-malware-and-disk-evidence-fake-sysinternals/"> <span class="study-nav-number"> 03 </span> <span>Lab 3: Malware and disk evidence: fake SysInternals</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-04-psexec-and-smb-lateral-movement/"> <span class="study-nav-number"> 04 </span> <span>Lab 4: PsExec and SMB lateral movement</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-05-memory-forensics-with-volatility-2/"> <span class="study-nav-number"> 05 </span> <span>Lab 5: Memory forensics with Volatility 2</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-06-endpoint-and-disk-forensics-hireme/"> <span class="study-nav-number"> 06 </span> <span>Lab 6: Endpoint and disk forensics: HireMe</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-07-macos-forensics-and-steganography/"> <span class="study-nav-number"> 07 </span> <span>Lab 7: macOS forensics and steganography</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">2</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/extra-first-responder-assignment/"> <span class="study-nav-number"> 01 </span> <span>First responder assignment: digital evidence investigation</span> </a> </li><li> <a href="/study/computer-forensics/chapters/extra-exam-hints-and-answer-outlines/"> <span class="study-nav-number"> 02 </span> <span>Exam hints and answer outlines</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a href="/study/computer-forensics/exam-analysis/"> <span>Exam analysis</span> </a> </li><li> <a href="/study/computer-forensics/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/computer-forensics/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/computer-forensics/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/computer-forensics/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="computer-forensics" data-quiz-total="237" data-card-total="195" data-quiz-answers="{&#34;s1-q-001&#34;:0,&#34;s1-q-002&#34;:1,&#34;s1-q-003&#34;:2,&#34;s1-q-004&#34;:1,&#34;s1-q-005&#34;:1,&#34;s1-q-006&#34;:1,&#34;s1-q-007&#34;:0,&#34;s1-q-008&#34;:1,&#34;s1-q-009&#34;:1,&#34;s1-q-010&#34;:2,&#34;s1-q-011&#34;:2,&#34;s1-q-012&#34;:1,&#34;s1-q-013&#34;:1,&#34;s1-q-014&#34;:2,&#34;s1-q-015&#34;:1,&#34;s1-q-016&#34;:1,&#34;s1-q-017&#34;:1,&#34;s1-q-018&#34;:1,&#34;s1-q-019&#34;:2,&#34;s1-q-020&#34;:1,&#34;s1-q-021&#34;:2,&#34;s1-q-022&#34;:1,&#34;s1-q-023&#34;:1,&#34;s1-q-024&#34;:1,&#34;s1-q-025&#34;:1,&#34;s1-q-026&#34;:1,&#34;s1-q-027&#34;:2,&#34;s1-q-028&#34;:1,&#34;s1-q-029&#34;:1,&#34;s1-q-030&#34;:3,&#34;s1-q-031&#34;:1,&#34;s1-q-032&#34;:1,&#34;s2-q-001&#34;:1,&#34;s2-q-002&#34;:0,&#34;s2-q-003&#34;:0,&#34;s2-q-004&#34;:0,&#34;s2-q-005&#34;:0,&#34;s2-q-006&#34;:1,&#34;s2-q-007&#34;:2,&#34;s2-q-008&#34;:0,&#34;s2-q-009&#34;:0,&#34;s2-q-010&#34;:3,&#34;s2-q-011&#34;:3,&#34;s2-q-012&#34;:2,&#34;s2-q-013&#34;:0,&#34;s2-q-014&#34;:0,&#34;s2-q-015&#34;:1,&#34;s2-q-016&#34;:2,&#34;s2-q-017&#34;:2,&#34;s2-q-018&#34;:3,&#34;s2-q-019&#34;:2,&#34;s2-q-020&#34;:2,&#34;s2-q-021&#34;:0,&#34;s2-q-022&#34;:1,&#34;s2-q-023&#34;:0,&#34;s2-q-024&#34;:1,&#34;s2-q-025&#34;:0,&#34;s2-q-026&#34;:0,&#34;s2-q-027&#34;:3,&#34;s2-q-028&#34;:1,&#34;s2-q-029&#34;:3,&#34;s2-q-030&#34;:2,&#34;s2-q-031&#34;:3,&#34;s2-q-032&#34;:0,&#34;s2-q-033&#34;:3,&#34;s2-q-034&#34;:0,&#34;s2-q-035&#34;:0,&#34;s2-q-036&#34;:1,&#34;s2-q-037&#34;:1,&#34;s2-q-038&#34;:3,&#34;s2-q-039&#34;:0,&#34;s2-q-040&#34;:2,&#34;s2-q-041&#34;:0,&#34;s2-q-042&#34;:1,&#34;s2-q-043&#34;:3,&#34;s2-q-044&#34;:3,&#34;s2-q-045&#34;:1,&#34;s2-q-046&#34;:2,&#34;s2-q-047&#34;:2,&#34;s2-q-048&#34;:3,&#34;s2-q-049&#34;:0,&#34;s2-q-050&#34;:3,&#34;s2-q-051&#34;:1,&#34;s2-q-052&#34;:3,&#34;s2-q-053&#34;:2,&#34;s2-q-054&#34;:1,&#34;s2-q-055&#34;:0,&#34;s2-q-056&#34;:0,&#34;s2-q-057&#34;:1,&#34;s2-q-058&#34;:2,&#34;s2-q-059&#34;:0,&#34;s2-q-060&#34;:2,&#34;s2-q-061&#34;:3,&#34;s2-q-062&#34;:1,&#34;s2-q-063&#34;:0,&#34;s2-q-064&#34;:2,&#34;s2-q-065&#34;:3,&#34;s2-q-066&#34;:2,&#34;s2-q-067&#34;:1,&#34;s2-q-068&#34;:1,&#34;s2-q-069&#34;:1,&#34;s2-q-070&#34;:1,&#34;s2-q-071&#34;:1,&#34;s2-q-072&#34;:2,&#34;s2-q-073&#34;:1,&#34;s2-q-074&#34;:1,&#34;s2-q-075&#34;:2,&#34;s2-q-076&#34;:0,&#34;s2-q-077&#34;:2,&#34;s2-q-078&#34;:2,&#34;s2-q-079&#34;:3,&#34;s2-q-080&#34;:2,&#34;s2-q-081&#34;:1,&#34;s2-q-082&#34;:0,&#34;s2-q-083&#34;:0,&#34;s2-q-084&#34;:1,&#34;s2-q-085&#34;:3,&#34;s2-q-086&#34;:1,&#34;s2-q-087&#34;:2,&#34;s2-q-088&#34;:3,&#34;s3-q-001&#34;:1,&#34;s3-q-002&#34;:2,&#34;s3-q-003&#34;:3,&#34;s3-q-004&#34;:0,&#34;s3-q-005&#34;:1,&#34;s3-q-006&#34;:2,&#34;s3-q-007&#34;:3,&#34;s3-q-008&#34;:0,&#34;s3-q-009&#34;:1,&#34;s3-q-010&#34;:2,&#34;s3-q-011&#34;:3,&#34;s3-q-012&#34;:0,&#34;s3-q-013&#34;:1,&#34;s3-q-014&#34;:2,&#34;s3-q-015&#34;:3,&#34;s3-q-016&#34;:0,&#34;s3-q-017&#34;:1,&#34;s3-q-018&#34;:2,&#34;s3-q-019&#34;:3,&#34;s3-q-020&#34;:0,&#34;s3-q-021&#34;:1,&#34;s3-q-022&#34;:2,&#34;s3-q-023&#34;:3,&#34;s3-q-024&#34;:0,&#34;s3-q-025&#34;:1,&#34;s3-q-026&#34;:2,&#34;s3-q-027&#34;:3,&#34;s3-q-028&#34;:0,&#34;s3-q-029&#34;:1,&#34;s3-q-030&#34;:2,&#34;s3-q-031&#34;:3,&#34;s3-q-032&#34;:0,&#34;s3-q-033&#34;:1,&#34;s3-q-034&#34;:2,&#34;s3-q-035&#34;:3,&#34;s3-q-036&#34;:0,&#34;s3-q-037&#34;:1,&#34;s3-q-038&#34;:2,&#34;s3-q-039&#34;:3,&#34;s3-q-040&#34;:0,&#34;s3-q-041&#34;:1,&#34;s3-q-042&#34;:2,&#34;pp-sem1-2324-q01&#34;:1,&#34;pp-sem1-2324-q02&#34;:1,&#34;pp-sem1-2324-q04&#34;:3,&#34;pp-sem1-2324-q05&#34;:2,&#34;pp-sem1-2324-q06&#34;:3,&#34;pp-sem1-2324-q07&#34;:1,&#34;pp-sem1-2324-q08&#34;:2,&#34;pp-sem1-2324-q09&#34;:3,&#34;pp-sem1-2324-q10&#34;:2,&#34;pp-sem1-2324-q11&#34;:0,&#34;pp-sem1-2324-q13&#34;:3,&#34;pp-sem1-2324-q14&#34;:0,&#34;pp-sem1-2324-q15&#34;:3,&#34;pp-sem1-2324-q16&#34;:1,&#34;pp-sem1-2324-q17&#34;:0,&#34;pp-sem1-2324-q18&#34;:2,&#34;pp-sem1-2324-q19&#34;:1,&#34;pp-sem1-2324-q20&#34;:2,&#34;pp-sem1-2425-q01&#34;:0,&#34;pp-sem1-2425-q02&#34;:0,&#34;pp-sem1-2425-q03&#34;:1,&#34;pp-sem1-2425-q04&#34;:2,&#34;pp-sem1-2425-q05&#34;:3,&#34;pp-sem1-2425-q06&#34;:3,&#34;pp-sem1-2425-q07&#34;:0,&#34;pp-sem1-2425-q08&#34;:1,&#34;pp-sem1-2425-q09&#34;:1,&#34;pp-sem1-2425-q10&#34;:2,&#34;pp-sem1-2425-q11&#34;:0,&#34;pp-sem1-2425-q12&#34;:1,&#34;pp-sem1-2425-q13&#34;:1,&#34;pp-sem1-2425-q15&#34;:3,&#34;pp-sem2-2324-q01&#34;:1,&#34;pp-sem2-2324-q02&#34;:2,&#34;pp-sem2-2324-q03&#34;:1,&#34;pp-sem2-2324-q04&#34;:2,&#34;pp-sem2-2324-q05&#34;:0,&#34;pp-sem2-2324-q06&#34;:3,&#34;pp-sem2-2324-q07&#34;:2,&#34;pp-sem2-2324-q08&#34;:2,&#34;pp-sem2-2324-q09&#34;:2,&#34;pp-sem2-2324-q10&#34;:0,&#34;pp-sem2-2324-q11&#34;:1,&#34;pp-sem2-2324-q14&#34;:2,&#34;pp-sem2-2324-q15&#34;:0,&#34;pp-sem1-2526-q01&#34;:0,&#34;pp-sem1-2526-q02&#34;:1,&#34;pp-sem1-2526-q03&#34;:1,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:2,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:0,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:2,&#34;pp-sem1-2526-q13&#34;:0,&#34;pp-sem1-2526-q14&#34;:1,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2526-q01&#34;:1,&#34;pp-sem2-2526-q02&#34;:1,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:1,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:1,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:1,&#34;pp-sem2-2526-q09&#34;:1,&#34;pp-sem2-2526-q10&#34;:1,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:1,&#34;pp-sem2-2526-q13&#34;:1,&#34;pp-sem2-2526-q14&#34;:1,&#34;pp-sem2-2526-q15&#34;:1}" data-card-ids="[&#34;s1-fc-001&#34;,&#34;s1-fc-002&#34;,&#34;s1-fc-003&#34;,&#34;s1-fc-004&#34;,&#34;s1-fc-005&#34;,&#34;s1-fc-006&#34;,&#34;s1-fc-007&#34;,&#34;s1-fc-008&#34;,&#34;s1-fc-009&#34;,&#34;s1-fc-010&#34;,&#34;s1-fc-011&#34;,&#34;s1-fc-012&#34;,&#34;s1-fc-013&#34;,&#34;s1-fc-014&#34;,&#34;s1-fc-015&#34;,&#34;s1-fc-016&#34;,&#34;s1-fc-017&#34;,&#34;s1-fc-018&#34;,&#34;s1-fc-019&#34;,&#34;s1-fc-020&#34;,&#34;s1-fc-021&#34;,&#34;s1-fc-022&#34;,&#34;s1-fc-023&#34;,&#34;s1-fc-024&#34;,&#34;s1-fc-025&#34;,&#34;s1-fc-026&#34;,&#34;s1-fc-027&#34;,&#34;s1-fc-028&#34;,&#34;s1-fc-029&#34;,&#34;s1-fc-030&#34;,&#34;s1-fc-031&#34;,&#34;s1-fc-032&#34;,&#34;s1-fc-033&#34;,&#34;s1-fc-034&#34;,&#34;s1-fc-035&#34;,&#34;s1-fc-036&#34;,&#34;s2-fc-001&#34;,&#34;s2-fc-002&#34;,&#34;s2-fc-003&#34;,&#34;s2-fc-004&#34;,&#34;s2-fc-005&#34;,&#34;s2-fc-006&#34;,&#34;s2-fc-007&#34;,&#34;s2-fc-008&#34;,&#34;s2-fc-009&#34;,&#34;s2-fc-010&#34;,&#34;s2-fc-011&#34;,&#34;s2-fc-012&#34;,&#34;s2-fc-013&#34;,&#34;s2-fc-014&#34;,&#34;s2-fc-015&#34;,&#34;s2-fc-016&#34;,&#34;s2-fc-017&#34;,&#34;s2-fc-018&#34;,&#34;s2-fc-019&#34;,&#34;s2-fc-020&#34;,&#34;s2-fc-021&#34;,&#34;s2-fc-022&#34;,&#34;s2-fc-023&#34;,&#34;s2-fc-024&#34;,&#34;s2-fc-025&#34;,&#34;s2-fc-026&#34;,&#34;s2-fc-027&#34;,&#34;s2-fc-028&#34;,&#34;s2-fc-029&#34;,&#34;s2-fc-030&#34;,&#34;s2-fc-031&#34;,&#34;s2-fc-032&#34;,&#34;s2-fc-033&#34;,&#34;s2-fc-034&#34;,&#34;s2-fc-035&#34;,&#34;s2-fc-036&#34;,&#34;s2-fc-037&#34;,&#34;s2-fc-038&#34;,&#34;s2-fc-039&#34;,&#34;s2-fc-040&#34;,&#34;s2-fc-041&#34;,&#34;s2-fc-042&#34;,&#34;s2-fc-043&#34;,&#34;s2-fc-044&#34;,&#34;s2-fc-045&#34;,&#34;s2-fc-046&#34;,&#34;s2-fc-047&#34;,&#34;s2-fc-048&#34;,&#34;s2-fc-049&#34;,&#34;s2-fc-050&#34;,&#34;s2-fc-051&#34;,&#34;s2-fc-052&#34;,&#34;s2-fc-053&#34;,&#34;s2-fc-054&#34;,&#34;s2-fc-055&#34;,&#34;s2-fc-056&#34;,&#34;s2-fc-057&#34;,&#34;s2-fc-058&#34;,&#34;s2-fc-059&#34;,&#34;s2-fc-060&#34;,&#34;s2-fc-061&#34;,&#34;s2-fc-062&#34;,&#34;s2-fc-063&#34;,&#34;s2-fc-064&#34;,&#34;s2-fc-065&#34;,&#34;s2-fc-066&#34;,&#34;s2-fc-067&#34;,&#34;s2-fc-068&#34;,&#34;s2-fc-069&#34;,&#34;s2-fc-070&#34;,&#34;s2-fc-071&#34;,&#34;s2-fc-072&#34;,&#34;s2-fc-073&#34;,&#34;s2-fc-074&#34;,&#34;s2-fc-075&#34;,&#34;s2-fc-076&#34;,&#34;s2-fc-077&#34;,&#34;s2-fc-078&#34;,&#34;s2-fc-079&#34;,&#34;s2-fc-080&#34;,&#34;s2-fc-081&#34;,&#34;s2-fc-082&#34;,&#34;s2-fc-083&#34;,&#34;s2-fc-084&#34;,&#34;s2-fc-085&#34;,&#34;s2-fc-086&#34;,&#34;s2-fc-087&#34;,&#34;s2-fc-088&#34;,&#34;s2-fc-089&#34;,&#34;s2-fc-090&#34;,&#34;s2-fc-091&#34;,&#34;s2-fc-092&#34;,&#34;s2-fc-093&#34;,&#34;s2-fc-094&#34;,&#34;s2-fc-095&#34;,&#34;s2-fc-096&#34;,&#34;s2-fc-097&#34;,&#34;s2-fc-098&#34;,&#34;s2-fc-099&#34;,&#34;s2-fc-100&#34;,&#34;s2-fc-101&#34;,&#34;s2-fc-102&#34;,&#34;s2-fc-103&#34;,&#34;s2-fc-104&#34;,&#34;s2-fc-105&#34;,&#34;s2-fc-106&#34;,&#34;s2-fc-107&#34;,&#34;s2-fc-108&#34;,&#34;s2-fc-109&#34;,&#34;s2-fc-110&#34;,&#34;s2-fc-111&#34;,&#34;s2-fc-112&#34;,&#34;s2-fc-113&#34;,&#34;s2-fc-114&#34;,&#34;s2-fc-115&#34;,&#34;s2-fc-116&#34;,&#34;s2-fc-117&#34;,&#34;s3-fc-001&#34;,&#34;s3-fc-002&#34;,&#34;s3-fc-003&#34;,&#34;s3-fc-004&#34;,&#34;s3-fc-005&#34;,&#34;s3-fc-006&#34;,&#34;s3-fc-007&#34;,&#34;s3-fc-008&#34;,&#34;s3-fc-009&#34;,&#34;s3-fc-010&#34;,&#34;s3-fc-011&#34;,&#34;s3-fc-012&#34;,&#34;s3-fc-013&#34;,&#34;s3-fc-014&#34;,&#34;s3-fc-015&#34;,&#34;s3-fc-016&#34;,&#34;s3-fc-017&#34;,&#34;s3-fc-018&#34;,&#34;s3-fc-019&#34;,&#34;s3-fc-020&#34;,&#34;s3-fc-021&#34;,&#34;s3-fc-022&#34;,&#34;s3-fc-023&#34;,&#34;s3-fc-024&#34;,&#34;s3-fc-025&#34;,&#34;s3-fc-026&#34;,&#34;s3-fc-027&#34;,&#34;s3-fc-028&#34;,&#34;s3-fc-029&#34;,&#34;s3-fc-030&#34;,&#34;s3-fc-031&#34;,&#34;s3-fc-032&#34;,&#34;s3-fc-033&#34;,&#34;s3-fc-034&#34;,&#34;s3-fc-035&#34;,&#34;s3-fc-036&#34;,&#34;s3-fc-037&#34;,&#34;s3-fc-038&#34;,&#34;s3-fc-039&#34;,&#34;s3-fc-040&#34;,&#34;s3-fc-041&#34;,&#34;s3-fc-042&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> </aside> <div class="study-workspace-main"> <div class="study-toc-inline-slot"> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#first-responder-standard-operating-procedure" data-toc-link="first-responder-standard-operating-procedure">First responder standard operating procedure</a></li><li class="study-toc-subheading"><a href="#methodology-for-first-responders" data-toc-link="methodology-for-first-responders">Methodology for first responders</a></li><li class="study-toc-subheading"><a href="#identification" data-toc-link="identification">Identification</a></li><li class="study-toc-subheading"><a href="#collection-prepare" data-toc-link="collection-prepare">Collection: prepare</a></li><li class="study-toc-subheading"><a href="#collection-conduct" data-toc-link="collection-conduct">Collection: conduct</a></li><li class="study-toc-subheading"><a href="#collection-what-to-document" data-toc-link="collection-what-to-document">Collection: what to document</a></li><li class="study-toc-subheading"><a href="#pre-analysis-labelling-and-transport" data-toc-link="pre-analysis-labelling-and-transport">Pre-analysis, labelling and transport</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter" data-toc-link="sources-for-this-chapter">Sources for this chapter</a></li><li><a href="#digital-forensics-investigation-methodology" data-toc-link="digital-forensics-investigation-methodology">Digital forensics investigation methodology</a></li><li class="study-toc-subheading"><a href="#people-and-roles" data-toc-link="people-and-roles">People and roles</a></li><li class="study-toc-subheading"><a href="#phases" data-toc-link="phases">Phases</a></li><li class="study-toc-subheading"><a href="#legal-authority" data-toc-link="legal-authority">Legal authority</a></li><li class="study-toc-subheading"><a href="#chain-of-custody" data-toc-link="chain-of-custody">Chain of custody</a></li><li class="study-toc-subheading"><a href="#terminology" data-toc-link="terminology">Terminology</a></li><li class="study-toc-subheading"><a href="#the-five-phases-in-detail" data-toc-link="the-five-phases-in-detail">The five phases in detail</a></li><li class="study-toc-subheading"><a href="#computer-state-at-the-scene" data-toc-link="computer-state-at-the-scene">Computer state at the scene</a></li><li class="study-toc-subheading"><a href="#acquisition-guidelines-and-reporting" data-toc-link="acquisition-guidelines-and-reporting">Acquisition guidelines and reporting</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-1" data-toc-link="sources-for-this-chapter-1">Sources for this chapter</a></li><li><a href="#digital-evidence" data-toc-link="digital-evidence">Digital evidence</a></li><li class="study-toc-subheading"><a href="#types-of-evidence" data-toc-link="types-of-evidence">Types of evidence</a></li><li class="study-toc-subheading"><a href="#digital-evidence-1" data-toc-link="digital-evidence-1">Digital evidence</a></li><li class="study-toc-subheading"><a href="#rules-of-evidence" data-toc-link="rules-of-evidence">Rules of evidence</a></li><li class="study-toc-subheading"><a href="#types-of-digital-data" data-toc-link="types-of-digital-data">Types of digital data</a></li><li class="study-toc-subheading"><a href="#assessment-preparation-and-mistakes" data-toc-link="assessment-preparation-and-mistakes">Assessment, preparation and mistakes</a></li><li class="study-toc-subheading"><a href="#acquisition-preservation-and-mobile-devices" data-toc-link="acquisition-preservation-and-mobile-devices">Acquisition, preservation and mobile devices</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-2" data-toc-link="sources-for-this-chapter-2">Sources for this chapter</a></li><li><a href="#policies-procedures-ethics-and-forensic-tools" data-toc-link="policies-procedures-ethics-and-forensic-tools">Policies, procedures, ethics and forensic tools</a></li><li class="study-toc-subheading"><a href="#policies-and-procedures" data-toc-link="policies-and-procedures">Policies and procedures</a></li><li class="study-toc-subheading"><a href="#codes-of-ethics" data-toc-link="codes-of-ethics">Codes of ethics</a></li><li class="study-toc-subheading"><a href="#forensic-tools" data-toc-link="forensic-tools">Forensic tools</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-3" data-toc-link="sources-for-this-chapter-3">Sources for this chapter</a></li></ul></nav></details> </div> <div class="study-workspace-content" data-pagefind-body>  <article class="study-prose study-chapter"> <span hidden data-pagefind-meta="title">Computer Forensics · Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> <section class="study-chapter-objectives" aria-labelledby="chapter-objectives"> <h2 id="chapter-objectives">Chapter objectives</h2> <ul> <li>Describe a first responder&#39;s role in identification and collection.</li><li>State what to document for computers, phones, CCTV, servers and social media.</li><li>Explain pre-analysis risk, labelling and transport.</li><li>Walk through pre-investigation, investigation and post-investigation phases.</li><li>Explain chain of custody, imaging, cloning, hashing and write blockers.</li><li>Apply scene rules for powered-on, powered-off and networked computers and exhibit numbering.</li><li>Classify types of evidence and types of digital data.</li><li>Explain volatility, fragility and the best evidence rule.</li><li>Describe evidence assessment, preservation, acquisition and reporting steps.</li><li>Describe the features of a good policy and the main forensic policies.</li><li>State the principles of the forensic codes of ethics named in the slides.</li><li>Match forensic tools to their purpose.</li> </ul> </section> <h1 id="chapter-2-first-responder-standard-operating-procedure--digital-forensics-investigation-methodology--digital-evidence--policies-procedures-ethics-and-forensic-tools"><a aria-hidden="true" tabindex="-1" href="#chapter-2-first-responder-standard-operating-procedure--digital-forensics-investigation-methodology--digital-evidence--policies-procedures-ethics-and-forensic-tools"><span class="icon icon-link"></span></a>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</h1>
+<h2 id="first-responder-standard-operating-procedure"><a aria-hidden="true" tabindex="-1" href="#first-responder-standard-operating-procedure"><span class="icon icon-link"></span></a>First responder standard operating procedure</h2>
+<h3 id="methodology-for-first-responders"><a aria-hidden="true" tabindex="-1" href="#methodology-for-first-responders"><span class="icon icon-link"></span></a>Methodology for first responders</h3>
+<p>The five phases are Identification, Collection, Analysis, Presentation, with Preservation applying throughout. [src: 02-0-first-responder-sop, slide 3] Digital evidence is volatile, so slow response can lose evidence. [src: 02-0-first-responder-sop, slide 3]</p>
+<h3 id="identification"><a aria-hidden="true" tabindex="-1" href="#identification"><span class="icon icon-link"></span></a>Identification</h3>
+<p>Answer: what type of crime, who is involved, where, what resources and documents are needed. Gather location (WHOIS, Netcraft, photo metadata, GPS) and people (name, email header). Preserve by converting the page to PDF. [src: 02-0-first-responder-sop, slide 4]</p>
+<h3 id="collection-prepare"><a aria-hidden="true" tabindex="-1" href="#collection-prepare"><span class="icon icon-link"></span></a>Collection: prepare</h3>
+<ul>
+<li>Hold a briefing: team, purpose, crime, strategy, equipment, transport and lodging. Use trained, competent personnel. [src: 02-0-first-responder-sop, slide 6]</li>
+<li>Prepare an investigation diary, seizure list and chain of custody form. [src: 02-0-first-responder-sop, slide 7]</li>
+<li>Kit: camera, labels, anti-static bags, foil, acquisition and pre-analysis tools, storage media, torch, pliers; synchronise clocks with an atomic clock. [src: 02-0-first-responder-sop, slide 8]</li>
+</ul>
+<h3 id="collection-conduct"><a aria-hidden="true" tabindex="-1" href="#collection-conduct"><span class="icon icon-link"></span></a>Collection: conduct</h3>
+<ul>
+<li>Identify wireless connections. The raiding officer identifies himself, demands entry, identifies the person in charge, explains the purpose, checks rooms, moves people from devices and refuses help from unauthorised persons. [src: 02-0-first-responder-sop, slide 10]</li>
+<li>Interview the technical person and identify potential evidence. [src: 02-0-first-responder-sop, slide 11]</li>
+<li>Sketch the premises and evidence locations to convey the scene. [src: 02-0-first-responder-sop, slide 12]</li>
+<li>Record purpose, users, internet access and ISP, offsite storage and account credentials. [src: 02-0-first-responder-sop, slide 13]</li>
+<li>Decide whether to collect everything, copy forensically (bit by bit) or copy files only, and whether storage is sufficient. [src: 02-0-first-responder-sop, slide 14]</li>
+</ul>
+<h3 id="collection-what-to-document"><a aria-hidden="true" tabindex="-1" href="#collection-what-to-document"><span class="icon icon-link"></span></a>Collection: what to document</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Device</th><th>Document</th></tr></thead><tbody><tr><td>Computer</td><td>Time offset, IP, MAC, serial number, on-screen activity, internet connection and ISP, owner</td></tr><tr><td>Mobile phone</td><td>Make and model, unique marks, time offset, owner, IMEI, IMSI, ICCID, serial number</td></tr><tr><td>CCTV</td><td>Number of cameras, active cameras, camera map and channel, time offset, make and model, overwrite period</td></tr><tr><td>Server and cloud</td><td>Time offset, OS, case-related applications, MAC, IP</td></tr><tr><td>Social media</td><td>Account username, device owner, date and time page viewed, computer used</td></tr></tbody></table>
+<p>[src: 02-0-first-responder-sop, slides 16-21]</p>
+<aside class="study-callout" data-kind="warning"><strong>Flowcharts not extracted</strong><p>The first responder flowcharts on slides 16 to 21 are images. Slides 27 and 28 are image-only. Check the originals.</p></aside>
+<h3 id="pre-analysis-labelling-and-transport"><a aria-hidden="true" tabindex="-1" href="#pre-analysis-labelling-and-transport"><span class="icon icon-link"></span></a>Pre-analysis, labelling and transport</h3>
+<aside class="study-callout" data-kind="mistake"><strong>Common mistake: browsing a live computer is harmless</strong><p>Browsing files to decide whether to seize a computer <strong>tampers with evidence</strong>. Write down date and time first, do not edit or re-save, and note that transferring files changes the created date. Only experts or senior personnel should do it. [src: 02-0-first-responder-sop, slide 22]</p></aside>
+<ul>
+<li>Labels must be unique, on the parent device and sub-devices, on cables, with full serial numbers and overall plus close-up photographs. [src: 02-0-first-responder-sop, slide 22]</li>
+<li>Transport: anti-static bag, shock resistance, chain of custody maintained, seizure list signed by the first responder and the owner. At least one person stays with the vehicle at all times. [src: 02-0-first-responder-sop, slide 24]</li>
+<li>Tip: power-off can reconfigure date, time and settings. Expect the unexpected and follow the SOP. [src: 02-0-first-responder-sop, slide 25]</li>
+</ul>
+<aside class="study-callout" data-kind="recall"><strong>Summary</strong><ol>
+<li>Identification and collection (with preservation) are the first responder’s phases.</li>
+<li>Brief, equip, then conduct the raid in order.</li>
+<li>Document device-specific identifiers.</li>
+<li>Pre-analysis alters evidence; record the time.</li>
+<li>Label uniquely; never leave evidence unattended in transit.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>02-0-first-responder-sop, slides 3-25</li>
+</ul>
+<h2 id="digital-forensics-investigation-methodology"><a aria-hidden="true" tabindex="-1" href="#digital-forensics-investigation-methodology"><span class="icon icon-link"></span></a>Digital forensics investigation methodology</h2>
+<h3 id="people-and-roles"><a aria-hidden="true" tabindex="-1" href="#people-and-roles"><span class="icon icon-link"></span></a>People and roles</h3>
+<p>A first responder is authorised, trained and qualified to act first at an incident scene and handle evidence (ISO/IEC 27037:2012). [src: 02-1-digital-forensics-investigation-methodology, slide 4]</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>First responder</th><th>Investigator</th></tr></thead><tbody><tr><td>Identify crime scene, digital evidence</td><td>Identify crime scene</td></tr><tr><td>Preserve digital evidence</td><td>Establish chain of command, search the scene</td></tr><tr><td>Tag and transport evidence</td><td>Tag and transport evidence</td></tr><tr><td>Maintain integrity</td><td>Maintain integrity</td></tr></tbody></table>
+<p>[src: 02-1-digital-forensics-investigation-methodology, slide 5]</p>
+<h3 id="phases"><a aria-hidden="true" tabindex="-1" href="#phases"><span class="icon icon-link"></span></a>Phases</h3>
+<p>Pre-investigation (preparation), investigation (collection and preservation at scene; examination, analysis, reconstruction and presentation in the lab) and post-investigation (return evidence, review lessons). Phases are not strictly sequential. [src: 02-1-digital-forensics-investigation-methodology, slide 6]</p>
+<ul>
+<li>Pre-investigation: planning, lab design, data destruction, evidence locker, workstations, certifications, QA, auditing, laws. Assess the team’s capability because evidence value is time sensitive. [src: 02-1-digital-forensics-investigation-methodology, slide 7]</li>
+<li>Case acceptance criteria: criminal or civil, impact, volatile or not, legal exposure, nature of crime, victims, liability, case age, time to court. [src: 02-1-digital-forensics-investigation-methodology, slide 12]</li>
+<li>Lab: ISO/IEC 17025, floor-to-ceiling walls, logs, secure containers, locks. [src: 02-1-digital-forensics-investigation-methodology, slide 11]</li>
+<li>Challenges: encryption, steganography, anti-forensics, legal limits, media formats, data volume, time. [src: 02-1-digital-forensics-investigation-methodology, slide 16]</li>
+</ul>
+<h3 id="legal-authority"><a aria-hidden="true" tabindex="-1" href="#legal-authority"><span class="icon icon-link"></span></a>Legal authority</h3>
+<p>Criminal cases follow complaint, investigation, prosecution, and a judge must sign a search warrant before it is used. [src: 02-1-digital-forensics-investigation-methodology, slide 9] A warrant rests on an affidavit showing probable cause. The plain view doctrine allows seizing other relevant material, and civil cases involving corporate equipment allow more leeway. [src: 02-1-digital-forensics-investigation-methodology, slides 20, 29]</p>
+<h3 id="chain-of-custody"><a aria-hidden="true" tabindex="-1" href="#chain-of-custody"><span class="icon icon-link"></span></a>Chain of custody</h3>
+<p>A legal document showing the progression of evidence: everyone involved, their actions and time stamps, from finding the evidence until the case closes or goes to court. [src: 02-1-digital-forensics-investigation-methodology, slides 10, 19]</p>
+<h3 id="terminology"><a aria-hidden="true" tabindex="-1" href="#terminology"><span class="icon icon-link"></span></a>Terminology</h3>
+<aside class="study-callout" data-kind="comparison"><strong>Image versus clone</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Aspect</th><th>Image</th><th>Clone</th></tr></thead><tbody><tr><td>Definition</td><td>Bit-by-bit copy stored as image file (.dd, .en01, .bin, .iso)</td><td>Exact bit-for-bit copy identical to the original</td></tr><tr><td>Storage</td><td>Compressed, so less space</td><td>Not compressed; destination slightly larger</td></tr><tr><td>Use</td><td>Forensic analysis</td><td>Simulation, such as booting the OS</td></tr></tbody></table></aside>
+<p>[src: 02-1-digital-forensics-investigation-methodology, slides 22-23]</p>
+<ul>
+<li><strong>Hash:</strong> a mathematical value for a file or drive that changes if data changes. In court it acts as a digital fingerprint. MD5 gives 32 characters, SHA-1 gives 40. The security objective is integrity. [src: 02-1-digital-forensics-investigation-methodology, slide 24]</li>
+<li><strong>Write blocker:</strong> creates a read-only state. Hardware examples are Tableau and FastBloc; software examples are EnCase and FTK. [src: 02-1-digital-forensics-investigation-methodology, slide 26]</li>
+</ul>
+<h3 id="the-five-phases-in-detail"><a aria-hidden="true" tabindex="-1" href="#the-five-phases-in-detail"><span class="icon icon-link"></span></a>The five phases in detail</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Phase</th><th>Key points</th></tr></thead><tbody><tr><td>Identification</td><td>Crime type, location, people, expectations, web page, IP and MAC, resources; preserve web page and source code</td></tr><tr><td>Collection</td><td>Prepare resources, secure scene, interview, identify exhibits, document and photograph, label devices and cables, pack in anti-static bags</td></tr><tr><td>Analysis</td><td>Agree objectives with the investigating officer, analyse on an image copy in a controlled environment, include slack and unallocated space, hashes must match, record in diary</td></tr><tr><td>Presentation</td><td>Report, demonstration, animation or slides; results must be accurate, repeatable, impartial and verifiable</td></tr><tr><td>Preservation</td><td>Maintain custody, seal and store unanalysed evidence in a secure room</td></tr></tbody></table>
+<p>[src: 02-1-digital-forensics-investigation-methodology, slides 28-44]</p>
+<aside class="study-callout" data-kind="tip"><strong>Explanation (not from the slides)</strong><p>Mnemonic for the presentation standard: ARIV = Accurate, Repeatable, Impartial, Verifiable.</p></aside>
+<h4 id="examination-layers"><a aria-hidden="true" tabindex="-1" href="#examination-layers"><span class="icon icon-link"></span></a>Examination layers</h4>
+<p>Bottom layer: file system and OS details. Second: known-file exclusion by hash, headers and extensions. Third: password-protected, encrypted, compressed and deleted files, link analysis. Fourth: unallocated and slack space. Fifth: documenting how and where evidence was extracted. [src: 02-1-digital-forensics-investigation-methodology, slide 39]</p>
+<h3 id="computer-state-at-the-scene"><a aria-hidden="true" tabindex="-1" href="#computer-state-at-the-scene"><span class="icon icon-link"></span></a>Computer state at the scene</h3>
+<aside class="study-callout" data-kind="warning"><strong>Contradictory advice on shutdown</strong><p>Slide 49 says current best practice is to unplug the PC and that an OS shutdown risks losing temporary files and changing time stamps. Slide 33 notes say to do an orderly shutdown on most Windows, UNIX and Linux machines. The first chapter’s notes say to leave a powered-on machine on. Confirm which rule your lecturer expects.</p></aside>
+<ul>
+<li>Powered off: leave it off, photograph its state, and move the mouse slightly if the monitor is dark. [src: 02-1-digital-forensics-investigation-methodology, slide 48]</li>
+<li>Networked: photograph, unplug the network cable from the router or modem, collect cords and document. [src: 02-1-digital-forensics-investigation-methodology, slide 50]</li>
+</ul>
+<aside class="study-callout" data-kind="worked"><strong>Exhibit numbering and tagging</strong><p><strong>Question.</strong> Decode <code>JSM/051226/0001/01</code>, and tag PC1 seized from Room 05 on 2020-02-04 at 14:20 in container CN2.</p><p><strong>Answer.</strong> Format aaa/ddmmyy/nnnn/zz: JSM = investigator initials, 051226 = 5 December 2026, 0001 = first exhibit, 01 = first part of that exhibit. For PC1 the tracking code is <code>20200204/PC1/CN2</code> and the device tag is <code>PC1R05</code>. A cable tag is <code>PC1R05/CBL1</code>. [src: 02-1-digital-forensics-investigation-methodology, slides 45, 51]</p><p><strong>Marking points.</strong> Decode each field separately.</p></aside>
+<h3 id="acquisition-guidelines-and-reporting"><a aria-hidden="true" tabindex="-1" href="#acquisition-guidelines-and-reporting"><span class="icon icon-link"></span></a>Acquisition guidelines and reporting</h3>
+<p>Acquire: document hardware and software, record BIOS information, boot sequence and time and date, wipe media, activate write protection, hash original and copy, do a physical acquisition and make a working copy. [src: 02-1-digital-forensics-investigation-methodology, slide 36] The final report has a summary, body, conclusion and supplementary materials. [src: 02-1-digital-forensics-investigation-methodology, slide 43] Recovery tools named: Recuva, Advanced Disk Recovery, UndeletePlus, TSK and Autopsy, EnCase, FTK Imager. [src: 02-1-digital-forensics-investigation-methodology, slide 52]</p>
+<aside class="study-callout" data-kind="warning"><strong>Slides without text</strong><p>Slides 4 and 20 carry diagrams and slides 25 and 46 are image-only. Check the originals.</p></aside>
+<aside class="study-callout" data-kind="recall"><strong>Summary</strong><ol>
+<li>Three phases (pre, during, post) and five methodology steps with preservation throughout.</li>
+<li>Chain of custody records who held evidence and when.</li>
+<li>Image is compressed; a clone is identical and bootable.</li>
+<li>A hash proves integrity; a write blocker prevents change.</li>
+<li>Never analyse the original.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter-1"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter-1"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>02-1-digital-forensics-investigation-methodology, slides 4-58</li>
+</ul>
+<h2 id="digital-evidence"><a aria-hidden="true" tabindex="-1" href="#digital-evidence"><span class="icon icon-link"></span></a>Digital evidence</h2>
+<h3 id="types-of-evidence"><a aria-hidden="true" tabindex="-1" href="#types-of-evidence"><span class="icon icon-link"></span></a>Types of evidence</h3>
+<aside class="study-callout" data-kind="warning"><strong>Slide inconsistency</strong><p>Slide 3 says “three types” of evidence but lists testimony, physical, electronic, miscellaneous and corpus delicti. Learn all five.</p></aside>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Type</th><th>Meaning</th></tr></thead><tbody><tr><td>Testimony</td><td>Relies on senses; can be subjective</td></tr><tr><td>Physical</td><td>Tangible; links to the perpetrator</td></tr><tr><td>Electronic</td><td>In electronic form</td></tr><tr><td>Miscellaneous</td><td>Polygraph, psychological exam</td></tr><tr><td>Corpus delicti</td><td>Proves a crime was committed</td></tr></tbody></table>
+<p>[src: 02-2-digital-evidence, slide 3]</p>
+<aside class="study-callout" data-kind="comparison"><strong>Legal classifications</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Pair</th><th>First</th><th>Second</th></tr></thead><tbody><tr><td>Inculpatory / exculpatory</td><td>Indicates guilt</td><td>Indicates innocence</td></tr><tr><td>Tainted</td><td>From illegal search or seizure</td><td>(inadmissible: cannot be presented)</td></tr><tr><td>Admissible / inadmissible</td><td>Allowed at trial</td><td>Cannot be presented</td></tr><tr><td>Material / immaterial</td><td>Relevant and significant</td><td>Not relevant</td></tr><tr><td>Direct / circumstantial</td><td>Personal knowledge or observation</td><td>Circumstances leading logically to a conclusion</td></tr><tr><td>Hearsay</td><td>Secondhand evidence</td><td>Must be firsthand to count</td></tr></tbody></table></aside>
+<p>[src: 02-2-digital-evidence, slides 4-5]</p>
+<h3 id="digital-evidence-1"><a aria-hidden="true" tabindex="-1" href="#digital-evidence-1"><span class="icon icon-link"></span></a>Digital evidence</h3>
+<p>Data of value to an investigation that is stored, received or transmitted by a digital device, acquired when data or devices are seized. [src: 02-2-digital-evidence, slide 6] Handling must be:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Aspect</th><th>Meaning</th></tr></thead><tbody><tr><td>Auditable</td><td>Unbroken paper trail</td></tr><tr><td>Repeatable</td><td>Same investigator, tools and procedures, same result</td></tr><tr><td>Reproducible</td><td>Different investigator or tools, same conclusion</td></tr><tr><td>Justifiable</td><td>Clear reason for every action</td></tr></tbody></table>
+<p>[src: 02-2-digital-evidence, slide 9]</p>
+<p>Challenges: evidence is chaotic and volatile, can be altered without traces, is circumstantial and leaves incomplete remnants. [src: 02-2-digital-evidence, slide 10] Its role is a credible link between attacker, victim and scene (Locard’s Exchange Principle); computers can be a tool, target or incidental. [src: 02-2-digital-evidence, slide 11] It is fragile: power-off loses unsaved data, writing overwrites, and a suspect online can delete logs. [src: 02-2-digital-evidence, slide 12]</p>
+<h3 id="rules-of-evidence"><a aria-hidden="true" tabindex="-1" href="#rules-of-evidence"><span class="icon icon-link"></span></a>Rules of evidence</h3>
+<p>Rules govern whether, when, how and for what purpose proof reaches a trier of fact (judge or jury). The best evidence rule prefers the original over a copy, except where the original was destroyed by fire or flood, destroyed in the normal course of business, or held by a third party. [src: 02-2-digital-evidence, slides 13-14]</p>
+<h3 id="types-of-digital-data"><a aria-hidden="true" tabindex="-1" href="#types-of-digital-data"><span class="icon icon-link"></span></a>Types of digital data</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Type</th><th>Notes</th></tr></thead><tbody><tr><td>Volatile</td><td>Lost at power-off: system time, logged-on users, open files, network and process information, clipboard, command history</td></tr><tr><td>Non-volatile</td><td>Persistent: hidden files, slack space, swap file, unallocated clusters, unused partitions, registry, event logs</td></tr><tr><td>Transient</td><td>Open connections, programs in memory, cache; lost at power-off</td></tr><tr><td>Fragile</td><td>Temporarily saved on disk and changeable, such as last access time stamps</td></tr><tr><td>Temporary accessible</td><td>On disk for limited time, such as encrypted file system information</td></tr><tr><td>Active</td><td>Used daily and easy to access</td></tr><tr><td>Archival</td><td>Long-term storage</td></tr><tr><td>Backup</td><td>Copy for recovery</td></tr><tr><td>Residual</td><td>Remains after deletion until space is reused</td></tr><tr><td>Metadata</td><td>Record of format, who, when, how a file was created or changed</td></tr></tbody></table>
+<p>[src: 02-2-digital-evidence, slides 15-19]</p>
+<p>Volatile data matters because it gives initial insight, supports a timeline, decides the next step, and there is only one chance to collect it. [src: 02-2-digital-evidence, slide 16]</p>
+<h3 id="assessment-preparation-and-mistakes"><a aria-hidden="true" tabindex="-1" href="#assessment-preparation-and-mistakes"><span class="icon icon-link"></span></a>Assessment, preparation and mistakes</h3>
+<p>Assess scope against the warrant, case details, hardware, software and expected evidence. [src: 02-2-digital-evidence, slide 28] Acquisition preparation uses six documents: business impact estimate, network topology diagram, interview summaries, legal and third-party outcomes, assessment reports and logs, proposed course of action. [src: 02-2-digital-evidence, slide 31]</p>
+<aside class="study-callout" data-kind="mistake"><strong>Common first responder mistakes</strong><p>Shutting off or rebooting, assuming parts of the suspect machine are reliable (native commands may trigger malware), lacking baseline documentation, and not documenting the collection. [src: 02-2-digital-evidence, slide 32]</p></aside>
+<h3 id="acquisition-preservation-and-mobile-devices"><a aria-hidden="true" tabindex="-1" href="#acquisition-preservation-and-mobile-devices"><span class="icon icon-link"></span></a>Acquisition, preservation and mobile devices</h3>
+<ul>
+<li>Acquisition: protect from static and magnetic fields, identify internal and external storage, disconnect drives by power or data cable. [src: 02-2-digital-evidence, slide 33]</li>
+<li>Preservation: document the monitor, check on, off or sleep state, photograph the screen if on, do not switch on an off computer, check modem and network connections. [src: 02-2-digital-evidence, slide 34]</li>
+<li>Mobile devices: remove the SIM, use airplane mode, power off and remove the battery if possible, store in a Faraday bag. An alarm may wake a powered-off device, and shielding prevents remote wiping. [src: 02-2-digital-evidence, slides 36-37]</li>
+<li>Handling: gloves, climate-controlled storage, wireless-blocking bags, anti-static packaging, protection from magnetic fields, dust and vibration. [src: 02-2-digital-evidence, slide 38]</li>
+<li>Examination: prepare separate working directories; extraction is physical or logical; start write protection and create a known value such as CRC or MD5 first. [src: 02-2-digital-evidence, slides 39, 42]</li>
+<li>Reports: write simultaneously with the examination, record each action with date, time, description and result, note irregularities and OS details, and disclose hiding techniques found. [src: 02-2-digital-evidence, slides 43-45]</li>
+</ul>
+<aside class="study-callout" data-kind="warning"><strong>Not extracted</strong><p>Slides 7, 8, 22 to 27, 29, 35, 40 and 41 are empty or image-only, and slide 42 has a diagram. Check the originals.</p></aside>
+<aside class="study-callout" data-kind="recall"><strong>Summary</strong><ol>
+<li>Inculpatory shows guilt, exculpatory shows innocence.</li>
+<li>Auditable, repeatable, reproducible, justifiable.</li>
+<li>Collect volatile data first; you get one chance.</li>
+<li>Best evidence rule prefers originals, with three exceptions.</li>
+<li>Shield phones from the network.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter-2"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter-2"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>02-2-digital-evidence, slides 3-45</li>
+</ul>
+<h2 id="policies-procedures-ethics-and-forensic-tools"><a aria-hidden="true" tabindex="-1" href="#policies-procedures-ethics-and-forensic-tools"><span class="icon icon-link"></span></a>Policies, procedures, ethics and forensic tools</h2>
+<h3 id="policies-and-procedures"><a aria-hidden="true" tabindex="-1" href="#policies-and-procedures"><span class="icon icon-link"></span></a>Policies and procedures</h3>
+<p>A policy addresses concerns and risks; procedures give step-by-step instructions to follow it. [src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slide 3] Each should be clear, define actions (procedures list steps, policies state consequences of violation), not violate law, and be enforceable. [src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slide 4] Confirm employees agree by signature at hiring, a single acknowledgement policy, or email acknowledgement. [src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slide 5]</p>
+<aside class="study-callout" data-kind="comparison"><strong>Main policies</strong>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Policy</th><th>Purpose</th><th>Key content</th></tr></thead><tbody><tr><td>Acceptable use</td><td>Guidelines for appropriate technology use; protects from liability</td><td>Permitted activities, restricted sites and email, software installation, rules on distributing, printing and releasing information</td></tr><tr><td>Incident response</td><td>How incidents are dealt with</td><td>Response team, who is notified, when to call law enforcement, task ownership, user steps, contingency plan</td></tr></tbody></table></aside>
+<p>[src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slides 6-9]</p>
+<p>In an incident users should not touch anything, should notify a designated person, and should document observations and who was present. The contingency plan keeps the business running while servers are examined. [src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slide 9]</p>
+<h4 id="digital-forensics-unit-policies"><a aria-hidden="true" tabindex="-1" href="#digital-forensics-unit-policies"><span class="icon icon-link"></span></a>Digital forensics unit policies</h4>
+<p>Mission statement, personnel requirements, administrative considerations (licensing, resources, training), submission of service requests, case management, evidence handling, case-processing procedures and technical procedures. Technical procedures are developed by identifying the task, proposing solutions, testing on a known control sample, evaluating results and finalising. [src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slide 10]</p>
+<h3 id="codes-of-ethics"><a aria-hidden="true" tabindex="-1" href="#codes-of-ethics"><span class="icon icon-link"></span></a>Codes of ethics</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Body</th><th>Principles in the slides</th></tr></thead><tbody><tr><td>ISFCE</td><td>Objectivity and accurate findings, truthful testimony, avoid conflict of interest, validated principles, no disclosure without client permission or court order, no misrepresenting credentials</td></tr><tr><td>HTCIA</td><td>Uncover the truth to avoid wrongful conviction; integrity and best practices</td></tr><tr><td>IACIS</td><td>Utmost objectivity, thorough examination, unbiased opinions, do not conceal findings that distort facts</td></tr></tbody></table>
+<p>[src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slides 11-12]</p>
+<h3 id="forensic-tools"><a aria-hidden="true" tabindex="-1" href="#forensic-tools"><span class="icon icon-link"></span></a>Forensic tools</h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tool</th><th>Purpose in the slides</th></tr></thead><tbody><tr><td>ProDiscover Forensic</td><td>Locate disk data, protect evidence, report, extract EXIF from JPEGs; imports and exports .dd images</td></tr><tr><td>Sleuth Kit and Autopsy</td><td>Examine drives and smartphones; email analysis, tagging, call logs and SMS</td></tr><tr><td>CAINE</td><td>Ubuntu-based forensic environment; extracts timeline from RAM</td></tr><tr><td>PALADIN</td><td>Ubuntu-based toolbox on USB; over 100 tools</td></tr><tr><td>EnCase</td><td>Recover and analyse evidence, reports, unlock encrypted evidence</td></tr><tr><td>SANS SIFT</td><td>Ubuntu-based DFIR distribution</td></tr><tr><td>FTK Imager</td><td>AccessData tool; copies data without changing the original</td></tr><tr><td>X-Ways Forensics</td><td>Cloning and imaging, reads .dd images, finds NTFS and ADS, write protection</td></tr><tr><td>Wireshark</td><td>Network packet analysis</td></tr><tr><td>Volatility Framework</td><td>Memory (RAM) analysis</td></tr></tbody></table>
+<p>[src: 02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slides 14-23]</p>
+<aside class="study-callout" data-kind="warning"><strong>Slide notes to verify</strong><p>Slide 19’s speaker notes describe RegRipper rather than SIFT, and slide 23’s notes include a feature (“Failure command”) that does not look like a memory-forensics feature. Treat these notes with caution and check with your lecturer.</p></aside>
+<aside class="study-callout" data-kind="recall"><strong>Summary</strong><ol>
+<li>Policy = what and why; procedure = how.</li>
+<li>Good policies are clear, lawful, enforceable.</li>
+<li>Ethics codes share objectivity, truthfulness and confidentiality.</li>
+<li>Wireshark = network, Volatility = RAM, FTK Imager and EnCase = imaging and analysis.</li>
+</ol></aside>
+<h3 id="sources-for-this-chapter-3"><a aria-hidden="true" tabindex="-1" href="#sources-for-this-chapter-3"><span class="icon icon-link"></span></a>Sources for this chapter</h3>
+<ul>
+<li>02-3-4-policies-procedures-and-ethics-forensics-tools-and-eq, slides 3-23</li>
+</ul> </article> <nav class="study-bundle-pager" aria-label="Chapter navigation" data-pagefind-ignore> <a class="study-pager-link study-pager-previous" href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span>Previous chapter</span> <strong>← Chapter 1: Digital forensics foundations, law and landscape</strong> </a> <a class="study-pager-link study-pager-next" href="/study/computer-forensics/chapters/03-data-acquisition/"> <span>Next chapter</span> <strong>Chapter 3: Data acquisition →</strong> </a> </nav>  </div> </div> <aside class="study-rail study-rail-right"> <nav class="study-page-toc" aria-label="On this page" data-study-toc-panel><h2>On this page</h2><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#first-responder-standard-operating-procedure" data-toc-link="first-responder-standard-operating-procedure">First responder standard operating procedure</a></li><li class="study-toc-subheading"><a href="#methodology-for-first-responders" data-toc-link="methodology-for-first-responders">Methodology for first responders</a></li><li class="study-toc-subheading"><a href="#identification" data-toc-link="identification">Identification</a></li><li class="study-toc-subheading"><a href="#collection-prepare" data-toc-link="collection-prepare">Collection: prepare</a></li><li class="study-toc-subheading"><a href="#collection-conduct" data-toc-link="collection-conduct">Collection: conduct</a></li><li class="study-toc-subheading"><a href="#collection-what-to-document" data-toc-link="collection-what-to-document">Collection: what to document</a></li><li class="study-toc-subheading"><a href="#pre-analysis-labelling-and-transport" data-toc-link="pre-analysis-labelling-and-transport">Pre-analysis, labelling and transport</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter" data-toc-link="sources-for-this-chapter">Sources for this chapter</a></li><li><a href="#digital-forensics-investigation-methodology" data-toc-link="digital-forensics-investigation-methodology">Digital forensics investigation methodology</a></li><li class="study-toc-subheading"><a href="#people-and-roles" data-toc-link="people-and-roles">People and roles</a></li><li class="study-toc-subheading"><a href="#phases" data-toc-link="phases">Phases</a></li><li class="study-toc-subheading"><a href="#legal-authority" data-toc-link="legal-authority">Legal authority</a></li><li class="study-toc-subheading"><a href="#chain-of-custody" data-toc-link="chain-of-custody">Chain of custody</a></li><li class="study-toc-subheading"><a href="#terminology" data-toc-link="terminology">Terminology</a></li><li class="study-toc-subheading"><a href="#the-five-phases-in-detail" data-toc-link="the-five-phases-in-detail">The five phases in detail</a></li><li class="study-toc-subheading"><a href="#computer-state-at-the-scene" data-toc-link="computer-state-at-the-scene">Computer state at the scene</a></li><li class="study-toc-subheading"><a href="#acquisition-guidelines-and-reporting" data-toc-link="acquisition-guidelines-and-reporting">Acquisition guidelines and reporting</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-1" data-toc-link="sources-for-this-chapter-1">Sources for this chapter</a></li><li><a href="#digital-evidence" data-toc-link="digital-evidence">Digital evidence</a></li><li class="study-toc-subheading"><a href="#types-of-evidence" data-toc-link="types-of-evidence">Types of evidence</a></li><li class="study-toc-subheading"><a href="#digital-evidence-1" data-toc-link="digital-evidence-1">Digital evidence</a></li><li class="study-toc-subheading"><a href="#rules-of-evidence" data-toc-link="rules-of-evidence">Rules of evidence</a></li><li class="study-toc-subheading"><a href="#types-of-digital-data" data-toc-link="types-of-digital-data">Types of digital data</a></li><li class="study-toc-subheading"><a href="#assessment-preparation-and-mistakes" data-toc-link="assessment-preparation-and-mistakes">Assessment, preparation and mistakes</a></li><li class="study-toc-subheading"><a href="#acquisition-preservation-and-mobile-devices" data-toc-link="acquisition-preservation-and-mobile-devices">Acquisition, preservation and mobile devices</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-2" data-toc-link="sources-for-this-chapter-2">Sources for this chapter</a></li><li><a href="#policies-procedures-ethics-and-forensic-tools" data-toc-link="policies-procedures-ethics-and-forensic-tools">Policies, procedures, ethics and forensic tools</a></li><li class="study-toc-subheading"><a href="#policies-and-procedures" data-toc-link="policies-and-procedures">Policies and procedures</a></li><li class="study-toc-subheading"><a href="#codes-of-ethics" data-toc-link="codes-of-ethics">Codes of ethics</a></li><li class="study-toc-subheading"><a href="#forensic-tools" data-toc-link="forensic-tools">Forensic tools</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-3" data-toc-link="sources-for-this-chapter-3">Sources for this chapter</a></li></ul></nav> </aside> </div> </div> <dialog id="study-subject-nav" class="study-nav-dialog" data-study-nav-dialog aria-labelledby="study-nav-dialog-title"> <div class="study-nav-dialog-head"> <div> <span class="study-nav-dialog-kicker">Subject workspace</span> <strong id="study-nav-dialog-title">Computer Forensics</strong> </div> <button type="button" class="study-nav-dialog-close" data-study-nav-close aria-label="Close subject navigation"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M18 6 6 18"></path><path d="m6 6 12 12"></path> </svg> </button> </div> <div class="study-nav-dialog-body"> <nav class="study-subject-nav" aria-label="Subject navigation"> <a class="study-nav-primary" href="/study/computer-forensics/">
+Overview
+</a> <details class="study-nav-group" open> <summary> <span>Lectures</span> <span class="study-nav-count">8</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/01-digital-forensics-foundations-law-and-landscape/"> <span class="study-nav-number"> 01 </span> <span>Chapter 1: Digital forensics foundations, law and landscape</span> </a> </li><li> <a class="is-active" href="/study/computer-forensics/chapters/02-first-responder-standard-operating-procedure/" aria-current="page"> <span class="study-nav-number"> 02 </span> <span>Chapter 2: First responder standard operating procedure · Digital forensics investigation methodology · Digital evidence · Policies, procedures, ethics and forensic tools</span> </a> </li><li> <a href="/study/computer-forensics/chapters/03-data-acquisition/"> <span class="study-nav-number"> 03 </span> <span>Chapter 3: Data acquisition</span> </a> </li><li> <a href="/study/computer-forensics/chapters/04-os-and-multimedia-forensics/"> <span class="study-nav-number"> 04 </span> <span>Chapter 4: OS and Multimedia Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/05-network-forensics/"> <span class="study-nav-number"> 05 </span> <span>Chapter 5: Network forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/06-email-social-media-forensics/"> <span class="study-nav-number"> 06 </span> <span>Chapter 6: Email &amp; Social Media Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/07-various-internet-forensics/"> <span class="study-nav-number"> 07 </span> <span>Chapter 7: Various Internet Forensics</span> </a> </li><li> <a href="/study/computer-forensics/chapters/08-report-writing-expert-witness/"> <span class="study-nav-number"> 08 </span> <span>Chapter 8: Report Writing &amp; Expert Witness</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Labs</span> <span class="study-nav-count">6</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/lab-01-web-investigation-sql-injection-and-reverse-shell/"> <span class="study-nav-number"> 01 </span> <span>Labs 1–2: Web investigation: SQL injection and reverse shell</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-03-malware-and-disk-evidence-fake-sysinternals/"> <span class="study-nav-number"> 03 </span> <span>Lab 3: Malware and disk evidence: fake SysInternals</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-04-psexec-and-smb-lateral-movement/"> <span class="study-nav-number"> 04 </span> <span>Lab 4: PsExec and SMB lateral movement</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-05-memory-forensics-with-volatility-2/"> <span class="study-nav-number"> 05 </span> <span>Lab 5: Memory forensics with Volatility 2</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-06-endpoint-and-disk-forensics-hireme/"> <span class="study-nav-number"> 06 </span> <span>Lab 6: Endpoint and disk forensics: HireMe</span> </a> </li><li> <a href="/study/computer-forensics/chapters/lab-07-macos-forensics-and-steganography/"> <span class="study-nav-number"> 07 </span> <span>Lab 7: macOS forensics and steganography</span> </a> </li> </ol> </details><details class="study-nav-group" open> <summary> <span>Exam prep</span> <span class="study-nav-count">2</span> </summary> <ol class="study-nav-list"> <li> <a href="/study/computer-forensics/chapters/extra-first-responder-assignment/"> <span class="study-nav-number"> 01 </span> <span>First responder assignment: digital evidence investigation</span> </a> </li><li> <a href="/study/computer-forensics/chapters/extra-exam-hints-and-answer-outlines/"> <span class="study-nav-number"> 02 </span> <span>Exam hints and answer outlines</span> </a> </li> </ol> </details> <details class="study-nav-group" open> <summary> <span>Study tools</span> </summary> <ul class="study-nav-list"> <li> <a href="/study/computer-forensics/exam-analysis/"> <span>Exam analysis</span> </a> </li><li> <a href="/study/computer-forensics/past-papers/"> <span>Past papers</span> </a> </li><li> <a href="/study/computer-forensics/quiz/"> <span>Practice quizzes</span> </a> </li><li> <a href="/study/computer-forensics/flashcards/"> <span>Flashcards</span> </a> </li><li> <a href="/study/computer-forensics/sources/"> <span>Sources</span> </a> </li> </ul> </details> </nav> <section class="study-progress" data-study-progress data-subject-id="computer-forensics" data-quiz-total="237" data-card-total="195" data-quiz-answers="{&#34;s1-q-001&#34;:0,&#34;s1-q-002&#34;:1,&#34;s1-q-003&#34;:2,&#34;s1-q-004&#34;:1,&#34;s1-q-005&#34;:1,&#34;s1-q-006&#34;:1,&#34;s1-q-007&#34;:0,&#34;s1-q-008&#34;:1,&#34;s1-q-009&#34;:1,&#34;s1-q-010&#34;:2,&#34;s1-q-011&#34;:2,&#34;s1-q-012&#34;:1,&#34;s1-q-013&#34;:1,&#34;s1-q-014&#34;:2,&#34;s1-q-015&#34;:1,&#34;s1-q-016&#34;:1,&#34;s1-q-017&#34;:1,&#34;s1-q-018&#34;:1,&#34;s1-q-019&#34;:2,&#34;s1-q-020&#34;:1,&#34;s1-q-021&#34;:2,&#34;s1-q-022&#34;:1,&#34;s1-q-023&#34;:1,&#34;s1-q-024&#34;:1,&#34;s1-q-025&#34;:1,&#34;s1-q-026&#34;:1,&#34;s1-q-027&#34;:2,&#34;s1-q-028&#34;:1,&#34;s1-q-029&#34;:1,&#34;s1-q-030&#34;:3,&#34;s1-q-031&#34;:1,&#34;s1-q-032&#34;:1,&#34;s2-q-001&#34;:1,&#34;s2-q-002&#34;:0,&#34;s2-q-003&#34;:0,&#34;s2-q-004&#34;:0,&#34;s2-q-005&#34;:0,&#34;s2-q-006&#34;:1,&#34;s2-q-007&#34;:2,&#34;s2-q-008&#34;:0,&#34;s2-q-009&#34;:0,&#34;s2-q-010&#34;:3,&#34;s2-q-011&#34;:3,&#34;s2-q-012&#34;:2,&#34;s2-q-013&#34;:0,&#34;s2-q-014&#34;:0,&#34;s2-q-015&#34;:1,&#34;s2-q-016&#34;:2,&#34;s2-q-017&#34;:2,&#34;s2-q-018&#34;:3,&#34;s2-q-019&#34;:2,&#34;s2-q-020&#34;:2,&#34;s2-q-021&#34;:0,&#34;s2-q-022&#34;:1,&#34;s2-q-023&#34;:0,&#34;s2-q-024&#34;:1,&#34;s2-q-025&#34;:0,&#34;s2-q-026&#34;:0,&#34;s2-q-027&#34;:3,&#34;s2-q-028&#34;:1,&#34;s2-q-029&#34;:3,&#34;s2-q-030&#34;:2,&#34;s2-q-031&#34;:3,&#34;s2-q-032&#34;:0,&#34;s2-q-033&#34;:3,&#34;s2-q-034&#34;:0,&#34;s2-q-035&#34;:0,&#34;s2-q-036&#34;:1,&#34;s2-q-037&#34;:1,&#34;s2-q-038&#34;:3,&#34;s2-q-039&#34;:0,&#34;s2-q-040&#34;:2,&#34;s2-q-041&#34;:0,&#34;s2-q-042&#34;:1,&#34;s2-q-043&#34;:3,&#34;s2-q-044&#34;:3,&#34;s2-q-045&#34;:1,&#34;s2-q-046&#34;:2,&#34;s2-q-047&#34;:2,&#34;s2-q-048&#34;:3,&#34;s2-q-049&#34;:0,&#34;s2-q-050&#34;:3,&#34;s2-q-051&#34;:1,&#34;s2-q-052&#34;:3,&#34;s2-q-053&#34;:2,&#34;s2-q-054&#34;:1,&#34;s2-q-055&#34;:0,&#34;s2-q-056&#34;:0,&#34;s2-q-057&#34;:1,&#34;s2-q-058&#34;:2,&#34;s2-q-059&#34;:0,&#34;s2-q-060&#34;:2,&#34;s2-q-061&#34;:3,&#34;s2-q-062&#34;:1,&#34;s2-q-063&#34;:0,&#34;s2-q-064&#34;:2,&#34;s2-q-065&#34;:3,&#34;s2-q-066&#34;:2,&#34;s2-q-067&#34;:1,&#34;s2-q-068&#34;:1,&#34;s2-q-069&#34;:1,&#34;s2-q-070&#34;:1,&#34;s2-q-071&#34;:1,&#34;s2-q-072&#34;:2,&#34;s2-q-073&#34;:1,&#34;s2-q-074&#34;:1,&#34;s2-q-075&#34;:2,&#34;s2-q-076&#34;:0,&#34;s2-q-077&#34;:2,&#34;s2-q-078&#34;:2,&#34;s2-q-079&#34;:3,&#34;s2-q-080&#34;:2,&#34;s2-q-081&#34;:1,&#34;s2-q-082&#34;:0,&#34;s2-q-083&#34;:0,&#34;s2-q-084&#34;:1,&#34;s2-q-085&#34;:3,&#34;s2-q-086&#34;:1,&#34;s2-q-087&#34;:2,&#34;s2-q-088&#34;:3,&#34;s3-q-001&#34;:1,&#34;s3-q-002&#34;:2,&#34;s3-q-003&#34;:3,&#34;s3-q-004&#34;:0,&#34;s3-q-005&#34;:1,&#34;s3-q-006&#34;:2,&#34;s3-q-007&#34;:3,&#34;s3-q-008&#34;:0,&#34;s3-q-009&#34;:1,&#34;s3-q-010&#34;:2,&#34;s3-q-011&#34;:3,&#34;s3-q-012&#34;:0,&#34;s3-q-013&#34;:1,&#34;s3-q-014&#34;:2,&#34;s3-q-015&#34;:3,&#34;s3-q-016&#34;:0,&#34;s3-q-017&#34;:1,&#34;s3-q-018&#34;:2,&#34;s3-q-019&#34;:3,&#34;s3-q-020&#34;:0,&#34;s3-q-021&#34;:1,&#34;s3-q-022&#34;:2,&#34;s3-q-023&#34;:3,&#34;s3-q-024&#34;:0,&#34;s3-q-025&#34;:1,&#34;s3-q-026&#34;:2,&#34;s3-q-027&#34;:3,&#34;s3-q-028&#34;:0,&#34;s3-q-029&#34;:1,&#34;s3-q-030&#34;:2,&#34;s3-q-031&#34;:3,&#34;s3-q-032&#34;:0,&#34;s3-q-033&#34;:1,&#34;s3-q-034&#34;:2,&#34;s3-q-035&#34;:3,&#34;s3-q-036&#34;:0,&#34;s3-q-037&#34;:1,&#34;s3-q-038&#34;:2,&#34;s3-q-039&#34;:3,&#34;s3-q-040&#34;:0,&#34;s3-q-041&#34;:1,&#34;s3-q-042&#34;:2,&#34;pp-sem1-2324-q01&#34;:1,&#34;pp-sem1-2324-q02&#34;:1,&#34;pp-sem1-2324-q04&#34;:3,&#34;pp-sem1-2324-q05&#34;:2,&#34;pp-sem1-2324-q06&#34;:3,&#34;pp-sem1-2324-q07&#34;:1,&#34;pp-sem1-2324-q08&#34;:2,&#34;pp-sem1-2324-q09&#34;:3,&#34;pp-sem1-2324-q10&#34;:2,&#34;pp-sem1-2324-q11&#34;:0,&#34;pp-sem1-2324-q13&#34;:3,&#34;pp-sem1-2324-q14&#34;:0,&#34;pp-sem1-2324-q15&#34;:3,&#34;pp-sem1-2324-q16&#34;:1,&#34;pp-sem1-2324-q17&#34;:0,&#34;pp-sem1-2324-q18&#34;:2,&#34;pp-sem1-2324-q19&#34;:1,&#34;pp-sem1-2324-q20&#34;:2,&#34;pp-sem1-2425-q01&#34;:0,&#34;pp-sem1-2425-q02&#34;:0,&#34;pp-sem1-2425-q03&#34;:1,&#34;pp-sem1-2425-q04&#34;:2,&#34;pp-sem1-2425-q05&#34;:3,&#34;pp-sem1-2425-q06&#34;:3,&#34;pp-sem1-2425-q07&#34;:0,&#34;pp-sem1-2425-q08&#34;:1,&#34;pp-sem1-2425-q09&#34;:1,&#34;pp-sem1-2425-q10&#34;:2,&#34;pp-sem1-2425-q11&#34;:0,&#34;pp-sem1-2425-q12&#34;:1,&#34;pp-sem1-2425-q13&#34;:1,&#34;pp-sem1-2425-q15&#34;:3,&#34;pp-sem2-2324-q01&#34;:1,&#34;pp-sem2-2324-q02&#34;:2,&#34;pp-sem2-2324-q03&#34;:1,&#34;pp-sem2-2324-q04&#34;:2,&#34;pp-sem2-2324-q05&#34;:0,&#34;pp-sem2-2324-q06&#34;:3,&#34;pp-sem2-2324-q07&#34;:2,&#34;pp-sem2-2324-q08&#34;:2,&#34;pp-sem2-2324-q09&#34;:2,&#34;pp-sem2-2324-q10&#34;:0,&#34;pp-sem2-2324-q11&#34;:1,&#34;pp-sem2-2324-q14&#34;:2,&#34;pp-sem2-2324-q15&#34;:0,&#34;pp-sem1-2526-q01&#34;:0,&#34;pp-sem1-2526-q02&#34;:1,&#34;pp-sem1-2526-q03&#34;:1,&#34;pp-sem1-2526-q04&#34;:1,&#34;pp-sem1-2526-q05&#34;:1,&#34;pp-sem1-2526-q06&#34;:2,&#34;pp-sem1-2526-q07&#34;:1,&#34;pp-sem1-2526-q08&#34;:1,&#34;pp-sem1-2526-q09&#34;:0,&#34;pp-sem1-2526-q10&#34;:2,&#34;pp-sem1-2526-q11&#34;:1,&#34;pp-sem1-2526-q12&#34;:2,&#34;pp-sem1-2526-q13&#34;:0,&#34;pp-sem1-2526-q14&#34;:1,&#34;pp-sem1-2526-q15&#34;:1,&#34;pp-sem2-2526-q01&#34;:1,&#34;pp-sem2-2526-q02&#34;:1,&#34;pp-sem2-2526-q03&#34;:1,&#34;pp-sem2-2526-q04&#34;:1,&#34;pp-sem2-2526-q05&#34;:2,&#34;pp-sem2-2526-q06&#34;:1,&#34;pp-sem2-2526-q07&#34;:1,&#34;pp-sem2-2526-q08&#34;:1,&#34;pp-sem2-2526-q09&#34;:1,&#34;pp-sem2-2526-q10&#34;:1,&#34;pp-sem2-2526-q11&#34;:1,&#34;pp-sem2-2526-q12&#34;:1,&#34;pp-sem2-2526-q13&#34;:1,&#34;pp-sem2-2526-q14&#34;:1,&#34;pp-sem2-2526-q15&#34;:1}" data-card-ids="[&#34;s1-fc-001&#34;,&#34;s1-fc-002&#34;,&#34;s1-fc-003&#34;,&#34;s1-fc-004&#34;,&#34;s1-fc-005&#34;,&#34;s1-fc-006&#34;,&#34;s1-fc-007&#34;,&#34;s1-fc-008&#34;,&#34;s1-fc-009&#34;,&#34;s1-fc-010&#34;,&#34;s1-fc-011&#34;,&#34;s1-fc-012&#34;,&#34;s1-fc-013&#34;,&#34;s1-fc-014&#34;,&#34;s1-fc-015&#34;,&#34;s1-fc-016&#34;,&#34;s1-fc-017&#34;,&#34;s1-fc-018&#34;,&#34;s1-fc-019&#34;,&#34;s1-fc-020&#34;,&#34;s1-fc-021&#34;,&#34;s1-fc-022&#34;,&#34;s1-fc-023&#34;,&#34;s1-fc-024&#34;,&#34;s1-fc-025&#34;,&#34;s1-fc-026&#34;,&#34;s1-fc-027&#34;,&#34;s1-fc-028&#34;,&#34;s1-fc-029&#34;,&#34;s1-fc-030&#34;,&#34;s1-fc-031&#34;,&#34;s1-fc-032&#34;,&#34;s1-fc-033&#34;,&#34;s1-fc-034&#34;,&#34;s1-fc-035&#34;,&#34;s1-fc-036&#34;,&#34;s2-fc-001&#34;,&#34;s2-fc-002&#34;,&#34;s2-fc-003&#34;,&#34;s2-fc-004&#34;,&#34;s2-fc-005&#34;,&#34;s2-fc-006&#34;,&#34;s2-fc-007&#34;,&#34;s2-fc-008&#34;,&#34;s2-fc-009&#34;,&#34;s2-fc-010&#34;,&#34;s2-fc-011&#34;,&#34;s2-fc-012&#34;,&#34;s2-fc-013&#34;,&#34;s2-fc-014&#34;,&#34;s2-fc-015&#34;,&#34;s2-fc-016&#34;,&#34;s2-fc-017&#34;,&#34;s2-fc-018&#34;,&#34;s2-fc-019&#34;,&#34;s2-fc-020&#34;,&#34;s2-fc-021&#34;,&#34;s2-fc-022&#34;,&#34;s2-fc-023&#34;,&#34;s2-fc-024&#34;,&#34;s2-fc-025&#34;,&#34;s2-fc-026&#34;,&#34;s2-fc-027&#34;,&#34;s2-fc-028&#34;,&#34;s2-fc-029&#34;,&#34;s2-fc-030&#34;,&#34;s2-fc-031&#34;,&#34;s2-fc-032&#34;,&#34;s2-fc-033&#34;,&#34;s2-fc-034&#34;,&#34;s2-fc-035&#34;,&#34;s2-fc-036&#34;,&#34;s2-fc-037&#34;,&#34;s2-fc-038&#34;,&#34;s2-fc-039&#34;,&#34;s2-fc-040&#34;,&#34;s2-fc-041&#34;,&#34;s2-fc-042&#34;,&#34;s2-fc-043&#34;,&#34;s2-fc-044&#34;,&#34;s2-fc-045&#34;,&#34;s2-fc-046&#34;,&#34;s2-fc-047&#34;,&#34;s2-fc-048&#34;,&#34;s2-fc-049&#34;,&#34;s2-fc-050&#34;,&#34;s2-fc-051&#34;,&#34;s2-fc-052&#34;,&#34;s2-fc-053&#34;,&#34;s2-fc-054&#34;,&#34;s2-fc-055&#34;,&#34;s2-fc-056&#34;,&#34;s2-fc-057&#34;,&#34;s2-fc-058&#34;,&#34;s2-fc-059&#34;,&#34;s2-fc-060&#34;,&#34;s2-fc-061&#34;,&#34;s2-fc-062&#34;,&#34;s2-fc-063&#34;,&#34;s2-fc-064&#34;,&#34;s2-fc-065&#34;,&#34;s2-fc-066&#34;,&#34;s2-fc-067&#34;,&#34;s2-fc-068&#34;,&#34;s2-fc-069&#34;,&#34;s2-fc-070&#34;,&#34;s2-fc-071&#34;,&#34;s2-fc-072&#34;,&#34;s2-fc-073&#34;,&#34;s2-fc-074&#34;,&#34;s2-fc-075&#34;,&#34;s2-fc-076&#34;,&#34;s2-fc-077&#34;,&#34;s2-fc-078&#34;,&#34;s2-fc-079&#34;,&#34;s2-fc-080&#34;,&#34;s2-fc-081&#34;,&#34;s2-fc-082&#34;,&#34;s2-fc-083&#34;,&#34;s2-fc-084&#34;,&#34;s2-fc-085&#34;,&#34;s2-fc-086&#34;,&#34;s2-fc-087&#34;,&#34;s2-fc-088&#34;,&#34;s2-fc-089&#34;,&#34;s2-fc-090&#34;,&#34;s2-fc-091&#34;,&#34;s2-fc-092&#34;,&#34;s2-fc-093&#34;,&#34;s2-fc-094&#34;,&#34;s2-fc-095&#34;,&#34;s2-fc-096&#34;,&#34;s2-fc-097&#34;,&#34;s2-fc-098&#34;,&#34;s2-fc-099&#34;,&#34;s2-fc-100&#34;,&#34;s2-fc-101&#34;,&#34;s2-fc-102&#34;,&#34;s2-fc-103&#34;,&#34;s2-fc-104&#34;,&#34;s2-fc-105&#34;,&#34;s2-fc-106&#34;,&#34;s2-fc-107&#34;,&#34;s2-fc-108&#34;,&#34;s2-fc-109&#34;,&#34;s2-fc-110&#34;,&#34;s2-fc-111&#34;,&#34;s2-fc-112&#34;,&#34;s2-fc-113&#34;,&#34;s2-fc-114&#34;,&#34;s2-fc-115&#34;,&#34;s2-fc-116&#34;,&#34;s2-fc-117&#34;,&#34;s3-fc-001&#34;,&#34;s3-fc-002&#34;,&#34;s3-fc-003&#34;,&#34;s3-fc-004&#34;,&#34;s3-fc-005&#34;,&#34;s3-fc-006&#34;,&#34;s3-fc-007&#34;,&#34;s3-fc-008&#34;,&#34;s3-fc-009&#34;,&#34;s3-fc-010&#34;,&#34;s3-fc-011&#34;,&#34;s3-fc-012&#34;,&#34;s3-fc-013&#34;,&#34;s3-fc-014&#34;,&#34;s3-fc-015&#34;,&#34;s3-fc-016&#34;,&#34;s3-fc-017&#34;,&#34;s3-fc-018&#34;,&#34;s3-fc-019&#34;,&#34;s3-fc-020&#34;,&#34;s3-fc-021&#34;,&#34;s3-fc-022&#34;,&#34;s3-fc-023&#34;,&#34;s3-fc-024&#34;,&#34;s3-fc-025&#34;,&#34;s3-fc-026&#34;,&#34;s3-fc-027&#34;,&#34;s3-fc-028&#34;,&#34;s3-fc-029&#34;,&#34;s3-fc-030&#34;,&#34;s3-fc-031&#34;,&#34;s3-fc-032&#34;,&#34;s3-fc-033&#34;,&#34;s3-fc-034&#34;,&#34;s3-fc-035&#34;,&#34;s3-fc-036&#34;,&#34;s3-fc-037&#34;,&#34;s3-fc-038&#34;,&#34;s3-fc-039&#34;,&#34;s3-fc-040&#34;,&#34;s3-fc-041&#34;,&#34;s3-fc-042&#34;]" aria-label="Your revision progress"> <h2>Your progress</h2> <p class="study-progress-empty" data-progress-empty>
+No saved progress yet. Quiz answers and flashcard marks stay in this
+    browser.
+</p> <dl class="study-progress-stats" data-progress-stats hidden> <div data-progress-quiz-row> <dt>Quiz</dt> <dd data-progress-quiz></dd> </div> <div data-progress-cards-row> <dt>Flashcards</dt> <dd data-progress-cards></dd> </div> </dl> </section> <details class="study-page-toc study-page-toc-inline" open data-study-toc-panel><summary>On this page</summary><nav aria-label="On this page"><ul class="study-toc-list"><li><a href="#chapter-objectives" data-toc-link="chapter-objectives">Chapter objectives</a></li><li><a href="#first-responder-standard-operating-procedure" data-toc-link="first-responder-standard-operating-procedure">First responder standard operating procedure</a></li><li class="study-toc-subheading"><a href="#methodology-for-first-responders" data-toc-link="methodology-for-first-responders">Methodology for first responders</a></li><li class="study-toc-subheading"><a href="#identification" data-toc-link="identification">Identification</a></li><li class="study-toc-subheading"><a href="#collection-prepare" data-toc-link="collection-prepare">Collection: prepare</a></li><li class="study-toc-subheading"><a href="#collection-conduct" data-toc-link="collection-conduct">Collection: conduct</a></li><li class="study-toc-subheading"><a href="#collection-what-to-document" data-toc-link="collection-what-to-document">Collection: what to document</a></li><li class="study-toc-subheading"><a href="#pre-analysis-labelling-and-transport" data-toc-link="pre-analysis-labelling-and-transport">Pre-analysis, labelling and transport</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter" data-toc-link="sources-for-this-chapter">Sources for this chapter</a></li><li><a href="#digital-forensics-investigation-methodology" data-toc-link="digital-forensics-investigation-methodology">Digital forensics investigation methodology</a></li><li class="study-toc-subheading"><a href="#people-and-roles" data-toc-link="people-and-roles">People and roles</a></li><li class="study-toc-subheading"><a href="#phases" data-toc-link="phases">Phases</a></li><li class="study-toc-subheading"><a href="#legal-authority" data-toc-link="legal-authority">Legal authority</a></li><li class="study-toc-subheading"><a href="#chain-of-custody" data-toc-link="chain-of-custody">Chain of custody</a></li><li class="study-toc-subheading"><a href="#terminology" data-toc-link="terminology">Terminology</a></li><li class="study-toc-subheading"><a href="#the-five-phases-in-detail" data-toc-link="the-five-phases-in-detail">The five phases in detail</a></li><li class="study-toc-subheading"><a href="#computer-state-at-the-scene" data-toc-link="computer-state-at-the-scene">Computer state at the scene</a></li><li class="study-toc-subheading"><a href="#acquisition-guidelines-and-reporting" data-toc-link="acquisition-guidelines-and-reporting">Acquisition guidelines and reporting</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-1" data-toc-link="sources-for-this-chapter-1">Sources for this chapter</a></li><li><a href="#digital-evidence" data-toc-link="digital-evidence">Digital evidence</a></li><li class="study-toc-subheading"><a href="#types-of-evidence" data-toc-link="types-of-evidence">Types of evidence</a></li><li class="study-toc-subheading"><a href="#digital-evidence-1" data-toc-link="digital-evidence-1">Digital evidence</a></li><li class="study-toc-subheading"><a href="#rules-of-evidence" data-toc-link="rules-of-evidence">Rules of evidence</a></li><li class="study-toc-subheading"><a href="#types-of-digital-data" data-toc-link="types-of-digital-data">Types of digital data</a></li><li class="study-toc-subheading"><a href="#assessment-preparation-and-mistakes" data-toc-link="assessment-preparation-and-mistakes">Assessment, preparation and mistakes</a></li><li class="study-toc-subheading"><a href="#acquisition-preservation-and-mobile-devices" data-toc-link="acquisition-preservation-and-mobile-devices">Acquisition, preservation and mobile devices</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-2" data-toc-link="sources-for-this-chapter-2">Sources for this chapter</a></li><li><a href="#policies-procedures-ethics-and-forensic-tools" data-toc-link="policies-procedures-ethics-and-forensic-tools">Policies, procedures, ethics and forensic tools</a></li><li class="study-toc-subheading"><a href="#policies-and-procedures" data-toc-link="policies-and-procedures">Policies and procedures</a></li><li class="study-toc-subheading"><a href="#codes-of-ethics" data-toc-link="codes-of-ethics">Codes of ethics</a></li><li class="study-toc-subheading"><a href="#forensic-tools" data-toc-link="forensic-tools">Forensic tools</a></li><li class="study-toc-subheading"><a href="#sources-for-this-chapter-3" data-toc-link="sources-for-this-chapter-3">Sources for this chapter</a></li></ul></nav></details> </div> </dialog> </div>  </main> <footer class="wrap footer"> <span>kyvrtseu</span> <a href="https://github.com/WhitePaper233/yukina" rel="noreferrer">Built on Yukina’s MIT-licensed foundation</a> </footer> <dialog id="site-search" aria-labelledby="search-title"> <div class="dialog-head"> <h2 id="search-title">Search hikki の blog</h2> <form method="dialog"><button type="submit">Close</button></form> </div> <label class="sr-only" for="site-query">Search writing and study materials</label> <input class="hub-filter-control" id="site-query" type="search" placeholder="Search writing and study materials"> <ul class="search-results"> <li data-result data-terms="{&#34;title&#34;:&#34;apoorvctf&#34;,&#34;description&#34;:&#34;the question is about aes-ecb plaintext recovery. it is a cryptographic attack that exploits the weaknesses of the ecb mode.&#34;,&#34;href&#34;:&#34;/2025/03/05/apoorvctf/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;aes-ecb&#34;]}">  <a href="/2025/03/05/ApoorvCTF/">ApoorvCTF</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;nowruz-1404&#34;,&#34;description&#34;:&#34;nowruz 1404 is an online jeopardy-style capture the flag competition organized by the flagmotori team. i played this ctf under re:un10n team and got 10th place. this writeup will cover the crypto challenges only.&#34;,&#34;href&#34;:&#34;/2025/05/01/nowruz-1404/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;predicting python urandom&#34;,&#34;rsa&#34;]}">  <a href="/2025/05/01/Nowruz-1404/">Nowruz-1404</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;cryptohack&#34;,&#34;href&#34;:&#34;/2024/12/23/cryptohack/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;cryptohack&#34;]}">  <a href="/2024/12/23/Cryptohack/">CryptoHack</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;pwn - rop (deadface ctf 2025)&#34;,&#34;description&#34;:&#34;i will make a slight change on how the article will be. instead of one ctf per article, i will make one challenge per article. this will ensure to ease my future writeup reference.&#34;,&#34;href&#34;:&#34;/2025/10/26/pwn1-deadface2025/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;,&#34;rop&#34;,&#34;ret2libc&#34;]}">  <a href="/2025/10/26/pwn1-deadface2025/">PWN - ROP (Deadface CTF 2025)</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;wargamesmy 2024&#34;,&#34;description&#34;:&#34;writeup for the challenges that i solved in wargames.my 2024. this is my first time participating in wmgy and we solved some solvable challenges.&#34;,&#34;href&#34;:&#34;/2024/12/30/wargamesmy-2024/&#34;,&#34;kind&#34;:&#34;ctf writeup&#34;,&#34;category&#34;:&#34;writeup&#34;,&#34;tags&#34;:[&#34;ctf&#34;]}">  <a href="/2024/12/30/wargamesMY-2024/">WargamesMY 2024</a> <small>CTF writeup</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;rsa-notes&#34;,&#34;description&#34;:&#34;a practical reference for recognizing a weakness, choosing an attack, and checking the result.&#34;,&#34;href&#34;:&#34;/2026/10/24/rsa-notes/&#34;,&#34;kind&#34;:&#34;writing&#34;,&#34;category&#34;:&#34;notes&#34;,&#34;tags&#34;:[&#34;rsa&#34;,&#34;crypto&#34;]}">  <a href="/2026/10/24/rsa-notes/">rsa-notes</a> <small>Writing</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;computer forensics&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5223 computer forensics, session 1 of 3. covers digital forensics foundations and law, the first responder sop, the investigation methodology, digital evidence, policies, ethics and tools, and data acquisition. built only from the lecture slides supplied for this session.&#34;,&#34;href&#34;:&#34;/study/computer-forensics/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/computer-forensics/">Computer Forensics</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;information security management&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb4122 information security management. covers laws and ethics, security policy, frameworks and models, seta programmes, contingency planning, incident response, bia, bcp and drp, plus a supplementary chapter on risk management and audit. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/information-security-management/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/information-security-management/">Information Security Management</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;malware analysis&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5213 malware analysis. covers malware types and lab setup, files and virtual memory, the pe format and rva, windows apis, packers, persistence, network communication, injection, hooking and rootkits, analysis workflow and classification, maldocs and scripting malware, plus the labs and six past papers answered interactively.&#34;,&#34;href&#34;:&#34;/study/malware-analysis/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/malware-analysis/">Malware Analysis</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;network security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb3123 network security. covers security concepts, web and transport-layer security (tls, ssh), e-mail and dns security, ipsec, network attacks, firewalls, ids and ips, network access control, wireless and mobile security, and cloud security. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/network-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/network-security/">Network Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;software security&#34;,&#34;description&#34;:&#34;exam-preparation notes for ccsb5113 software security. covers security pillars and touchpoints, secure sdlc and owasp samm, input validation and sql injection, static analysis, buffer overflow, broken access control, exception handling and broken authentication. past papers are answered interactively where the pdfs could be read.&#34;,&#34;href&#34;:&#34;/study/software-security/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;cybersecurity&#34;}">  <a href="/study/software-security/">Software Security</a> <small>Study bundle · unverified</small>  </li><li data-result data-terms="{&#34;title&#34;:&#34;technology entrepreneurship&#34;,&#34;description&#34;:&#34;final-exam preparation for cgeb4123 technology entrepreneurship, based on byers, dorf and nelson's technology ventures and the lecturer's exam briefing. covers entrepreneurship and capital, opportunities and innovation, the business model canvas and value proposition canvas, the six forces, marketing and the chasm, licensing and sources of capital, with interactive mcqs and section b case practice.&#34;,&#34;href&#34;:&#34;/study/technology-entrepreneurship/&#34;,&#34;kind&#34;:&#34;study bundle · unverified&#34;,&#34;category&#34;:&#34;entrepreneurship&#34;}">  <a href="/study/technology-entrepreneurship/">Technology Entrepreneurship</a> <small>Study bundle · unverified</small>  </li> </ul> <p id="search-empty" role="status" hidden>No matching results.</p> </dialog> <script type="module" src="/_astro/PrototypeLayout.astro_astro_type_script_index_0_lang.XxEhAqQu.js"></script> </body> </html>
